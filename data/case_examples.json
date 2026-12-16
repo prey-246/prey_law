@@ -1,0 +1,113 @@
+{
+ "The contractor did not pay me for two months and then removed me without notice.": {
+  "mode": "param2",
+  "issues": [
+   {
+    "id": "late_pay",
+    "state": "sure",
+    "score": 0.388,
+    "said": "The contractor did not pay me for two months",
+    "near": [
+     "old_dues",
+     "overtime"
+    ]
+   },
+   {
+    "id": "fired",
+    "state": "sure",
+    "score": 0.349,
+    "said": "removed me without notice",
+    "near": [
+     "deductions",
+     "letter"
+    ]
+   }
+  ],
+  "other": [],
+  "missed": [],
+  "facts": {
+   "duration": {
+    "n": 2,
+    "unit": "month",
+    "said": "two months"
+   },
+   "contractor": {
+    "said": "contractor"
+   }
+  },
+  "read_as": null,
+  "parts": 2
+ },
+ "रोज 12 घंटे काम कराते हैं, एक्स्ट्रा पैसा नहीं देते और छुट्टी भी नहीं मिलती।": {
+  "mode": "param2",
+  "issues": [
+   {
+    "id": "overtime",
+    "state": "sure",
+    "score": 0.36,
+    "said": "एक्स्ट्रा पैसा नहीं देते",
+    "near": [
+     "deductions",
+     "late_pay"
+    ]
+   },
+   {
+    "id": "leave",
+    "state": "maybe",
+    "score": 0.2072424506451198,
+    "said": "छुट्टी भी नहीं मिलती",
+    "near": [
+     "overtime",
+     "facilities"
+    ]
+   }
+  ],
+  "other": [],
+  "missed": [],
+  "facts": {
+   "hours": {
+    "n": 12,
+    "unit": "hour",
+    "said": "12 घंटे"
+   }
+  },
+  "read_as": null,
+  "parts": 3
+ },
+ "bina bataye kaam se nikal diya aur do mahine ka paisa bhi nahi diya": {
+  "mode": "param2",
+  "issues": [
+   {
+    "id": "late_pay",
+    "state": "sure",
+    "score": 0.451,
+    "said": "do mahine ka paisa bhi nahi diya",
+    "near": [
+     "old_dues",
+     "deductions"
+    ]
+   },
+   {
+    "id": "fired",
+    "state": "sure",
+    "score": 0.392,
+    "said": "bina bataye kaam se nikal diya",
+    "near": [
+     "letter",
+     "facilities"
+    ]
+   }
+  ],
+  "other": [],
+  "missed": [],
+  "facts": {
+   "duration": {
+    "n": 2,
+    "unit": "month",
+    "said": "do mahine"
+   }
+  },
+  "read_as": "बिना बताया काम से निकल दिया और दो महीने का पैसा भी नहीं दिया",
+  "parts": 2
+ }
+}

@@ -8,6 +8,7 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel, Field
 
+from .case import EXAMPLES, SAVED, issues
 from .claim import Sorter
 from .param2 import ROOT, ParamUnavailable
 from .search import Index, explain, query_vector, read_question
@@ -65,6 +66,24 @@ def css(): return FileResponse(Path(__file__).parent / "static/style.css")
 def qr(): return FileResponse(Path(__file__).parent / "static/vendor/qrcode.js")
 
 
+@app.get("/names.js")
+def names(): return FileResponse(Path(__file__).parent / "static/names.js")
+
+
+@app.get("/case")
+def case_page(): return FileResponse(Path(__file__).parent / "static/case.html")
+
+
+class Message(BaseModel):
+    q: str = Field(min_length=2, max_length=1200)
+
+
+@app.post("/api/case")
+def case(m: Message): 
+    q = m.q.strip()
+    return SAVED.get(q) or issues(ix, q)
+
+
 @app.get("/")
 def home(): return FileResponse(Path(__file__).parent / "static/index.html")
 
@@ -86,7 +105,7 @@ def claim(c: Claim): return sorter.sort([s[:1500] for s in c.statements])
 
 
 @app.get("/api/slips")
-def slips(): return {**SLIPS, "examples": EX}
+def slips(): return {**SLIPS, "examples": EX, "case_examples": EXAMPLES}
 
 
 @app.post("/api/ask")

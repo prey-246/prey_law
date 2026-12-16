@@ -94,7 +94,7 @@ def label():
     from fastapi import FastAPI, HTTPException
     from fastapi.responses import HTMLResponse
     from pydantic import BaseModel
-    html = (ROOT / "src/static/index.html").read_text(encoding="utf8"); ids = [r[0] for r in R + EXTRA]
+    html = (ROOT / "src/static/names.js").read_text(encoding="utf8"); ids = [r[0] for r in R + EXTRA]
     names = [(i, re.search(r'[{,]' + i + r':\["([^"]+)"', html).group(1)) for i in ids]   # same names as the app
     app = FastAPI(docs_url=None, redoc_url=None)
 

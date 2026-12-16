@@ -1,0 +1,14 @@
+{"lang": "en", "gold": ["late_pay", "fired"], "q": "The contractor did not pay me for two months and then removed me without notice."}
+{"lang": "en", "gold": ["overtime", "safety_gear"], "q": "We work 11 hours with no extra money and nobody gives us helmets."}
+{"lang": "en", "gold": ["late_pay"], "q": "My salary for October has still not come even though I asked many times."}
+{"lang": "hi", "gold": ["late_pay", "pf_esi"], "q": "ठेकेदार ने तीन महीने से पैसा नहीं दिया और पीएफ भी जमा नहीं किया।"}
+{"lang": "hi", "gold": ["overtime", "leave"], "q": "रोज 12 घंटे काम कराते हैं, एक्स्ट्रा पैसा नहीं देते और छुट्टी भी नहीं मिलती।"}
+{"lang": "hi", "gold": ["facilities"], "q": "साइट पर न पीने का पानी है और न शौचालय।"}
+{"lang": "hi-Latn", "gold": ["fired", "late_pay"], "q": "bina bataye kaam se nikal diya aur do mahine ka paisa bhi nahi diya"}
+{"lang": "hi-Latn", "gold": ["deductions", "overtime"], "q": "salary me se 800 kaat liye aur overtime ka paisa bhi nahi mila"}
+{"lang": "mr", "gold": ["late_pay", "letter"], "q": "दोन महिन्यांचा पगार मिळाला नाही आणि नियुक्ती पत्रही दिले नाही."}
+{"lang": "gu", "gold": ["fired", "late_pay"], "q": "મને નોટિસ વગર કાઢી મૂક્યો અને છેલ્લા મહિનાનો પગાર પણ ન આપ્યો."}
+{"lang": "ta", "gold": ["overtime", "leave"], "q": "தினமும் 12 மணி நேரம் வேலை, கூடுதல் பணம் இல்லை. விடுமுறையும் தருவதில்லை."}
+{"lang": "te", "gold": ["late_pay"], "q": "రెండు నెలలుగా జీతం రాలేదు, అడిగితే రేపు అంటున్నారు."}
+{"lang": "bn", "gold": ["late_pay", "safety_gear"], "q": "দুই মাস বেতন পাইনি। হেলমেট বা দস্তানাও দেয় না।"}
+{"lang": "en", "gold": [], "q": "The printer is broken and the coffee is cold."}

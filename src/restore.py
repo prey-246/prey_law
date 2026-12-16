@@ -59,13 +59,14 @@ def table():
     return T, en
 
 
-def restore(q):
-    """(language, question in its own script), or None if it is English or not in English letters."""
+def restore(q, lang=None):
+    """(language, question in its own script), or None if it is English or not in English letters.
+    `lang` fixes the language, for part of a message whose language is already known."""
     letters = [c for c in q if c.isalpha()]
     words = re.findall(r"[A-Za-z]+|\d+", q)[:60]
     if not letters or sum(c.isascii() for c in letters) < .9 * len(letters): return None
     T, en = table(); best = None
-    for l in ("en", *BLOCK):
+    for l in ([lang] if lang else ("en", *BLOCK)):
         total, out = HEAD.get(l, 0.0), []
         for w in words:
             if w.isdigit(): out.append(w); continue

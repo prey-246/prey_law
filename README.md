@@ -36,6 +36,7 @@ We set ourselves two more: **say "not sure" rather than guess**, because a wrong
 | **Two-language slip** | Finds the official sentence for a problem and shows it in any two available languages, with its source and date |
 | **"Check first" note** | Gives the main condition and the section of law |
 | **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
+| **Prepare my case** | Finds several problems in one message, asks only for what is missing, lists the papers to collect, and prints one page for the labour office |
 | **Group claim (Saanjhi Parchi)** | Turns several workers' statements, in different languages, into one draft of the official Form II |
 | **English-letter typing** | Understands "pagar nahi mila" as well as "पगार नहीं मिला" |
 | **Why this match?** | Shows which words Param 2 relied on |
@@ -61,9 +62,10 @@ The only AI model is **BharatGen `param2-embedding`**. All calls go through `src
 | When | Text sent | Instruction |
 |---|---|---|
 | Once, while building | Lines of the official releases, everyday example phrases, group-claim phrases, and phrases for topics Parchi does not cover | None |
-| Once, while building | The example questions and sample statements | `Retrieve text based on user query.` |
+| Once, while building | The example questions, example case messages and sample statements | `Retrieve text based on user query.` |
 | Each new question | The question. If it was typed in English letters, also the version in its own script | Same |
 | "Why this match?" pressed | The question, and copies with one word removed each time | Same |
+| Prepare my case | The message and each part of it, plus own-script versions if typed in English letters | Same |
 | Group claim | Each sentence of the statements, plus its own-script version if typed in English letters | Same |
 | Evaluation | The test questions | Same |
 
@@ -93,6 +95,20 @@ flowchart LR
 
 - **Why this match?** hides each word of the question in turn and shows which ones Param 2 relied on (leave-one-out). It makes one extra Param 2 call, only when pressed.
 - **QR slip** stores the slip's text inside the code, so it can be read without internet. Uses [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT), which is not AI.
+
+### Prepare my case
+
+![Two problems found in one message](extra/images/case.png)
+
+A real complaint is often several problems at once: "removed without telling me, and two months' pay is due".
+
+1. **Split.** Fixed rules cut the message at full stops, commas and joining words such as "and", "और" and "ஆனால்".
+2. **Match.** Param 2 matches each part, and the whole message, to a right. Unsure matches are not ticked, and the worker can change them. A part that matches nothing is shown to the worker, not dropped.
+3. **Ask.** Each right has its own short list of questions, written in advance. Durations and daily hours already in the message are filled in by fixed rules and marked for checking.
+4. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
+5. **Print.** One page set with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
+
+Only the message goes to the server and to Param 2. All other answers stay in the browser, and no files are uploaded. The questions and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
 
 ### Group claim (Saanjhi Parchi)
 
@@ -128,6 +144,13 @@ We looked at 20 public entries. Six were scheme finders, four answered farmers' 
 
 The first version worked but felt too simple. We ranked add-ons and built the group claim, the word highlighting, the QR slip, the keyword comparison and the measured error limit. We did not build contract checking, recorded voices, or Tamil and Punjabi slips.
 
+Later we looked at seven larger ideas. We combined three into "Prepare my case" (splitting a situation, follow-up questions, an evidence checklist) and took small parts of two more (which government's rules apply, and clearer source labels). We left out:
+
+- **Links from one right to the next**, such as injury to compensation to insurance. A wrong link could promise something the worker is not owed, so it needs a lawyer.
+- **Document uploads.** They add privacy risk, and reading them would need another AI model.
+- **State-by-state law.** We cannot check it in a day.
+- **Linking complaints across sites.**
+
 **Tried and dropped**
 
 | Attempt | Result |
@@ -155,6 +178,7 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 7. English-letter typing | Respelling the same questions cut right-first answers from 92% to 49% | Word lookup: 81% on that test |
 | 8. 31 chat-style messages, unseen | 16 of 25 right first, against 13 without the lookup | Added short forms, letter-by-letter backup, Nepali and Assamese: 18 of 25 |
 | 9. Honesty check | Reports did not say who wrote the test questions | Labelled them as AI-written and renamed the files |
+| 10. Messages with two problems | One slip can never answer both | "Prepare my case" found both in 17 of 26 unseen messages |
 
 ## Results
 
@@ -164,6 +188,7 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 |---|---|---|---|
 | 84 questions, 20 Indian languages and English (45 covered) | 82% (keyword search: 44%) | 7 of 35 | Yes |
 | 31 chat-style messages in English letters (25 covered) | 16 of 25 (no lookup: 13) | 1 of 11 | Yes |
+| 26 messages with two problems | Both found in 17 (one slip: 0; three choices: 16) | 2 of 42 | Yes |
 | 42 group-claim statements | 39 of 42 (keyword search: 14) | 0 of 32 | Yes |
 | 51 covered questions used for tuning | 84% (keyword search: 29%) | 0 of 38 | No |
 
@@ -203,6 +228,18 @@ We tested this on 31 casual messages written by AI to imitate chat typing, each 
 Only the first run is an unseen result ([first run](evaluation/typed_run1.md), [latest](evaluation/typed.md)). The fixes included short forms such as "nhi", and a few everyday Nepali and Assamese words, some of which appear in these messages. An AI coding tool marked the right answers before any output was seen.
 
 A second, larger check respells 111 covered questions by rule, with random misspellings: right first went from 49% to 81%, against 92% in their own script ([details](evaluation/roman.md)). Real typing is harder to predict. Urdu typed in English letters is read as Hindi.
+
+### Messages with more than one problem
+
+36 messages, 26 of them with two problems, written with an AI coding tool before the feature was built. This is the only run ([details](evaluation/case_run1.md)).
+
+| | Both problems found | Problems found | Extra ones suggested | Confident and wrong |
+|---|---|---|---|---|
+| One question, one slip | 0 of 26 | 28 of 60 | 4 | 1 of 18 |
+| One question, all three choices | 16 of 26 | 48 of 60 | 48 | 1 of 18 |
+| Prepare my case | 17 of 26 | 49 of 60 | 9 | 2 of 42 |
+
+It finds about as many problems as showing three choices, with far fewer wrong suggestions. The weak spot is short parts such as "no leave either". The injury note also appeared on four messages with no injury, so it is worded "if someone was hurt".
 
 ### Group-claim statements
 
@@ -259,6 +296,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `src/param2.py` | The only file that contacts a model |
 | `src/search.py`, `src/outside.py` | Search, confidence and refusals |
 | `src/restore.py`, `src/roman.py` | Word lookup for English-letter typing |
+| `src/case.py`, `src/facts.py`, `src/static/case.html` | Prepare my case |
 | `src/claim.py`, `src/grounds.py` | Group claim |
 | `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
 | `src/evaluate*.py`, `src/final_test.py` | The tests behind every table here |

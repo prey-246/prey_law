@@ -1,0 +1,36 @@
+{"lang": "en", "gold": ["late_pay", "leave"], "q": "They have not paid my wages since September and they refuse to give me a single day off."}
+{"lang": "en", "gold": ["fired", "gratuity"], "q": "I was told not to come back after six years of work and they will not give me gratuity."}
+{"lang": "en", "gold": ["equal_pay", "women_night"], "q": "Women get less than men for the same job and we are sent home alone after midnight shifts."}
+{"lang": "en", "gold": ["deductions", "pf_esi"], "q": "My employer cuts money for uniforms and has never opened a PF account for me."}
+{"lang": "en", "gold": ["min_wage", "facilities"], "q": "I earn only 180 rupees a day. There is no toilet at the site."}
+{"lang": "en", "gold": ["letter"], "q": "I have worked here a year but they never gave me an appointment letter."}
+{"lang": "en", "gold": ["late_pay"], "q": "My boss keeps promising to pay me next week but the money never comes."}
+{"lang": "hi", "gold": ["min_wage", "overtime"], "q": "दिन के सिर्फ 250 रुपये मिलते हैं और रात तक रुकने का कुछ नहीं मिलता।"}
+{"lang": "hi", "gold": ["fired", "letter"], "q": "मुझे अचानक नौकरी से निकाल दिया। मेरे पास नौकरी का कोई कागज भी नहीं है।"}
+{"lang": "hi", "gold": ["deductions", "leave"], "q": "बीमार पड़ने पर छुट्टी नहीं देते और पगार से पैसे काट लेते हैं।"}
+{"lang": "hi", "gold": ["late_pay", "safety_gear"], "q": "दो महीने से मजदूरी नहीं मिली। ऊंचाई पर काम है लेकिन सेफ्टी बेल्ट नहीं देते।"}
+{"lang": "hi", "gold": ["bonus"], "q": "दिवाली पर कंपनी ने किसी को बोनस नहीं दिया।"}
+{"lang": "hi-Latn", "gold": ["late_pay", "overtime"], "q": "teen mahine se salary nahi aayi aur roz 3 ghante extra kaam karwate hain bina paise ke"}
+{"lang": "hi-Latn", "gold": ["pf_esi", "leave"], "q": "pf nahi kaatte, chutti maango to mana kar dete hain"}
+{"lang": "hi-Latn", "gold": ["fired", "late_pay"], "q": "kal se mat aana bol diya aur pichla hisaab bhi nahi kiya"}
+{"lang": "hi-Latn", "gold": ["facilities", "safety_gear"], "q": "site pe peene ka pani nahi hai aur joote dastane bhi nahi dete"}
+{"lang": "hi-Latn", "gold": ["late_pay"], "q": "thekedar phone nahi uthata, mera ek mahine ka paisa baaki hai"}
+{"lang": "mr", "gold": ["overtime", "pf_esi"], "q": "रोज बारा तास काम करून घेतात पण जादा पैसे देत नाहीत. पीएफ पण भरत नाहीत."}
+{"lang": "mr", "gold": ["fired"], "q": "मला कोणतीही सूचना न देता कामावरून काढून टाकले."}
+{"lang": "gu", "gold": ["late_pay", "overtime"], "q": "ત્રણ મહિનાથી પગાર નથી મળ્યો. રોજ વધારે કલાક કામ કરાવે છે પણ પૈસા નથી આપતા."}
+{"lang": "gu", "gold": ["letter", "leave"], "q": "નોકરીનો કોઈ કાગળ આપ્યો નથી અને રજા પણ નથી આપતા."}
+{"lang": "ta", "gold": ["late_pay", "fired"], "q": "மூன்று மாத சம்பளம் தரவில்லை. கேட்டதற்கு வேலையை விட்டு நீக்கிவிட்டார்கள்."}
+{"lang": "ta", "gold": ["safety_gear", "facilities"], "q": "பாதுகாப்பு உபகரணங்கள் எதுவும் இல்லை. குடிக்க தண்ணீரும் இல்லை."}
+{"lang": "te", "gold": ["overtime", "leave"], "q": "రోజూ 12 గంటలు పని చేయిస్తారు కానీ అదనపు డబ్బు ఇవ్వరు. సెలవు కూడా ఇవ్వరు."}
+{"lang": "te", "gold": ["deductions"], "q": "నా జీతం నుండి కారణం చెప్పకుండా వెయ్యి రూపాయలు కట్ చేశారు."}
+{"lang": "kn", "gold": ["late_pay", "pf_esi"], "q": "ಎರಡು ತಿಂಗಳಿಂದ ಸಂಬಳ ಕೊಟ್ಟಿಲ್ಲ ಮತ್ತು ಪಿಎಫ್ ಕೂಡ ಕಟ್ಟಿಲ್ಲ."}
+{"lang": "kn", "gold": ["fired", "gratuity"], "q": "ಏಳು ವರ್ಷ ಕೆಲಸ ಮಾಡಿದ ಮೇಲೆ ನೋಟಿಸ್ ಇಲ್ಲದೆ ತೆಗೆದುಹಾಕಿದರು. ಗ್ರಾಚ್ಯುಟಿ ಕೊಟ್ಟಿಲ್ಲ."}
+{"lang": "ml", "gold": ["overtime", "leave"], "q": "എല്ലാ ദിവസവും പന്ത്രണ്ട് മണിക്കൂർ പണി, അധിക കൂലി ഇല്ല. അവധിയും തരില്ല."}
+{"lang": "ml", "gold": ["late_pay"], "q": "കഴിഞ്ഞ മാസത്തെ ശമ്പളം ഇതുവരെ കിട്ടിയില്ല."}
+{"lang": "bn", "gold": ["fired", "late_pay"], "q": "নোটিশ ছাড়াই কাজ থেকে বের করে দিয়েছে আর এক মাসের বেতনও দেয়নি।"}
+{"lang": "bn", "gold": ["equal_pay"], "q": "একই কাজ করি কিন্তু পুরুষদের চেয়ে আমাদের কম টাকা দেয়।"}
+{"lang": "pa", "gold": ["late_pay", "overtime"], "q": "ਦੋ ਮਹੀਨੇ ਤੋਂ ਤਨਖਾਹ ਨਹੀਂ ਮਿਲੀ। ਵਾਧੂ ਘੰਟੇ ਕੰਮ ਕਰਵਾਉਂਦੇ ਹਨ ਪਰ ਪੈਸੇ ਨਹੀਂ ਦਿੰਦੇ।"}
+{"lang": "or", "gold": ["late_pay", "safety_gear"], "q": "ଦୁଇ ମାସର ଦରମା ମିଳିନାହିଁ। ହେଲମେଟ୍ ମଧ୍ୟ ଦିଅନ୍ତି ନାହିଁ।"}
+{"lang": "ur", "gold": ["late_pay", "fired"], "q": "دو مہینے کی تنخواہ نہیں دی اور بغیر نوٹس کے نوکری سے نکال دیا۔"}
+{"lang": "en", "gold": [], "q": "The office internet is slow and my chair squeaks."}
+{"lang": "hi", "gold": [], "q": "मुझे पासपोर्ट बनवाना है और बैंक से लोन भी चाहिए।"}
