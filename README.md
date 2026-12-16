@@ -1,0 +1,273 @@
+# Parchi · पर्ची
+
+**A worker describes a problem in their own language. Parchi finds the government's own sentence about that right and shows it in two languages: theirs, and the one their employer or officer reads.**
+
+Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). The only AI model in the product is **Param 2 Embedding**.
+
+![A question typed in English letters, and the official sentence in Hindi and English](extra/images/slip.png)
+
+**Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
+
+## The problem
+
+**The task we were given:** in 24 hours, build a working product that helps real people in India, with Param 2 Embedding as the only AI model inside it. Param 2 turns text into numbers that capture its meaning, across 22 Indian languages and English.
+
+**The problem we chose:** millions of people in India work in a state whose language they do not speak. A worker who is not paid may not know the rule, and may not be able to explain it to a contractor or officer who speaks another language.
+
+With Parchi, an Odia speaker in Gujarat types "I have not been paid" in Odia, then shows the official sentence in Gujarati. The official sentences are not translated or written by AI: the government already published the same release in many languages. Param 2 finds the right sentence and pairs its versions.
+
+## Rules we worked under
+
+| Rule | What it meant for us |
+|---|---|
+| Param 2 is the only AI model allowed in the product | No chatbot, translation, re-ranking, speech or transliteration model. Everything else is plain code, counts and lookup tables |
+| A hidden model call means disqualification | All calls go through one file, every call is listed below, and a test checks this |
+| No generated text | Parchi shows published sentences and fixed text written in advance. It never writes an answer |
+| 24 hours, 1 or 2 people | Small, fixed content instead of thousands of unchecked pages |
+| API access ends at 6 pm on 17 December | Slips and stored examples work without the API. New questions fall back to keyword matching, and the page says so |
+| The API key must stay private | It is read from the server's environment and never sent to the browser |
+
+We set ourselves two more: **say "not sure" rather than guess**, because a wrong legal answer does harm, and **report failures as well as scores**.
+
+## What we built
+
+| Feature | What it does |
+|---|---|
+| **Two-language slip** | Finds the official sentence for a problem and shows it in any two available languages, with its source and date |
+| **"Check first" note** | Gives the main condition and the section of law |
+| **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
+| **Group claim (Saanjhi Parchi)** | Turns several workers' statements, in different languages, into one draft of the official Form II |
+| **English-letter typing** | Understands "pagar nahi mila" as well as "पगार नहीं मिला" |
+| **Why this match?** | Shows which words Param 2 relied on |
+| **QR slip** | Holds the slip's text inside the code, so it can be read without internet |
+| **Keyword comparison** | Switches the group claim to ordinary keyword search, to show what Param 2 adds |
+
+## Run it
+
+```
+pip install -r requirements.txt
+cp .env.example .env        # then add your key as PARAM_API_KEY
+python -m uvicorn src.app:app --port 8017
+```
+
+Without a key, browsing, slips and the example questions still work. New questions use word matching only, and the page says so.
+
+`python -m unittest discover tests` runs the checks.
+
+## Every call to a model
+
+The only AI model is **BharatGen `param2-embedding`**. All calls go through `src/param2.py`.
+
+| When | Text sent | Instruction |
+|---|---|---|
+| Once, while building | Lines of the official releases, everyday example phrases, group-claim phrases, and phrases for topics Parchi does not cover | None |
+| Once, while building | The example questions and sample statements | `Retrieve text based on user query.` |
+| Each new question | The question. If it was typed in English letters, also the version in its own script | Same |
+| "Why this match?" pressed | The question, and copies with one word removed each time | Same |
+| Group claim | Each sentence of the statements, plus its own-script version if typed in English letters | Same |
+| Evaluation | The test questions | Same |
+
+`python -m unittest discover tests` checks that Param 2's address is the only one contacted and that no other model library is included. The optional Speak button uses the browser's own speech input, for accessibility only. It may send audio to the browser's maker.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A["Question in any supported language"] --> B{"Typed in English letters?"}
+  B -- yes --> C["Word lookup restores its script"]
+  B -- no --> D["Param 2 Embedding"]
+  C --> D
+  D --> E["Compare with 22 rights, plus a small keyword boost"]
+  E --> F{"Clear enough?"}
+  F -- yes --> G["One slip, two languages"]
+  F -- unsure --> H["Pick from three"]
+  F -- no --> I["Not covered: call 15100"]
+```
+
+1. **Pair.** Param 2 compares each English line with each translated line. Plain code keeps the best pairing in document order (`src/align.py`). Matching by line number would have been wrong: the Gujarati and Telugu versions are shifted.
+2. **Check.** Code drops untranslated lines, weak pairs and lines about the law before the reform, and compares the numbers in each pair.
+3. **Search.** Each right has one Param 2 "typical point", built equally from official and everyday wording. BM25 keyword search adds a small boost.
+4. **Decide.** Plain thresholds choose between one slip, "not sure, pick one", and "not covered, call 15100". Phrases for other topics, such as office annoyances, help it refuse. The closest other rights are always shown.
+
+### On every slip
+
+- **Why this match?** hides each word of the question in turn and shows which ones Param 2 relied on (leave-one-out). It makes one extra Param 2 call, only when pressed.
+- **QR slip** stores the slip's text inside the code, so it can be read without internet. Uses [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT), which is not AI.
+
+### Group claim (Saanjhi Parchi)
+
+Workers at one site each write what happened in their own language. Param 2 sorts each sentence under the six grounds of Form II (rule 49, Wages (Central) Rules, 2026). Plain code checks that pay periods match and lists missing details. The page then drafts one form with everyone's original words attached.
+
+- The sorter asks the worker to confirm whenever it is unsure. Each ground can be changed by hand.
+- Only the statements go to the server and to Param 2. Names, amounts and dates stay in the browser.
+- The draft is not filed and has not been checked by a lawyer. The central form covers central-sphere workplaces only.
+- The sample workers, contractor, site and amounts are invented. We changed three of their languages (to Gujarati, Malayalam and Kannada) after seeing that keyword search could also handle the first set. Judge the comparison by the table below, not by the sample.
+
+![Group claim: what the sample workers share](extra/images/claim.png)
+
+*Invented sample data, before anyone confirms the unsure matches. Workers 1 and 6 are left out until someone checks them, and worker 5 because the pay period differs.*
+
+### Hosting
+
+`app.py` is the entry point (laid out for Vercel; not deployed yet). Set `PARAM_API_KEY` as an environment variable on the host; it is never sent to the browser.
+
+- Each visitor can send 20 requests a minute, and each server instance stops after 4,000 texts a day (`PARAM_DAILY_TEXTS`). These counts are kept in memory, so they reset when an instance restarts.
+- If Param 2 is unreachable or the limit is reached, the site falls back to keyword matching and says so. Stored examples keep working.
+
+## Ideas we considered
+
+We looked at 20 public entries. Six were scheme finders, four answered farmers' questions and four handled complaints. None covered worker rights. Private entries are not visible to us.
+
+| Idea | Why we did not choose it |
+|---|---|
+| Government scheme finder | The most crowded idea, and the main scheme site's terms do not allow scraping |
+| Farmer questions | Noisy data, and wrong pesticide advice is dangerous |
+| Merging repeated complaints | Several teams were doing it, and government systems already detect repeats |
+| Scam message matcher | Good fallback, but WhatsApp and Truecaller already do this |
+| **Two-language rights slip** | **Chosen:** a clear need, official text in many languages, and small enough to check |
+
+The first version worked but felt too simple. We ranked add-ons and built the group claim, the word highlighting, the QR slip, the keyword comparison and the measured error limit. We did not build contract checking, recorded voices, or Tamil and Punjabi slips.
+
+**Tried and dropped**
+
+| Attempt | Result |
+|---|---|
+| Pairing translations by line number | Wrong: the Gujarati and Telugu versions are shifted |
+| Two published corrections for search scores (hubness and language centring) | No gain |
+| Converting English-letter Hindi letter by letter, on its own | No gain. It became useful only as a backup to the word lookup |
+| Adding English-letter phrases to the search index | Fewer wrong refusals, but more wrong picks |
+| A separate reference point for English-letter questions | Worse |
+| Fine-tuning Param 2 | Not tried: it could count as a different model |
+| A transliteration model, as in an earlier project of ours | Not allowed here, so we built a lookup table |
+
+We also ran the public Param 2 weights on our own machine as a possible backup. Its vectors matched the API's on 149 test texts (similarity 0.9999 or higher). **The product does not use it.**
+
+## What changed and why
+
+| Step | What we found | What we changed |
+|---|---|---|
+| 1. First version | Best-match scoring gave 4 wrong answers out of 39 confident ones | Balanced "typical points" for each right: 0 of 38 on the same questions |
+| 2. Legal check | Some slips could mislead. The release says "8 -12 hours per day"; the Code says eight | Hid that sentence, removed an unclear safety line, added "Check first" notes |
+| 3. Group claim | Param 2 sorted 39 of 42 statements correctly; keyword search 14 | Unsure matches always ask the worker |
+| 4. Design | The page looked too plain | New design inspired by BharatGen's site. Parchi is independent and does not use their logo |
+| 5. Final test, 84 unseen questions | 7 of 35 confident answers were wrong. Office problems and dismissal had no place to go | Added topics to refuse, then a slip for losing a job |
+| 6. Getting ready to host | A failed API or a busy day could break the site | Request limits, security headers, and a labelled keyword fallback |
+| 7. English-letter typing | Respelling the same questions cut right-first answers from 92% to 49% | Word lookup: 81% on that test |
+| 8. 31 chat-style messages, unseen | 16 of 25 right first, against 13 without the lookup | Added short forms, letter-by-letter backup, Nepali and Assamese: 18 of 25 |
+| 9. Honesty check | Reports did not say who wrote the test questions | Labelled them as AI-written and renamed the files |
+
+## Results
+
+**In short**
+
+| Test | Right first | Confident and wrong | Unseen? |
+|---|---|---|---|
+| 84 questions, 20 Indian languages and English (45 covered) | 82% (keyword search: 44%) | 7 of 35 | Yes |
+| 31 chat-style messages in English letters (25 covered) | 16 of 25 (no lookup: 13) | 1 of 11 | Yes |
+| 42 group-claim statements | 39 of 42 (keyword search: 14) | 0 of 32 | Yes |
+| 51 covered questions used for tuning | 84% (keyword search: 29%) | 0 of 38 | No |
+
+**All test questions were written by AI, and an AI coding tool marked the right answers.** They show how Parchi behaves, not how it would do with real workers.
+
+### Final test: 84 questions in 20 Indian languages and English
+
+The questions were written by AI, not by workers, so they do not show how Parchi does with real users. The right answers were marked with an AI coding tool before any Parchi output was seen; speakers of each language have not checked them. 45 questions match a right on Parchi and 39 do not.
+
+| | Right first (of 45) | In top 3 |
+|---|---|---|
+| Keyword search only | 44% | 64% |
+| Param 2 only | 82% | 91% |
+| Product | 82% | 93% |
+
+**Run 1, unseen questions:** confident answers were wrong 7 of 35 times, so the true error rate on similar AI-written questions is at most 35% (95% confidence). The rate with real workers is unknown. Parchi refused 22 of the 39 questions it does not cover. [Full result](evaluation/final_results_run1.md).
+
+Run 1 showed two gaps: everyday office problems, and being fired, which Parchi had no slip for. We then added topics Parchi can recognise as not covered (`src/outside.py`). Run 2 on the same questions: 3 of 30 wrong, 35 of 39 refused. It also wrongly refused 6 of the 45 covered questions, up from 1. We then added a slip for losing a job and marked it as a right answer for 17 questions. Run 3: 3 of 42 confident answers wrong. Runs 2 and 3 are **not** unseen tests. The labels used in run 1 are in `evaluation/final_run1.jsonl`. Every run is logged in `evaluation/final_runs.jsonl`.
+
+### Questions typed in English letters
+
+Many people type "pagar nahi mila", not "पगार नहीं मिला". Param 2 handles this much less well than native script. Parchi first looks up each word by how it sounds in a word list counted from official press releases, restores the script, and averages the Param 2 vectors of both spellings. The page shows how it read the question.
+
+This is a lookup table with fixed spelling rules (`src/roman.py`, `src/restore.py`). It uses no AI model and nothing is trained. Word counts come from [PIB Parallel](https://huggingface.co/datasets/micahchoo/pib-parallel) press releases, November 2025.
+
+A word the list does not contain is spelled out letter by letter in the same script.
+
+We tested this on 31 casual messages written by AI to imitate chat typing, each with its own-script version beside it. No worker typed them, so this is not proof of how it handles real typing. 25 are covered by Parchi.
+
+| 25 covered messages | Right first | In top 3 | Confident and wrong |
+|---|---|---|---|
+| Own script | 19 | 24 | 1 of 16 |
+| English letters, no lookup | 13 | 16 | 3 of 10 |
+| English letters, with lookup, **first run, unseen** | **16** | **20** | 1 of 11 |
+| English letters, after fixing what that run showed | 18 | 23 | 0 of 10 |
+
+Only the first run is an unseen result ([first run](evaluation/typed_run1.md), [latest](evaluation/typed.md)). The fixes included short forms such as "nhi", and a few everyday Nepali and Assamese words, some of which appear in these messages. An AI coding tool marked the right answers before any output was seen.
+
+A second, larger check respells 111 covered questions by rule, with random misspellings: right first went from 49% to 81%, against 92% in their own script ([details](evaluation/roman.md)). Real typing is harder to predict. Urdu typed in English letters is read as Hindi.
+
+### Group-claim statements
+
+42 statements drafted with an AI coding tool ([details](evaluation/claims.md)). The first run got 39 right. The English-letter lookup, added later, made it 40.
+
+| Statements | Param 2, first run | Param 2, now | Keyword search |
+|---|---|---|---|
+| All | 39 of 42 | 40 of 42 | 14 of 42 |
+| Languages with example phrases | 19 of 22 | 20 of 22 | 10 of 22 |
+| Languages without any | 20 of 20 | 20 of 20 | 4 of 20 |
+
+### Tuning questions
+
+**These are tuning results, not a final test.** The thresholds were set on these questions. Full output and every failure: [evaluation/results.md](evaluation/results.md).
+
+On 51 answerable questions:
+
+| System | Right answer first | In top 3 |
+|---|---|---|
+| Keyword search only | 29% | 51% |
+| Param 2 only | 86% | 94% |
+| Param 2 + keywords (product) | 84% | 94% |
+
+| Scoring | Confident slips | Wrong |
+|---|---|---|
+| Best single match (first version) | 39 | 4 |
+| Balanced, centred prototypes (now) | 38 | 0 |
+
+The prototype scoring is adapted from [SimpleShot](https://arxiv.org/abs/1911.04623) (2019). When each of our 85 example phrases was hidden in turn, the right answer came first 75 times, against 64 before. It did not improve ranking on the 51 questions. Its benefit there was knowing when to be unsure.
+
+The questions were drafted with an AI coding tool, not collected from workers. This test does not use the word lookup; without it, Hindi typed in English letters is the weakest case: 5 of 9 right first. Official releases may have been in Param 2's training data.
+
+## Languages
+
+- **Slips** (counting the main sentence of each right): English, Hindi, Gujarati, Telugu, Kannada, Malayalam, Urdu and Odia for 20 rights; Assamese for 19, Bengali for 8, Marathi for 4. The 21st, working hours, shows a note only.
+- **Losing your job** comes from a different official release and is available in English, Hindi, Gujarati and Malayalam only. The one-month notice rule is in our "Check first" note, taken from section 70 of the Industrial Relations Code, because that release does not state it.
+- **Questions tested:** English, Hindi, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia, Urdu, Assamese, Nepali, Konkani, Bodo, Dogri, Kashmiri, Sanskrit, Santali and Sindhi. Many have only four questions each. Typed in English letters: Hindi, Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, and one message each in Urdu, Assamese and Nepali.
+- Maithili and Manipuri, the other two Param 2 languages, can be typed but are untested.
+
+## Limits
+
+- The text is a government announcement of 21 November 2025, not the full law. Some lines were written about one sector, and the page says which.
+- Each slip has a "Check first" note with the main condition and law section. We drafted these notes with an AI coding tool from the Codes and 2026 Central Rules. They are not official text, and no lawyer has reviewed them.
+- The release says "8 -12 hours per day", but the Code says eight, so that sentence is never shown.
+- No real worker has used or tested Parchi yet. Every test question so far was written by AI.
+- No speaker of each language has checked the pairs, notes or test labels.
+- State rules may differ. Parchi does not give legal advice.
+
+## Files
+
+| Path | What is there |
+|---|---|
+| `app.py`, `src/app.py` | Hosting entry point, and the web server |
+| `src/param2.py` | The only file that contacts a model |
+| `src/search.py`, `src/outside.py` | Search, confidence and refusals |
+| `src/restore.py`, `src/roman.py` | Word lookup for English-letter typing |
+| `src/claim.py`, `src/grounds.py` | Group claim |
+| `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
+| `src/evaluate*.py`, `src/final_test.py` | The tests behind every table here |
+| `data/` | Slips, stored Param 2 vectors and the word list |
+| `evaluation/` | Test questions, results and run logs |
+
+## Credits
+
+- Official text: Press Information Bureau, Government of India, [release 2192463](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463), used under [PIB's policy](https://pib.gov.in/Content/102_2_Copyright-Policy.aspx). Only spacing and bullets were changed.
+- Dataset: [PIB Parallel](https://huggingface.co/datasets/micahchoo/pib-parallel).
+- Libraries: FastAPI, Uvicorn, NumPy, httpx; pandas and PyArrow for building. Fonts: Google Noto.
+- Built with Claude Code.

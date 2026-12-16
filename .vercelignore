@@ -1,0 +1,10 @@
+.env
+.cache/
+.claude/
+reports/
+research_notes/
+evaluation/
+tests/
+*.pdf
+start_backup.ps1
+requirements-build.txt

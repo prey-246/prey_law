@@ -1,0 +1,3 @@
+{"time": "2026-12-17 04:21", "thresholds": {"near": 0.63, "sure": 0.24, "maybe": 0.22, "gap": 0.1}, "questions": 84, "confident": 35, "wrong": 7, "data": "88218f91babe", "index": "2badf3863e52"}
+{"time": "2026-12-17 04:23", "thresholds": {"out": 0.02, "near": 0.63, "sure": 0.24, "maybe": 0.22, "gap": 0.1}, "questions": 84, "confident": 30, "wrong": 3, "data": "88218f91babe", "index": "2badf3863e52"}
+{"time": "2026-12-17 04:25", "thresholds": {"out": 0.02, "near": 0.63, "sure": 0.24, "maybe": 0.22, "gap": 0.1}, "questions": 84, "confident": 42, "wrong": 3, "data": "a750e806d242", "index": "f79ac1ffcc9b"}

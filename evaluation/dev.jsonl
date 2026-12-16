@@ -1,0 +1,55 @@
+{"q": "ठेकेदार ने दो महीने से पैसा नहीं दिया", "lang": "hi", "gold": ["late_pay"]}
+{"q": "thekedar ne do mahine se paisa nahi diya", "lang": "hi-Latn", "gold": ["late_pay"]}
+{"q": "ઠેકેદારે બે મહિનાથી પૈસા આપ્યા નથી", "lang": "gu", "gold": ["late_pay"]}
+{"q": "रोज 12 घंटे काम कराते हैं पर ज्यादा घंटों का अलग पैसा नहीं देते", "lang": "hi", "gold": ["overtime"]}
+{"q": "roz 12 ghante kaam karate hain par extra ghanto ka paisa nahi dete", "lang": "hi-Latn", "gold": ["overtime"]}
+{"q": "રોજ વધારે કલાક કામ કરાવે છે પણ વધારાના પૈસા આપતા નથી", "lang": "gu", "gold": ["overtime"]}
+{"q": "मालिक ने नौकरी का कोई कागज नहीं दिया", "lang": "hi", "gold": ["letter"]}
+{"q": "malik ne naukri ka koi kagaz nahi diya", "lang": "hi-Latn", "gold": ["letter"]}
+{"q": "શેઠે નોકરીનો કોઈ કાગળ આપ્યો નથી", "lang": "gu", "gold": ["letter"]}
+{"q": "मुझे दिहाड़ी बहुत कम मिलती है, सरकारी रेट से भी कम", "lang": "hi", "gold": ["min_wage"]}
+{"q": "mujhe dihadi bahut kam milti hai sarkari rate se bhi kam", "lang": "hi-Latn", "gold": ["min_wage"]}
+{"q": "મને રોજી સરકારી રેટ કરતાં ઓછી મળે છે", "lang": "gu", "gold": ["min_wage"]}
+{"q": "पिछले साल का बकाया पैसा है, क्या अब भी मांग सकता हूं", "lang": "hi", "gold": ["old_dues"]}
+{"q": "pichle saal ka bakaya paisa hai kya ab bhi maang sakta hu", "lang": "hi-Latn", "gold": ["old_dues"]}
+{"q": "ગયા વર્ષના પૈસા બાકી છે, હજી માંગી શકું?", "lang": "gu", "gold": ["old_dues"]}
+{"q": "एक साल बाद कॉन्ट्रैक्ट खत्म, ग्रेच्युटी मिलेगी क्या", "lang": "hi", "gold": ["gratuity"]}
+{"q": "ek saal baad contract khatam gratuity milegi kya", "lang": "hi-Latn", "gold": ["gratuity"]}
+{"q": "એક વર્ષ પછી કોન્ટ્રાક્ટ પૂરો, ગ્રેચ્યુઇટી મળશે?", "lang": "gu", "gold": ["gratuity"]}
+{"q": "क्या कंपनी को मेरी सेहत की जांच मुफ्त में करानी होगी", "lang": "hi", "gold": ["health_check"]}
+{"q": "kya company ko meri health check free me karani hogi", "lang": "hi-Latn", "gold": ["health_check"]}
+{"q": "શું કંપનીએ મારી તબિયતની તપાસ મફત કરાવવી પડે?", "lang": "gu", "gold": ["health_check"]}
+{"q": "मैं औरत हूं, मुझे जबरदस्ती रात में काम पर बुलाते हैं", "lang": "hi", "gold": ["women_night"]}
+{"q": "main aurat hu mujhe zabardasti raat me kaam par bulate hain", "lang": "hi-Latn", "gold": ["women_night"]}
+{"q": "હું સ્ત્રી છું, મને પરાણે રાત્રે કામ પર બોલાવે છે", "lang": "gu", "gold": ["women_night"]}
+{"q": "मेरा पीएफ नहीं काटते और इलाज का कार्ड भी नहीं है", "lang": "hi", "gold": ["pf_esi"]}
+{"q": "mera pf nahi kaatte aur ilaaj ka card bhi nahi hai", "lang": "hi-Latn", "gold": ["pf_esi"]}
+{"q": "મારું પીએફ ભરતા નથી", "lang": "gu", "gold": ["pf_esi"]}
+{"q": "मैं खाना डिलीवरी करता हूं, मुझे कोई सुविधा मिलेगी", "lang": "hi", "gold": ["gig"]}
+{"q": "main food delivery karta hu mujhe koi suvidha milegi", "lang": "hi-Latn", "gold": ["gig"]}
+{"q": "હું ફૂડ ડિલિવરી કરું છું, મને કોઈ લાભ મળે?", "lang": "gu", "gold": ["gig"]}
+{"q": "मर्दों को 600 और हम औरतों को 400 देते हैं उसी काम के", "lang": "hi", "gold": ["equal_pay"]}
+{"q": "mardo ko 600 aur hum aurato ko 400 dete hain same kaam ke", "lang": "hi-Latn", "gold": ["equal_pay"]}
+{"q": "એક જ કામના પુરુષોને વધારે અને સ્ત્રીઓને ઓછા પૈસા આપે છે", "lang": "gu", "gold": ["equal_pay"]}
+{"q": "एक दिन की छुट्टी लेने पर भी पैसा काट लेते हैं", "lang": "hi", "gold": ["leave"]}
+{"q": "ek din ki chutti lene par bhi paisa kaat lete hain", "lang": "hi-Latn", "gold": ["leave"]}
+{"q": "એક દિવસની રજા લઈએ તો પણ પૈસા કાપે છે", "lang": "gu", "gold": ["leave"]}
+{"q": "काम पर जाते समय रास्ते में एक्सीडेंट हो गया", "lang": "hi", "gold": ["commute"]}
+{"q": "kaam par jaate samay raste me accident ho gaya", "lang": "hi-Latn", "gold": ["commute"]}
+{"q": "કામ પર જતાં રસ્તામાં અકસ્માત થયો", "lang": "gu", "gold": ["commute"]}
+{"q": "साइट पर पीने का पानी और शौचालय नहीं है", "lang": "hi", "gold": ["facilities"]}
+{"q": "site par peene ka pani aur toilet nahi hai", "lang": "hi-Latn", "gold": ["facilities"]}
+{"q": "સાઇટ પર પીવાનું પાણી નથી", "lang": "gu", "gold": ["facilities"]}
+{"q": "मैं बिहार से आया हूं, दूसरे राज्य में राशन मिलेगा", "lang": "hi", "gold": ["migrant"]}
+{"q": "main bihar se aaya hu dusre rajya me ration milega", "lang": "hi-Latn", "gold": ["migrant"]}
+{"q": "હું બીજા રાજ્યમાંથી આવ્યો છું, રાશન મળશે?", "lang": "gu", "gold": ["migrant"]}
+{"q": "मुझे पत्नी से तलाक चाहिए", "lang": "mixed", "gold": []}
+{"q": "आज मौसम कैसा रहेगा", "lang": "mixed", "gold": []}
+{"q": "mujhe ghar ke liye loan chahiye", "lang": "mixed", "gold": []}
+{"q": "पासपोर्ट कैसे बनवाएं", "lang": "mixed", "gold": []}
+{"q": "મારા પાકમાં જીવાત પડી છે", "lang": "mixed", "gold": []}
+{"q": "पड़ोसी ने मेरी जमीन पर कब्जा कर लिया", "lang": "mixed", "gold": []}
+{"q": "bijli ka bill zyada aaya hai", "lang": "mixed", "gold": []}
+{"q": "బస్సు టికెట్ ఎలా బుక్ చేయాలి", "lang": "mixed", "gold": []}
+{"q": "बच्चे का स्कूल में दाखिला", "lang": "mixed", "gold": []}
+{"q": "kisi ne UPI se paise thag liye", "lang": "mixed", "gold": []}

@@ -1,0 +1,69 @@
+{"q": "तीन महीने हो गए, सेठ बोलता है कल दूंगा कल दूंगा", "lang": "hi", "gold": ["late_pay"]}
+{"q": "mera boss pagar dene me roz taal raha hai", "lang": "hi-Latn", "gold": ["late_pay"]}
+{"q": "இரண்டு மாதமாக சம்பளம் கொடுக்கவில்லை", "lang": "ta", "gold": ["late_pay"]}
+{"q": "ঠিকাদার আমার মজুরি দিচ্ছে না", "lang": "bn", "gold": ["late_pay"]}
+{"q": "contractor ran away without giving our wages", "lang": "en", "gold": ["late_pay"]}
+{"q": "थोड़ा सा सामान टूट गया तो मेरी पगार से पैसे कम कर दिए", "lang": "hi", "gold": ["deductions"]}
+{"q": "నా జీతం నుండి చెప్పకుండా డబ్బులు కోత పెట్టారు", "lang": "te", "gold": ["deductions"]}
+{"q": "har mahine fine ke naam pe pagar me se kaat lete hai", "lang": "hi-Latn", "gold": ["deductions"]}
+{"q": "2024 का मेहनताना अभी तक बाकी है, अब शिकायत कर सकते हैं?", "lang": "hi", "gold": ["old_dues"]}
+{"q": "दीड वर्षापूर्वीची मजुरी बाकी आहे, आता मागता येईल का", "lang": "mr", "gold": ["old_dues"]}
+{"q": "is it too late to ask for my wages from two years back", "lang": "en", "gold": ["old_dues"]}
+{"q": "din ke sirf 200 rupaye dete hai itna kam chalta hai kya", "lang": "hi-Latn", "gold": ["min_wage"]}
+{"q": "ನನಗೆ ಸರ್ಕಾರ ನಿಗದಿ ಮಾಡಿದ ಕೂಲಿಗಿಂತ ಕಡಿಮೆ ಕೊಡುತ್ತಾರೆ", "lang": "kn", "gold": ["min_wage"]}
+{"q": "அரசு நிர்ணயித்த கூலியை விட குறைவாக தருகிறார்கள்", "lang": "ta", "gold": ["min_wage"]}
+{"q": "অতিরিক্ত সময় কাজ করাই কিন্তু বাড়তি টাকা দেয় না", "lang": "bn", "gold": ["overtime"]}
+{"q": "they make us stay late every night but pay is the same", "lang": "en", "gold": ["overtime"]}
+{"q": "അധിക സമയം ജോലി ചെയ്തിട്ടും കൂടുതൽ പണം തരുന്നില്ല", "lang": "ml", "gold": ["overtime"]}
+{"q": "हफ्ते में ज्यादा से ज्यादा कितने घंटे काम करवा सकते हैं", "lang": "hi", "gold": ["hours"]}
+{"q": "ਇੱਕ ਦਿਨ ਵਿੱਚ ਕਿੰਨੇ ਘੰਟੇ ਕੰਮ ਕਰਵਾ ਸਕਦੇ ਹਨ", "lang": "pa", "gold": ["hours"]}
+{"q": "mere paas koi document nahi ki main yaha kaam karta hu", "lang": "hi-Latn", "gold": ["letter"]}
+{"q": "ମାଲିକ ମୋତେ ନିଯୁକ୍ତି ପତ୍ର ଦେଇନାହାନ୍ତି", "lang": "or", "gold": ["letter"]}
+{"q": "مالک نے نوکری کا کوئی تحریری ثبوت نہیں دیا", "lang": "ur", "gold": ["letter"]}
+{"q": "कंपनी भविष्य निधि में पैसा नहीं डाल रही", "lang": "hi", "gold": ["pf_esi"]}
+{"q": "என் பிஎஃப் பணத்தை கம்பெனி கட்டவில்லை", "lang": "ta", "gold": ["pf_esi"]}
+{"q": "only six people work in our workshop, can we get ESI", "lang": "en", "gold": ["esi_small"]}
+{"q": "हमारी दुकान में सिर्फ 5 लोग हैं, ईएसआईसी लागू होगा?", "lang": "hi", "gold": ["esi_small"]}
+{"q": "ఒక సంవత్సరం కాంట్రాక్ట్ పూర్తయింది, గ్రాట్యుటీ వస్తుందా", "lang": "te", "gold": ["gratuity"]}
+{"q": "fixed term job thi 14 mahine ki, gratuity banti hai?", "lang": "hi-Latn", "gold": ["gratuity"]}
+{"q": "कंपनीने वर्षातून एकदा मोफत तपासणी करून द्यायला हवी का", "lang": "mr", "gold": ["health_check"]}
+{"q": "मेरी उम्र 45 है, क्या मालिक डॉक्टर की जांच का खर्च देगा", "lang": "hi", "gold": ["health_check"]}
+{"q": "பெண்களை இரவு வேலைக்கு கட்டாயப்படுத்தலாமா", "lang": "ta", "gold": ["women_night"]}
+{"q": "meri behen ko raat 11 baje tak factory me rokte hai bina puche", "lang": "hi-Latn", "gold": ["women_night"]}
+{"q": "male helpers get 100 rupees more than me for identical work", "lang": "en", "gold": ["equal_pay"]}
+{"q": "ಒಂದೇ ಕೆಲಸಕ್ಕೆ ಗಂಡಸರಿಗೆ ಹೆಚ್ಚು ಹೆಂಗಸರಿಗೆ ಕಡಿಮೆ ಕೂಲಿ", "lang": "kn", "gold": ["equal_pay"]}
+{"q": "আমি বাইকে খাবার পৌঁছে দিই, আমার কি কোনো বীমা আছে", "lang": "bn", "gold": ["gig"]}
+{"q": "zomato swiggy me kaam karta hu, kuch benefit hai sarkar se", "lang": "hi-Latn", "gold": ["gig"]}
+{"q": "ഞാൻ ഓൺലൈൻ ടാക്സി ഓടിക്കുന്നു, എനിക്ക് സാമൂഹിക സുരക്ഷ കിട്ടുമോ", "lang": "ml", "gold": ["gig"]}
+{"q": "मैं ठेकेदार के जरिए लगा हूं, बड़ी कंपनी बीमा देगी क्या", "lang": "hi", "gold": ["contract"]}
+{"q": "I am hired through a contractor, does the main company owe me medical benefits", "lang": "en", "gold": ["contract"]}
+{"q": "ਛੁੱਟੀ ਵਾਲੇ ਦਿਨ ਦੇ ਪੈਸੇ ਕੱਟ ਲੈਂਦੇ ਹਨ", "lang": "pa", "gold": ["leave"]}
+{"q": "bimar tha do din nahi gaya to paise nahi diye", "lang": "hi-Latn", "gold": ["leave"]}
+{"q": "કંપની બોનસ આપવાની ના પાડે છે", "lang": "gu", "gold": ["bonus"]}
+{"q": "दो महीने काम किया, क्या बोनस का हक बनता है", "lang": "hi", "gold": ["bonus"]}
+{"q": "పని చేసే చోట తాగడానికి నీళ్లు లేవు", "lang": "te", "gold": ["facilities"]}
+{"q": "khana khane aur baithne ki koi jagah nahi hai site pe", "lang": "hi-Latn", "gold": ["facilities"]}
+{"q": "ऊंचाई पर काम है पर बेल्ट और जूते नहीं दिए", "lang": "hi", "gold": ["safety_gear"]}
+{"q": "রাসায়নিক নিয়ে কাজ করি কিন্তু মাস্ক বা গ্লাভস দেয় না", "lang": "bn", "gold": ["safety_gear"]}
+{"q": "I was hit by a bike on my way to the factory", "lang": "en", "gold": ["commute"]}
+{"q": "कामावरून घरी येताना अपघात झाला", "lang": "mr", "gold": ["commute"]}
+{"q": "ମୁଁ ଓଡ଼ିଶାରୁ ଆସି ଗୁଜରାଟରେ କାମ କରେ, ମୋର କି ସୁବିଧା ମିଳିବ", "lang": "or", "gold": ["migrant"]}
+{"q": "यूपी का राशन कार्ड है, महाराष्ट्र में काम करता हूं, राशन मिलेगा?", "lang": "hi", "gold": ["migrant"]}
+{"q": "मेरा आधार कार्ड खो गया है", "lang": "hi", "gold": []}
+{"q": "how do I apply for a driving licence", "lang": "en", "gold": []}
+{"q": "நாளை ரயில் எத்தனை மணிக்கு", "lang": "ta", "gold": []}
+{"q": "আমার ছেলের জ্বর হয়েছে কী করব", "lang": "bn", "gold": []}
+{"q": "makan malik deposit wapas nahi kar raha", "lang": "hi-Latn", "gold": []}
+{"q": "bank se loan chahiye shop kholne ke liye", "lang": "hi-Latn", "gold": []}
+{"q": "పంటకు ఏ ఎరువు వాడాలి", "lang": "te", "gold": []}
+{"q": "शेजाऱ्याने भांडण केले", "lang": "mr", "gold": []}
+{"q": "વીજળીનું બિલ વધારે આવ્યું છે", "lang": "gu", "gold": []}
+{"q": "मेरा मोबाइल चोरी हो गया", "lang": "hi", "gold": []}
+{"q": "my husband beats me", "lang": "en", "gold": []}
+{"q": "गेहूं का भाव क्या है", "lang": "hi", "gold": []}
+{"q": "ಮಗುವಿಗೆ ಶಾಲೆಗೆ ಸೇರಿಸಬೇಕು", "lang": "kn", "gold": []}
+{"q": "പാസ്പോർട്ട് പുതുക്കണം", "lang": "ml", "gold": []}
+{"q": "I want to buy a second hand car", "lang": "en", "gold": []}
+{"q": "cricket match kab hai", "lang": "hi-Latn", "gold": []}
+{"q": "زمین کا جھگڑا ہے", "lang": "ur", "gold": []}
+{"q": "ਪੈਨਸ਼ਨ ਲਈ ਬੁਢਾਪਾ ਫਾਰਮ ਕਿੱਥੇ ਮਿਲੇਗਾ", "lang": "pa", "gold": []}

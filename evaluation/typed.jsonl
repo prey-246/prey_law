@@ -1,0 +1,31 @@
+{"lang": "hi", "gold": ["late_pay"], "typed": "bhai 3 mahine se salary nhi mili boss roz kal kal bolta rehta h", "own": "भाई 3 महीने से सैलरी नहीं मिली बॉस रोज़ कल-कल बोलता रहता है"}
+{"lang": "hi", "gold": ["overtime", "hours"], "typed": "humse roz 12 ghante kaam krwate h par overtime ka ek rupya nhi dete", "own": "हमसे रोज़ 12 घंटे काम करवाते हैं पर ओवरटाइम का एक रुपया नहीं देते"}
+{"lang": "hi", "gold": [], "typed": "office ka ac kharab pada h itni garmi me baithna mushkil ho gya h", "own": "ऑफिस का एसी खराब पड़ा है इतनी गर्मी में बैठना मुश्किल हो गया है"}
+{"lang": "hi", "gold": ["fired", "pf_esi"], "typed": "bina notice diye job se nikal diya aur mera pf bhi nhi kata kabhi", "own": "बिना नोटिस दिए जॉब से निकाल दिया और मेरा पीएफ भी नहीं काटा कभी"}
+{"lang": "te", "gold": ["overtime", "hours"], "typed": "ma manager roju night 10 varaku pani cheyistadu extra pay em undadu", "own": "మా మేనేజర్ రోజు నైట్ 10 వరకు పని చేయిస్తాడు ఎక్స్‌ట్రా పే ఏం ఉండదు"}
+{"lang": "te", "gold": ["leave", "deductions"], "typed": "medical leave adigite salary cut chesta antunnaru em cheyali", "own": "మెడికల్ లీవ్ అడిగితే సాలరీ కట్ చేస్తా అంటున్నారు ఏం చేయాలి"}
+{"lang": "te", "gold": ["safety_gear"], "typed": "factory lo safety gloves kuda ivvatledu chetulu pagilipotunnayi", "own": "ఫ్యాక్టరీలో సేఫ్టీ గ్లవ్స్ కూడా ఇవ్వట్లేదు చేతులు పగిలిపోతున్నాయి"}
+{"lang": "ta", "gold": ["late_pay"], "typed": "enaku 2 masama sambalam podala ketta velaiya vitu po nu solranga", "own": "எனக்கு 2 மாசமா சம்பளம் போடல கேட்டா வேலைய விட்டு போ னு சொல்றாங்க"}
+{"lang": "ta", "gold": ["leave", "deductions", "overtime"], "typed": "sunday kuda office vara solranga leave edutha paisa cut panranga", "own": "சண்டே கூட ஆபீஸ் வர சொல்றாங்க லீவ் எடுத்தா பைசா கட் பண்றாங்க"}
+{"lang": "ta", "gold": [], "typed": "canteen sappaadu romba mosama iruku yarum sapda mudiyala", "own": "கேண்டீன் சாப்பாடு ரொம்ப மோசமா இருக்கு யாரும் சாப்பிட முடியல"}
+{"lang": "mr", "gold": ["pf_esi", "deductions"], "typed": "amchya company madhe pf che paise kaptat pan account madhe jama hot nahit", "own": "आमच्या कंपनीमध्ये पीएफचे पैसे कापतात पण अकाउंटमध्ये जमा होत नाहीत"}
+{"lang": "mr", "gold": ["late_pay"], "typed": "mahina zala pagar ajun aala nahi gharat khup adchan chaluy", "own": "महिना झाला पगार अजून आला नाही घरात खूप अडचण चालू आहे"}
+{"lang": "mr", "gold": [], "typed": "boss saglyansamor oradto ani khup tras deto kam karaychi icha hot nahi", "own": "बॉस सगळ्यांसमोर ओरडतो आणि खूप त्रास देतो काम करायची इच्छा होत नाही"}
+{"lang": "bn", "gold": ["late_pay"], "typed": "amar 2 masher beton baki ache malik phone o dhore na", "own": "আমার ২ মাসের বেতন বাকি আছে মালিক ফোনও ধরে না"}
+{"lang": "bn", "gold": ["leave", "fired"], "typed": "chuti chailei bole chakri theke bar kore debe khub chape achi", "own": "ছুটি চাইলেই বলে চাকরি থেকে বার করে দেবে খুব চাপে আছি"}
+{"lang": "bn", "gold": [], "typed": "office er laptop ta khub slow kaj kortei parchi na thik kore", "own": "অফিসের ল্যাপটপটা খুব স্লো কাজ করতেই পারছি না ঠিক করে"}
+{"lang": "gu", "gold": ["late_pay"], "typed": "seth pagar aaptaj nathi 45 divas thai gya hve su karvu", "own": "શેઠ પગાર આપતા જ નથી 45 દિવસ થઈ ગયા હવે શું કરવું"}
+{"lang": "gu", "gold": ["hours", "women_night"], "typed": "ratre late sudhi kam karave che pan gher java mate koi gadi nathi", "own": "રાત્રે લેટ સુધી કામ કરાવે છે પણ ઘરે જવા માટે કોઈ ગાડી નથી"}
+{"lang": "gu", "gold": ["leave", "fired"], "typed": "maternity leave mangi to sidhu kahi didhu ke raji namu aapi do", "own": "મેટરનિટી લીવ માંગી તો સીધું કહી દીધું કે રાજીનામું આપી દો"}
+{"lang": "kn", "gold": ["late_pay"], "typed": "nange 3 tingalinda sambala kottilla kelidre nale kodtini antare", "own": "ನನಗೆ 3 ತಿಂಗಳಿಂದ ಸಂಬಳ ಕೊಟ್ಟಿಲ್ಲ ಕೇಳಿದ್ರೆ ನಾಳೆ ಕೊಡ್ತೀನಿ ಅಂತಾರೆ"}
+{"lang": "kn", "gold": [], "typed": "resign madidre original marks card wapas kodalla antiddare", "own": "ರಿಸೈನ್ ಮಾಡಿದ್ರೆ ಒರಿಜಿನಲ್ ಮಾರ್ಕ್ಸ್ ಕಾರ್ಡ್ ವಾಪಸ್ ಕೊಡಲ್ಲ ಅಂತಿದ್ದಾರೆ"}
+{"lang": "kn", "gold": [], "typed": "office parking alli bike nilsoke jaga ne sigalla dinakke arda gante waste", "own": "ಆಫೀಸ್ ಪಾರ್ಕಿಂಗ್ ಅಲ್ಲಿ ಬೈಕ್ ನಿಲ್ಲಿಸೋಕೆ ಜಾಗನೇ ಸಿಗಲ್ಲ ದಿನಕ್ಕೆ ಅರ್ಧ ಗಂಟೆ ವೇಸ್ಟ್"}
+{"lang": "ml", "gold": ["late_pay"], "typed": "enikku 2 masamayi shambalam kittiyittilla chodichal joli povum ennu parayunnu", "own": "എനിക്ക് 2 മാസമായി ശമ്പളം കിട്ടിയിട്ടില്ല ചോദിച്ചാൽ ജോലി പോകും എന്ന് പറയുന്നു"}
+{"lang": "ml", "gold": ["overtime"], "typed": "overtime cheythittum oru roopa polum extra tharunnilla", "own": "ഓവർടൈം ചെയ്തിട്ടും ഒരു രൂപ പോലും എക്സ്ട്രാ തരുന്നില്ല"}
+{"lang": "pa", "gold": ["late_pay"], "typed": "veere 2 mahine ho gye tankhah nhi mili malik roz laare launda aa", "own": "ਵੀਰੇ 2 ਮਹੀਨੇ ਹੋ ਗਏ ਤਨਖ਼ਾਹ ਨਹੀਂ ਮਿਲੀ ਮਾਲਿਕ ਰੋਜ਼ ਲਾਰੇ ਲਾਉਂਦਾ ਆ"}
+{"lang": "pa", "gold": ["leave"], "typed": "factory vich koi chhutti nhi mildi bimar hon te vi kam te auna penda", "own": "ਫੈਕਟਰੀ ਵਿੱਚ ਕੋਈ ਛੁੱਟੀ ਨਹੀਂ ਮਿਲਦੀ ਬਿਮਾਰ ਹੋਣ ਤੇ ਵੀ ਕੰਮ ਤੇ ਆਉਣਾ ਪੈਂਦਾ"}
+{"lang": "or", "gold": ["late_pay"], "typed": "mote 2 masa hela darama milini malik khali kali kali kahuchanti", "own": "ମୋତେ ୨ ମାସ ହେଲା ଦରମା ମିଳିନି ମାଲିକ ଖାଲି କାଲି କାଲି କହୁଛନ୍ତି"}
+{"lang": "or", "gold": ["facilities"], "typed": "office re toilet bahut asapha rahuchi kehi dhayana deunahanti", "own": "ଅଫିସରେ ଟଏଲେଟ୍ ବହୁତ ଅସଫା ରହୁଛି କେହି ଧ୍ୟାନ ଦେଉନାହାନ୍ତି"}
+{"lang": "ur", "gold": ["late_pay"], "typed": "hamari salary waqt pe nhi milti aur mangne pe badtameezi krte h", "own": "ہماری سیلری وقت پہ نہیں ملتی اور مانگنے پہ بدتمیزی کرتے ہیں"}
+{"lang": "as", "gold": ["late_pay"], "typed": "mur 2 mahor dormoha pua nai malike kotha huna nai", "own": "মোৰ ২ মাহৰ দৰমহা পোৱা নাই মালিকে কথা শুনা নাই"}
+{"lang": "ne", "gold": ["late_pay"], "typed": "malai 3 mahina dekhi talab deko chaina kaam chhoda vancha", "own": "मलाई ३ महिना देखि तलब दिएको छैन काम छोड भन्छ"}
