@@ -17,11 +17,11 @@ CHECK = {
  "women_night": ("OSHWC Code, s. 43", "Night work needs your consent.", "रात का काम आपकी सहमति से ही हो सकता है।"),
  "equal_pay": ("Code on Wages, s. 3", "Applies to the same or similar work under the same employer.", "एक ही मालिक के यहां एक जैसे काम पर लागू।"),
  "gig": ("Social Security Code, s. 113 and 114", "Benefits come through government schemes, and you must register. They are not automatic.", "लाभ सरकारी योजनाओं से मिलते हैं और पंजीकरण जरूरी है। अपने आप नहीं मिलते।"),
- "contract": ("OSHWC Code, s. 55", "Contract-labour rules apply above a set number of workers. Ask the labour office whether your site is covered.", "ठेका मजदूरी के नियम मजदूरों की तय संख्या से ऊपर लागू होते हैं। श्रम कार्यालय से पूछें कि आपकी जगह आती है या नहीं।"),
+ "contract": ("OSHWC Code, s. 45, 53 and 55", "Contract-labour rules apply where 50 or more contract workers are employed. Ask the labour office whether your site is covered.", "ठेका मजदूरी के नियम 50 या उससे ज्यादा ठेका मजदूर होने पर लागू होते हैं। श्रम कार्यालय से पूछें कि आपकी जगह आती है या नहीं।"),
  "leave": ("OSHWC Code, s. 32", "Paid leave builds up after 180 days of work in a year. Not every absence is paid.", "साल में 180 दिन काम के बाद सवेतन छुट्टी बनती है। हर गैरहाजिरी का पैसा नहीं मिलता।"),
  "bonus": ("Code on Wages, s. 26", "You need 30 days of work in the year, and a pay limit applies.", "साल में 30 दिन काम जरूरी है, और वेतन की सीमा लागू है।"),
  "facilities": ("OSHWC Code, s. 23 and 24", "Drinking water and toilets are basic. Canteens and rest rooms depend on the number of workers.", "पीने का पानी और शौचालय बुनियादी हैं। कैंटीन और आराम कक्ष मजदूरों की संख्या पर निर्भर हैं।"),
- "safety_gear": ("OSHWC Code and Central Rules", "The exact equipment depends on the type of work.", "कौन सा सामान मिलेगा, यह काम के प्रकार पर निर्भर है।"),
+ "safety_gear": ("OSHWC Code, s. 6", "The employer must keep the workplace free from hazards. The exact equipment depends on the type of work.", "मालिक को काम की जगह खतरों से मुक्त रखनी होगी। कौन सा सामान मिलेगा, यह काम के प्रकार पर निर्भर है।"),
  "commute": ("Social Security Code, s. 74", "The time, place and reason for travel must be linked to your job.", "सफर का समय, जगह और कारण काम से जुड़ा होना चाहिए।"),
  "migrant": ("OSHWC Code, s. 59 to 62", "Applies at workplaces with 10 or more migrant workers from other States, with a pay limit.", "दूसरे राज्यों के 10 या ज्यादा मजदूर वाली जगहों पर लागू, और वेतन की सीमा है।"),
 }

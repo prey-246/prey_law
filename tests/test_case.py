@@ -37,6 +37,29 @@ class Case(unittest.TestCase):
         self.assertEqual(owed(["late_pay"], unpaid=2, unit="month"), 0)
         self.assertEqual(owed(["deductions", "late_pay"], cut=500, due=9000, pay=8000, unpaid=1), 9500)
 
+    @unittest.skipUnless(shutil.which("node"), "needs Node.js")
+    def test_questions_and_conflicts(self):
+        js = str(Path(__file__).parents[1] / "src/static/ask.js").replace("\\", "/")
+        def run(code): return json.loads(subprocess.run(["node", "-e", f"const m=require('{js}');console.log(JSON.stringify({code}))"], capture_output=True, check=True, encoding="utf8").stdout)
+        nxt = lambda need, A, V, skip=(): run(f"m.nextQuestion({json.dumps(need)},()=>1,{json.dumps(A)},{json.dumps(V)},new Set({json.dumps(list(skip))}))")
+        need = ["state", "place", "asked", "pay", "unpaid", "due", "boss"]
+        self.assertEqual(nxt(need, {}, {})["next"], "place")
+        self.assertEqual(nxt(need, {"place": "other"}, {})["next"], "state")
+        self.assertEqual(nxt(need, {"place": "central"}, {})["next"], "unpaid")                       # the State matters little there
+        self.assertNotEqual(nxt(need, {"place": "other"}, {"pay": 9000, "unpaid": 2}, ["state", "boss", "asked"])["next"], "due")   # already worked out
+        self.assertTrue(nxt(need, {"place": "other", "state": "Goa"}, {"pay": 9000, "unpaid": 2}, ["boss"])["enough"])
+        bad = lambda on, A, V, facts="null": [c["keys"] for c in run(f"m.conflicts({json.dumps(on)},{json.dumps(A)},{json.dumps(V)},{facts},new Date(2026,11,17))")]
+        self.assertEqual(bad(["late_pay"], {"since": "2026-11"}, {"unpaid": 5, "unit": "month"}), [["unpaid", "since"]])
+        self.assertEqual(bad(["late_pay"], {"since": "2026-01"}, {"unpaid": 5, "unit": "month", "pay": 9000, "per": "month"}), [])
+        self.assertEqual(bad(["fired"], {"since": "2026-06", "last": "2026-01-10"}, {}), [["since", "last"]])
+        self.assertEqual(bad(["overtime"], {}, {"ohours": 8, "pay": 9000, "per": "month"}), [["ohours"]])
+        self.assertEqual(bad(["late_pay"], {}, {"pay": 12000, "per": "day"}), [["pay"]])
+        self.assertEqual(bad(["late_pay"], {}, {"pay": 12000, "per": "month", "unpaid": 2, "unit": "month", "due": 5000}), [["due", "unpaid"]])
+        self.assertEqual(bad(["gratuity"], {"since": "2024-12"}, {"years": 7}), [["years", "since"]])
+        self.assertEqual(bad(["late_pay"], {"emp": "dir"}, {}, '{contractor:{said:"thekedar"}}'), [["emp"]])
+        self.assertEqual(bad(["fired"], {"last": "2024-06-01"}, {}), [["last"]])
+        self.assertEqual(bad(["fired"], {"last": "2026-06-01", "since": "2020-01"}, {}), [])
+
     def test_choice(self):
         """Background and a repeated problem add nothing; an unsupported piece is left out."""
         e = lambda a, b, rid, lead, back=.2, off=0: dict(span=(a, b), id=rid, score=.8, lead=lead, back=back, gap=.1, off=off)

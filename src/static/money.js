@@ -1,5 +1,5 @@
 // What may be owed: plain arithmetic on the worker's own numbers. No AI model is used.
-// Rules: month = 26 days, day = 8 hours (Code on Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4));
+// Rules: month = 26 days, day = 8 hours (Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4));
 // overtime at least twice the normal rate (Code on Wages, section 14);
 // gratuity 15 days' pay for each full year, a part over six months counts as a year (Code on Social Security, section 53).
 function owed(on, v, w = { h: "hours", d: "days", m: "months", y: "years" }) {
@@ -20,7 +20,7 @@ function owed(on, v, w = { h: "hours", d: "days", m: "months", y: "years" }) {
   }
   if (has("deductions") && n("cut")) add("cut", rs(n("cut")), n("cut"), "Code on Wages, s. 18");
   if (has("gratuity") && pay && n("years") >= 5) {
-    const y = Math.floor(n("years")) + (n("years") % 1 > .5 ? 1 : 0); add("gratuity", `${dayOf} × 15 ${w.d} × ${y} ${w.y}`, day * 15 * y, "Code on Social Security, s. 53");
+    const y = Math.floor(n("years")) + (n("years") % 1 > .5 ? 1 : 0); add("gratuity", `${dayOf} × 15 ${w.d} × ${y} ${w.y}`, day * 15 * y, "Social Security Code, s. 53");
   }
   return { rows, total: rows.reduce((a, r) => a + r.value, 0) };
 }

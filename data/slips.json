@@ -1525,9 +1525,9 @@
     }
    ],
    "check": {
-    "section": "OSHWC Code, s. 55",
-    "en": "Contract-labour rules apply above a set number of workers. Ask the labour office whether your site is covered.",
-    "hi": "ठेका मजदूरी के नियम मजदूरों की तय संख्या से ऊपर लागू होते हैं। श्रम कार्यालय से पूछें कि आपकी जगह आती है या नहीं।"
+    "section": "OSHWC Code, s. 45, 53 and 55",
+    "en": "Contract-labour rules apply where 50 or more contract workers are employed. Ask the labour office whether your site is covered.",
+    "hi": "ठेका मजदूरी के नियम 50 या उससे ज्यादा ठेका मजदूर होने पर लागू होते हैं। श्रम कार्यालय से पूछें कि आपकी जगह आती है या नहीं।"
    }
   },
   {
@@ -1925,9 +1925,9 @@
     }
    ],
    "check": {
-    "section": "OSHWC Code and Central Rules",
-    "en": "The exact equipment depends on the type of work.",
-    "hi": "कौन सा सामान मिलेगा, यह काम के प्रकार पर निर्भर है।"
+    "section": "OSHWC Code, s. 6",
+    "en": "The employer must keep the workplace free from hazards. The exact equipment depends on the type of work.",
+    "hi": "मालिक को काम की जगह खतरों से मुक्त रखनी होगी। कौन सा सामान मिलेगा, यह काम के प्रकार पर निर्भर है।"
    }
   },
   {

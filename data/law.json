@@ -1,0 +1,442 @@
+{
+ "stale_days": 180,
+ "docs": {
+  "wages": {
+   "name": "Code on Wages",
+   "title": "The Code on Wages, 2019",
+   "type": "Act",
+   "number": "Act 29 of 2019",
+   "published": "2019-08-08",
+   "in_force": "2025-11-21",
+   "applies": "All of India. The State or Central Government is in charge, depending on the workplace (Code on Wages, s. 2(d))",
+   "url": "https://egazette.gov.in/WriteReadData/2019/210356.pdf",
+   "publisher": "The Gazette of India",
+   "sha256": "0819c6b8942ce380ecd9c2bc31daf6c0d441034cde020fb499c57dfcbab451bd",
+   "checked": "2026-12-17"
+  },
+  "ir": {
+   "name": "Industrial Relations Code",
+   "title": "The Industrial Relations Code, 2020",
+   "type": "Act",
+   "number": "Act 35 of 2020",
+   "published": "2020-09-29",
+   "in_force": "2025-11-21",
+   "applies": "All of India. The State or Central Government is in charge, depending on the workplace (Code on Wages, s. 2(d))",
+   "url": "https://egazette.gov.in/WriteReadData/2020/222118.pdf",
+   "later": [
+    "Amended by Act 1 of 2026. It changes section 104 only, which Parchi does not use."
+   ],
+   "publisher": "The Gazette of India",
+   "sha256": "43cadbd9ed08dd00dfba43571253eaf63d655f9fc411df5b9a1059de8d40ce09",
+   "checked": "2026-12-17"
+  },
+  "ss": {
+   "name": "Social Security Code",
+   "title": "The Code on Social Security, 2020",
+   "type": "Act",
+   "number": "Act 36 of 2020",
+   "published": "2020-09-29",
+   "in_force": "2025-11-21",
+   "applies": "All of India. The State or Central Government is in charge, depending on the workplace (Code on Wages, s. 2(d))",
+   "url": "https://egazette.gov.in/WriteReadData/2020/222111.pdf",
+   "publisher": "The Gazette of India",
+   "sha256": "975235e57b8b8c3f4a09f6c9f0dbb2bfc663c15faf3715108ea33113ef565be7",
+   "checked": "2026-12-17"
+  },
+  "osh": {
+   "name": "OSHWC Code",
+   "title": "The Occupational Safety, Health and Working Conditions Code, 2020",
+   "type": "Act",
+   "number": "Act 37 of 2020",
+   "published": "2020-09-29",
+   "in_force": "2025-11-21",
+   "applies": "All of India. The State or Central Government is in charge, depending on the workplace (Code on Wages, s. 2(d))",
+   "url": "https://egazette.gov.in/WriteReadData/2020/222112.pdf",
+   "publisher": "The Gazette of India",
+   "sha256": "9ce8f68b88f725fbce4fadfb45d9ddc3ed7a5f59d92a2ebd3d5bd7ebb1c83891",
+   "checked": "2026-12-17"
+  },
+  "wr": {
+   "name": "Wages (Central) Rules",
+   "title": "The Wages (Central) Rules, 2026",
+   "type": "Rules",
+   "number": "G.S.R. 343(E)",
+   "published": "2026-05-08",
+   "in_force": "2026-05-08",
+   "applies": "Workplaces under the Central Government only. States make their own rules",
+   "url": "https://egazette.gov.in/WriteReadData/2026/272365.pdf",
+   "later": [
+    "Corrected by G.S.R. 629(E) of 15 July 2026. It changes only the name of the rules."
+   ],
+   "publisher": "The Gazette of India",
+   "sha256": "9c46c5af1469344d0f135e5ecee4c9e89fc409472960dbfa4668337f73b53ee0",
+   "checked": "2026-12-17"
+  },
+  "oshr": {
+   "name": "OSHWC Central Rules",
+   "title": "The Occupational Safety, Health and Working Conditions (Central) Rules, 2026",
+   "type": "Rules",
+   "number": "G.S.R. 345(E)",
+   "published": "2026-05-08",
+   "in_force": "2026-05-08",
+   "applies": "Workplaces under the Central Government only. States make their own rules",
+   "url": "https://egazette.gov.in/WriteReadData/2026/272379.pdf",
+   "publisher": "The Gazette of India",
+   "sha256": "e70b1398caedc1f28f0e135bbed9fd942d5435669eeffdef04ef2050b3665fae",
+   "checked": "2026-12-17"
+  }
+ },
+ "sections": {
+  "wages|2(d)": {
+   "doc": "wages",
+   "section": "2(d)",
+   "gist": "Which workplaces come under the Central Government",
+   "facts": [
+    "railways, mines, oil field, major ports",
+    "banking and insurance",
+    "contractors for the purposes of such establishment"
+   ]
+  },
+  "wages|2(l)": {
+   "doc": "wages",
+   "section": "2(l)",
+   "gist": "Who counts as the employer",
+   "facts": [
+    "contractor"
+   ]
+  },
+  "wages|3": {
+   "doc": "wages",
+   "section": "3",
+   "gist": "Equal pay for the same or similar work",
+   "facts": [
+    "ground of gender",
+    "same work or work of a similar nature"
+   ]
+  },
+  "wages|5": {
+   "doc": "wages",
+   "section": "5",
+   "gist": "No pay below the minimum wage",
+   "facts": [
+    "less than the minimum rate of wages"
+   ]
+  },
+  "wages|6": {
+   "doc": "wages",
+   "section": "6",
+   "gist": "The government fixes the minimum rate",
+   "facts": [
+    "shall fix",
+    "skill"
+   ]
+  },
+  "wages|7": {
+   "doc": "wages",
+   "section": "7",
+   "gist": "What the minimum rate is made of",
+   "facts": [
+    "basic rate of wages"
+   ]
+  },
+  "wages|8": {
+   "doc": "wages",
+   "section": "8",
+   "gist": "How the rate is set and revised",
+   "facts": [
+    "committees"
+   ]
+  },
+  "wages|9": {
+   "doc": "wages",
+   "section": "9",
+   "gist": "The national floor wage",
+   "facts": [
+    "geographical"
+   ]
+  },
+  "wages|14": {
+   "doc": "wages",
+   "section": "14",
+   "gist": "Overtime at not less than twice the normal rate",
+   "facts": [
+    "twice the normal rate of wages"
+   ]
+  },
+  "wages|17": {
+   "doc": "wages",
+   "section": "17",
+   "gist": "When wages must be paid",
+   "facts": [
+    "seventh day of the succeeding month",
+    "within two working days"
+   ]
+  },
+  "wages|18": {
+   "doc": "wages",
+   "section": "18",
+   "gist": "Which cuts from pay are allowed",
+   "facts": [
+    "absence from duty",
+    "fines",
+    "fifty per cent"
+   ]
+  },
+  "wages|26": {
+   "doc": "wages",
+   "section": "26",
+   "gist": "Who gets a yearly bonus",
+   "facts": [
+    "at least thirty days",
+    "not exceeding such"
+   ]
+  },
+  "wages|45": {
+   "doc": "wages",
+   "section": "45",
+   "gist": "How to claim unpaid wages, and by when",
+   "facts": [
+    "three years",
+    "compensation"
+   ]
+  },
+  "wages|59": {
+   "doc": "wages",
+   "section": "59",
+   "gist": "The employer must prove that wages were paid",
+   "facts": [
+    "burden to prove"
+   ]
+  },
+  "wr|3": {
+   "doc": "wr",
+   "section": "3",
+   "gist": "A day's pay is 8 hours, a month's is 26 days",
+   "facts": [
+    "divided by eight",
+    "multiplied by twenty six"
+   ]
+  },
+  "wr|5": {
+   "doc": "wr",
+   "section": "5",
+   "gist": "The normal working day",
+   "facts": [
+    "shall be eight hours",
+    "forty-eight hours"
+   ]
+  },
+  "wr|6": {
+   "doc": "wr",
+   "section": "6",
+   "gist": "Weekly rest, and pay for working on it",
+   "facts": [
+    "one day in every week",
+    "dividing the monthly rate of wages by twenty-six",
+    "twice the normal rate"
+   ]
+  },
+  "wr|49": {
+   "doc": "wr",
+   "section": "49",
+   "gist": "The form for a group claim",
+   "facts": [
+    "same wage period",
+    "Form-II"
+   ]
+  },
+  "ir|4": {
+   "doc": "ir",
+   "section": "4",
+   "gist": "Complaints and the time limit for a claim after losing a job",
+   "facts": [
+    "two years from the date"
+   ]
+  },
+  "ir|70": {
+   "doc": "ir",
+   "section": "70",
+   "gist": "Notice and pay when a worker is let go",
+   "facts": [
+    "one month's notice in writing",
+    "fifteen days' average pay",
+    "one year"
+   ]
+  },
+  "ss|53": {
+   "doc": "ss",
+   "section": "53",
+   "gist": "Gratuity",
+   "facts": [
+    "not less than five years",
+    "fifteen days' wages",
+    "six months",
+    "twenty-six"
+   ]
+  },
+  "ss|68": {
+   "doc": "ss",
+   "section": "68",
+   "gist": "No dismissal for taking maternity leave",
+   "facts": [
+    "shall be unlawful",
+    "within sixty days"
+   ]
+  },
+  "ss|74": {
+   "doc": "ss",
+   "section": "74",
+   "gist": "Accidents on the way to or from work",
+   "facts": [
+    "commuting from his residence",
+    "nexus between the circumstances, time and place"
+   ]
+  },
+  "ss|113": {
+   "doc": "ss",
+   "section": "113",
+   "gist": "Gig and platform workers must register",
+   "facts": [
+    "registration"
+   ]
+  },
+  "ss|114": {
+   "doc": "ss",
+   "section": "114",
+   "gist": "Schemes for gig and platform workers",
+   "facts": [
+    "gig workers and platform workers"
+   ]
+  },
+  "ss|First Schedule": {
+   "doc": "ss",
+   "section": "First Schedule",
+   "gist": "How many workers PF and ESI need",
+   "facts": [
+    "twenty or more employees",
+    "ten or more persons",
+    "hazardous",
+    "single employee"
+   ]
+  },
+  "osh|6": {
+   "doc": "osh",
+   "section": "6",
+   "gist": "The employer's basic duties",
+   "facts": [
+    "free from hazards",
+    "letter of appointment",
+    "annual health examination"
+   ]
+  },
+  "osh|23": {
+   "doc": "osh",
+   "section": "23",
+   "gist": "Water, toilets and clean conditions",
+   "facts": [
+    "potable drinking water",
+    "latrine"
+   ]
+  },
+  "osh|24": {
+   "doc": "osh",
+   "section": "24",
+   "gist": "Canteen and rest rooms",
+   "facts": [
+    "canteen",
+    "rest-room|rest-shelter|rest room"
+   ]
+  },
+  "osh|25": {
+   "doc": "osh",
+   "section": "25",
+   "gist": "Eight hours of work a day",
+   "facts": [
+    "eight hours in a day"
+   ]
+  },
+  "osh|32": {
+   "doc": "osh",
+   "section": "32",
+   "gist": "Paid yearly leave",
+   "facts": [
+    "one hundred and eighty days or more"
+   ]
+  },
+  "osh|43": {
+   "doc": "osh",
+   "section": "43",
+   "gist": "Night work for women needs consent",
+   "facts": [
+    "with their consent",
+    "beyond 7 p.m"
+   ]
+  },
+  "osh|45": {
+   "doc": "osh",
+   "section": "45",
+   "gist": "When the contract-labour rules apply",
+   "facts": [
+    "fifty or more contract labour"
+   ]
+  },
+  "osh|53": {
+   "doc": "osh",
+   "section": "53",
+   "gist": "The main company provides welfare facilities",
+   "facts": [
+    "principal employer"
+   ]
+  },
+  "osh|55": {
+   "doc": "osh",
+   "section": "55",
+   "gist": "Who pays contract workers",
+   "facts": [
+    "principal employer"
+   ]
+  },
+  "osh|59": {
+   "doc": "osh",
+   "section": "59",
+   "gist": "When the migrant-worker rules apply",
+   "facts": [
+    "ten or more inter-State"
+   ]
+  },
+  "osh|60": {
+   "doc": "osh",
+   "section": "60",
+   "gist": "Duties towards migrant workers",
+   "facts": [
+    "suitable conditions of work"
+   ]
+  },
+  "osh|61": {
+   "doc": "osh",
+   "section": "61",
+   "gist": "Yearly travel money for migrant workers",
+   "facts": [
+    "fare for to and fro journey"
+   ]
+  },
+  "osh|62": {
+   "doc": "osh",
+   "section": "62",
+   "gist": "Ration in either State",
+   "facts": [
+    "public distribution"
+   ]
+  },
+  "oshr|5": {
+   "doc": "oshr",
+   "section": "5",
+   "gist": "Free yearly health check",
+   "facts": [
+    "dock work, building or other construction work",
+    "free of cost",
+    "forty years of age"
+   ]
+  }
+ }
+}

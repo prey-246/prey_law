@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 
 from .case import EXAMPLES, SAVED, issues
 from .claim import Sorter
+from .law import FILE as LAW, refs
 from .param2 import ROOT, ParamUnavailable
 from .search import Index, explain, query_vector, read_question
 
@@ -39,6 +40,8 @@ async def guard(req: Request, go):
 
 
 SLIPS = json.loads((ROOT / "data/slips.json").read_text(encoding="utf8"))
+SLIPS["law"] = json.loads(LAW.read_text(encoding="utf8"))
+for s in SLIPS["slips"]: s["law"] = ["|".join(r) for r in refs(s["check"]["section"])]
 EX = json.loads((ROOT / "data/examples.json").read_text(encoding="utf8")) if (ROOT / "data/examples.json").exists() else []
 EXV = np.load(ROOT / "data/examples.npy").astype(np.float32) if EX else None
 
@@ -68,6 +71,14 @@ def qr(): return FileResponse(Path(__file__).parent / "static/vendor/qrcode.js")
 
 @app.get("/money.js")
 def money(): return FileResponse(Path(__file__).parent / "static/money.js")
+
+
+@app.get("/ask.js")
+def ask_js(): return FileResponse(Path(__file__).parent / "static/ask.js")
+
+
+@app.get("/law.js")
+def law_js(): return FileResponse(Path(__file__).parent / "static/law.js")
 
 
 @app.get("/names.js")

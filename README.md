@@ -8,7 +8,7 @@ Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). The only AI mod
 
 ![A question typed in English letters, and the official sentence in Hindi and English](extra/images/slip.png)
 
-**Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
+**Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [How the law is checked](#how-the-law-is-checked) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
 
 ## The problem
 
@@ -35,10 +35,11 @@ We set ourselves two more: **say "not sure" rather than guess**, because a wrong
 
 | Feature | What it does |
 |---|---|
+| **Where this comes from** | Shows the exact law sections behind each note, with the Gazette link, the date they came into force and the day we last checked them |
 | **Two-language slip** | Finds the official sentence for a problem and shows it in any two available languages, with its source and date |
 | **"Check first" note** | Gives the main condition and the section of law |
 | **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
-| **Prepare my case** | Finds several problems in one message, asks only for what is missing, lists the papers to collect, and prints one page for the labour office |
+| **Prepare my case** | Finds several problems in one message, asks for what is missing one question at a time, points out answers that do not fit together, lists the papers to collect, and prints one page for the labour office |
 | **What may be owed** | Works out unpaid pay, overtime, cuts and gratuity from the worker's own numbers, and shows every sum and the law behind it |
 | **Group claim (Saanjhi Parchi)** | Turns several workers' statements, in different languages, into one draft of the official Form II |
 | **English-letter typing** | Understands "pagar nahi mila" as well as "पगार नहीं मिला" |
@@ -57,6 +58,14 @@ python -m uvicorn src.app:app --port 8017
 Without a key, browsing, slips and the example questions still work. New questions use word matching only, and the page says so.
 
 `python -m unittest discover tests` runs the checks.
+
+## How the law is checked
+
+Slips quote a press release, which is not the law. So every law section named in a note, a sum or a form has its own record in `data/law.json`: document, type, number, section, date in force, where it applies, official link, file fingerprint and the day it was checked.
+
+`python -m src.law` downloads the six documents from the Gazette of India, finds each of the 40 sections, and confirms the words behind each fact we state, such as "seventh day" or "twice the normal rate". A test then fails if any note names a section without a record, a date does not fit, or a slip has no source. Differences in numbers between translations are listed for a person to read. The result is in [evaluation/source_check.md](evaluation/source_check.md).
+
+Building this found three things to fix: the safety-gear note named no section, the contract-work note did not give the 50-worker limit, and the Wages Rules had been renamed. The check cannot say what a law means, and it does not discover new amendments by itself. After six months the site tells people the check is old.
 
 ## Every call to a model
 
@@ -108,9 +117,9 @@ A real complaint is often several problems at once: "removed without telling me,
 1. **Split.** Fixed rules cut the message at full stops, commas and joining words such as "and", "और" and "ஆனால்".
 2. **Match.** Param 2 compares each piece, each pair of neighbouring pieces and the whole message with three kinds of text: the rights, topics Parchi does not cover, and plain background such as "I have worked here three years". Code then keeps the set of problems with the most evidence. Each problem counts once, and one that the whole message does not support loses weight (`src/case.py`).
 3. **Stay careful.** Unsure matches are not ticked, and the worker can change them. Amounts add two unticked suggestions: money cut, and very low daily pay. A piece that is neither background nor a match is shown to the worker.
-4. **Ask.** Each right has its own short list of questions, written in advance. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
+4. **Ask.** Each right has its own short list of questions, written in advance. Parchi asks one at a time, the most useful first (`src/static/ask.js`): the kind of workplace before the State, because it decides which rules apply. It skips what the message already says or what can be worked out, accepts "I do not know", and says when the important ones are done. It also points out answers that do not fit, such as five unpaid months in a job started last month, and warns when a legal time limit may have passed. It never changes an answer. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
 5. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
-   - A month is 26 days and a day is 8 hours: Code on Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4).
+   - A month is 26 days and a day is 8 hours: Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4).
    - Overtime is at least twice the normal rate: Code on Wages, section 14.
    - Gratuity is 15 days' pay for each year, usually after five years: Code on Social Security, section 53.
 
@@ -193,6 +202,7 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 12. Spoken spellings | The official word list lacks words like "solranga" and "kodtilla" | Added everyday spoken words for 12 languages, and let long vowels decide between "kal" and "kaal" |
 | 13. Numbers | "15 hazaar", "डेढ़" and dates were ignored | New number reader, and the sum of what may be owed |
 | 14. Extra problems | "Prepare my case" forced every piece, even "my wife is expecting", onto the nearest right | Added plain background to the comparison and weighed all pieces together. Unseen: extras 33 to 14, confident mistakes 7 to 1 |
+| 15. Questions and sources | All questions came at once, and notes named laws without a way to check them | One question at a time, checks for answers that do not fit, and a dated Gazette record for all 40 sections |
 
 ## Results
 
@@ -342,7 +352,8 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `src/search.py`, `src/outside.py` | Search, confidence and refusals |
 | `src/phrases.py` | Everyday phrases for each right and for topics not covered |
 | `src/restore.py`, `src/roman.py`, `src/spoken.py` | Word lookup for English-letter typing |
-| `src/case.py`, `src/facts.py`, `src/static/case.html`, `src/static/money.js` | Prepare my case, number reading and the sum |
+| `src/law.py`, `src/static/law.js`, `data/law.json` | The law records, their checks, and how they are shown |
+| `src/case.py`, `src/facts.py`, `src/static/case.html`, `src/static/money.js`, `src/static/ask.js` | Prepare my case, number reading and the sum |
 | `src/claim.py`, `src/grounds.py` | Group claim |
 | `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
 | `src/evaluate*.py`, `src/final_test.py` | The tests behind every table here |

@@ -5,7 +5,7 @@
 <div id="ex"></div><section id="out" aria-live="polite"></section>
 <section class="feature"><div><h2 data-t="fh"></h2><p data-t="group"></p><a href="/claim" data-t="fb"></a></div><div class="voices" aria-hidden="true"><span>ମଜୁରୀ ମିଳିନାହିଁ</span><span>પગાર બાકી છે</span><span>ಸಂಬಳ ಬಂದಿಲ್ಲ</span><b>1 claim · एक दावा</b></div></section>
 <section id="all"></section></main><footer><div><p data-t="foot"></p><p data-t="indep"></p></div></footer>
-<script src="/qrcode.js"></script><script src="/names.js"></script>
+<script src="/qrcode.js"></script><script src="/names.js"></script><script src="/law.js"></script>
 <script>
 const $=s=>document.querySelector(s),el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e};
 const H=["Know your right. <u>Show it</u> in their language.","अपना हक जानें। उनकी भाषा में <u>दिखाएं</u>।"];
@@ -25,10 +25,10 @@ function draw(){chips();const a=last,o=$("#out");o.replaceChildren();if(a.read_a
  if(a.state=="maybe"){o.append(el("h2",{textContent:t("maybe")}),list(a.ids));if(a.q)o.append(prep(a.q));return}
  if(miss)o.append(el("p",{className:"note",textContent:t("nolang2")}));
  const s=D.slips.find(x=>x.id==a.ids[0]);
- const chk=el("div",{className:"chk"},el("strong",{textContent:t("check")+" "}),s.check[u?"hi":"en"],el("span",{className:"sub",textContent:" ("+s.check.section+")"}));
- if(!s.lines.length){o.append(el("h2",{textContent:nm(s.id)}),chk);if(a.ids.length>1)o.append(el("div",{id:"more"},el("h2",{textContent:t("more")}),list(a.ids.slice(1))));return}
+ const chk=el("div",{className:"chk"},el("strong",{textContent:t("check")+" "}),s.check[u?"hi":"en"],el("span",{className:"sub",textContent:" ("+s.check.section+")"})),src=lawBox(D.law,s.law,u,s.lines.length?{prid:(s.lines[0].t[me]||s.lines[0].t.en).prid,date:D.date}:null);
+ if(!s.lines.length){o.append(el("h2",{textContent:nm(s.id)}),chk,src);if(a.ids.length>1)o.append(el("div",{id:"more"},el("h2",{textContent:t("more")}),list(a.ids.slice(1))));return}
  const b=half(s,"them");
- const top=s.id=="fired";o.append(el("h2",{textContent:nm(s.id)}),top?chk:"",el("div",{className:"slip"},half(s,"me"),b),top?"":chk);if(s.lines[0].section)o.append(el("p",{className:"sub",textContent:t("sec")+s.lines[0].section}));
+ const top=s.id=="fired";o.append(el("h2",{textContent:nm(s.id)}),top?chk:"",el("div",{className:"slip"},half(s,"me"),b),top?"":chk,src);if(s.lines[0].section)o.append(el("p",{className:"sub",textContent:t("sec")+s.lines[0].section}));
  o.append(el("p",{className:"sub",textContent:t("warn")}),el("div",{className:"act"},el("button",{type:"button",textContent:t("turn"),onclick:()=>b.classList.toggle("flip")}),el("button",{type:"button",textContent:t("print"),onclick:()=>print()}),el("button",{type:"button",textContent:t("qr"),onclick:()=>qr(s)}),a.q&&a.mode!="words"&&a.ids[0]==a.first?el("button",{type:"button",textContent:t("why"),onclick:e=>why(a,e.target)}):""),el("div",{id:"xtra"}));
  if(a.ids.length>1)o.append(el("div",{id:"more"},el("h2",{textContent:t("more")}),list(a.ids.slice(1))));
  if(a.q)o.append(prep(a.q));

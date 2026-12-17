@@ -38,3 +38,7 @@ footer{background:var(--grain),var(--navy);color:var(--sky);padding:34px 20px;fo
 @media(max-width:420px){.nav .brand span{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.bar-top,.nav,.hero,form,#ex,.act,#more,#all,footer,.feature,select,.next,.noprint{display:none!important}body{background:#fff}.flip{transform:none}.slip,#form{box-shadow:none}.claim main>*:not(#out),.claim #out>*:not(#form){display:none!important}#form{border:0;padding:0;font-size:12px}#form blockquote{font-size:14px}.tb{overflow:visible}}
+.law{margin:14px 0;border:1px solid #dfe5ee;border-radius:14px;background:#fff;padding:0 16px}.law summary{cursor:pointer;padding:13px 0;font-weight:600}.law>ul{margin:0 0 12px;padding-left:18px}.law li{margin:6px 0}.law li ul{padding-left:18px}.law .sub{margin:2px 0}
+.one{margin:14px 0}.one h3{margin:0 0 12px;font-size:21px}.one .bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.one input,.one select{width:100%;max-width:440px;min-height:48px}.one .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:440px}.one .pick{display:grid;gap:8px}.one .pick button{text-align:left;white-space:normal}
+.clash{background:#fff1df;border-radius:14px;padding:14px 16px;margin:12px 0}.clash p{margin:0 0 10px}
+@media print{.law{display:none}}
