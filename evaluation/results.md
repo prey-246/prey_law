@@ -26,15 +26,14 @@ Test questions: 51 answerable, 18 that should be refused. 95% intervals: bootstr
 
 | What the product showed | Answerable | Should be refused |
 |---|---|---|
-| One confident slip | 41 | 1 |
-| Not sure, pick from three | 8 | 1 |
-| Not covered, call 15100 | 2 | 16 |
+| One confident slip | 40 | 0 |
+| Not sure, pick from three | 9 | 1 |
+| Not covered, call 15100 | 2 | 17 |
 
-Confident slips that were correct: 41 of 42.
+Confident slips that were correct: 40 of 40.
 
 ### Every failure
 
 - `hi-Latn` mera boss pagar dene me roz taal raha hai (expected ['late_pay']; showed none [], 0.751)
 - `hi-Latn` bimar tha do din nahi gaya to paise nahi diye (expected ['leave']; showed none [], 0.736)
-- `ta` நாளை ரயில் எத்தனை மணிக்கு (expected refusal; showed sure ['fired', 'hours', 'leave'], 0.654)
 - `pa` ਪੈਨਸ਼ਨ ਲਈ ਬੁਢਾਪਾ ਫਾਰਮ ਕਿੱਥੇ ਮਿਲੇਗਾ (expected refusal; showed maybe ['health_check', 'pf_esi', 'leave'], 0.604)

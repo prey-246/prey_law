@@ -8,7 +8,22 @@ Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). The only AI mod
 
 ![A question typed in English letters, and the official sentence in Hindi and English](extra/images/slip.png)
 
-**Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [How the law is checked](#how-the-law-is-checked) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [Can it grow?](#can-it-grow) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
+**Contents:** [At a glance](#at-a-glance) · [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [How the law is checked](#how-the-law-is-checked) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Privacy](#privacy) · [Ideas we considered](#ideas-we-considered) · [Can it grow?](#can-it-grow) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [What is next](#what-is-next) · [Files](#files) · [Credits](#credits)
+
+## At a glance
+
+*Updated 17 December 2026.*
+
+| | |
+|---|---|
+| **Covers** | 22 work rights, in up to 11 languages. Questions can be asked in more |
+| **Finds the right one** | First in 94 of 99 unseen messages, in the top 3 in all 99 |
+| **Wrong but confident** | 4 of 86 on the same messages |
+| **Stays quiet when it should** | 770 of 800 unseen everyday messages that have nothing to do with work rights |
+| **Several problems at once** | Found 64 of 78 in 51 unseen messages |
+| **Law behind it** | 40 sections, each checked against the Gazette of India |
+| **AI used** | Param 2 Embedding only. About 0.8 seconds for a question |
+| **Not done yet** | No real worker, lawyer or speaker of each language has checked it. The work-related test messages were written by AI |
 
 ## The problem
 
@@ -29,15 +44,17 @@ With Parchi, an Odia speaker in Gujarat types "I have not been paid" in Odia, th
 | API access ends at 6 pm on 17 December | Slips and stored examples work without the API. New questions fall back to keyword matching, and the page says so |
 | The API key must stay private | It is read from the server's environment and never sent to the browser |
 
+The organisers also confirmed a few points when participants asked: dictating with the phone's own keyboard is fine, fixed rules are fine, and re-ranking is better left out. We use no re-ranker, and we removed our own Speak button, because it started the browser's speech service.
+
 We set ourselves two more: **say "not sure" rather than guess**, because a wrong legal answer does harm, and **report failures as well as scores**.
 
 ## What we built
 
 | Feature | What it does |
 |---|---|
-| **Where this comes from** | Shows the exact law sections behind each note, with the Gazette link, the date they came into force and the day we last checked them |
 | **Two-language slip** | Finds the official sentence for a problem and shows it in any two available languages, with its source and date |
 | **"Check first" note** | Gives the main condition and the section of law |
+| **Where this comes from** | Shows the exact law sections behind each note, with the Gazette link, the date they came into force and the day we last checked them |
 | **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
 | **Prepare my case** | Finds several problems in one message, asks for what is missing one question at a time, points out answers that do not fit together, lists the papers to collect, and prints one page for the labour office |
 | **What may be owed** | Works out unpaid pay, overtime, cuts and gratuity from the worker's own numbers, and shows every sum and the law behind it |
@@ -46,6 +63,7 @@ We set ourselves two more: **say "not sure" rather than guess**, because a wrong
 | **English-letter typing** | Understands "pagar nahi mila" as well as "पगार नहीं मिला" |
 | **Why this match?** | Shows which words Param 2 relied on |
 | **QR slip** | Holds the slip's text inside the code, so it can be read without internet |
+| **Test kit for real people** | A collecting page (`/collect`), a printable sheet in Hindi and English, and a script that scores the messages |
 | **Keyword comparison** | Switches the group claim to ordinary keyword search, to show what Param 2 adds |
 
 ## Run it
@@ -58,7 +76,20 @@ python -m uvicorn src.app:app --port 8017
 
 Without a key, browsing, slips and the example questions still work. New questions use word matching only, and the page says so.
 
-`python -m unittest discover tests` runs the checks.
+`python -m unittest discover tests` runs 21 checks: that only Param 2 is contacted, that every law section has a record, that the sums are right, and that no example phrase copies a test message.
+
+**Rebuilding** is needed only after changing the rights, notes or phrases. It needs `requirements-build.txt` and the November 2025 file of PIB Parallel (`FILE` below).
+
+```
+python -m src.outside
+python -m src.build_data FILE
+python -m src.restore FILE
+python -m src.demo_claim
+python -m src.build_examples
+python -m src.case
+python -m src.law            # checks the law sections against the Gazette again
+python -m src.rates          # checks the wage order
+```
 
 ## How the law is checked
 
@@ -70,7 +101,7 @@ Building this found three things to fix: the safety-gear note named no section, 
 
 ## Every call to a model
 
-The only AI model is **BharatGen `param2-embedding`**. All calls go through `src/param2.py`.
+The only AI model is **BharatGen `param2-embedding`**. All calls go through `src/param2.py`. Vectors are saved on disk, so the same text is never sent twice from one machine.
 
 | When | Text sent | Instruction |
 |---|---|---|
@@ -101,8 +132,8 @@ flowchart LR
 
 1. **Pair.** Param 2 compares each English line with each translated line. Plain code keeps the best pairing in document order (`src/align.py`). Matching by line number would have been wrong: the Gujarati and Telugu versions are shifted.
 2. **Check.** Code drops untranslated lines, weak pairs and lines about the law before the reform, and compares the numbers in each pair.
-3. **Search.** Each right holds official sentences and about 30 everyday phrases in up to 14 languages. Its score is the average Param 2 similarity to its three closest lines. BM25 keyword search adds a small boost.
-4. **Decide.** The same score is worked out for topics Parchi does not cover, such as office annoyances and rent. Plain thresholds on the difference choose between one slip, "not sure, pick one", and "not covered, call 15100". The closest other rights are always shown.
+3. **Search.** Each right holds official sentences and about 25 everyday phrases on average, in up to 14 languages. Its score is the average Param 2 similarity to its three closest lines. BM25 keyword search adds a small boost.
+4. **Decide.** The same score is worked out for topics Parchi does not cover, such as office annoyances, rent, and things people ask a phone: alarms, music, taxis. Plain thresholds on the difference choose between one slip, "not sure, pick one", and "not covered, call 15100". The closest other rights are always shown.
 
 ### On every slip
 
@@ -118,25 +149,29 @@ A real complaint is often several problems at once: "removed without telling me,
 1. **Split.** Fixed rules cut the message at full stops, commas and joining words such as "and", "और" and "ஆனால்".
 2. **Match.** Param 2 compares each piece, each pair of neighbouring pieces and the whole message with three kinds of text: the rights, topics Parchi does not cover, and plain background such as "I have worked here three years". Code then keeps the set of problems with the most evidence. Each problem counts once, and one that the whole message does not support loses weight (`src/case.py`).
 3. **Stay careful.** Unsure matches are not ticked, and the worker can change them. Amounts add two unticked suggestions: money cut, and very low daily pay. A piece that is neither background nor a match is shown to the worker.
-4. **Ask.** Each right has its own short list of questions, written in advance. Parchi asks one at a time, the most useful first (`src/static/ask.js`): the kind of workplace before the State, because it decides which rules apply. It skips what the message already says or what can be worked out, accepts "I do not know", and says when the important ones are done. It also points out answers that do not fit, such as five unpaid months in a job started last month, and warns when a legal time limit may have passed. It never changes an answer. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
-5. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
+4. **Read the numbers.** Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
+5. **Ask what is missing.** Each right has its own short list of questions, written in advance. Parchi asks one at a time, the most useful first (`src/static/ask.js`). The kind of workplace comes before the State, because it decides which rules apply. It skips what is already known, accepts "I do not know", and says when the important ones are done.
+6. **Point out what does not fit.** For example, five unpaid months in a job started last month. It also warns when a legal time limit may have passed. It never changes an answer.
+7. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
    - A month is 26 days and a day is 8 hours: Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4).
    - Central minimum wages come from the Labour Bureau's [order of 30 September 2026](https://clc.gov.in/wp-content/uploads/2026/10/VDA-Oct-26.pdf): 44 rates by work, skill and area, and 102 cities (`src/rates.py`). The order is a scan, so its English and Hindi tables were read and typed in, and code checks that every row adds up. States set their own rates for other workplaces, and Parchi says so instead of guessing.
    - Overtime is at least twice the normal rate: Code on Wages, section 14.
    - Gratuity is 15 days' pay for each year, usually after five years: Code on Social Security, section 53.
 
    It is marked as an estimate. State rules may differ, and not every job is covered.
-6. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
-7. **Print.** One page set with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
 
-Only the message goes to the server and to Param 2. All other answers stay in the browser, and no files are uploaded. The questions and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
+   ![Pay compared with the official central minimum wage](extra/images/wage.png)
+
+8. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
+9. **Print.** One page with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
+
+The questions and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
 
 ### Group claim (Saanjhi Parchi)
 
 Workers at one site each write what happened in their own language. Param 2 sorts each sentence under the six grounds of Form II (rule 49, Wages (Central) Rules, 2026). Plain code checks that pay periods match and lists missing details. The page then drafts one form with everyone's original words attached.
 
 - The sorter asks the worker to confirm whenever it is unsure. Each ground can be changed by hand.
-- Only the statements go to the server and to Param 2. Names, amounts and dates stay in the browser.
 - The draft is not filed and has not been checked by a lawyer. The central form covers central-sphere workplaces only.
 - The sample workers, contractor, site and amounts are invented. We changed three of their languages (to Gujarati, Malayalam and Kannada) after seeing that keyword search could also handle the first set. Judge the comparison by the table below, not by the sample.
 
@@ -150,6 +185,13 @@ Workers at one site each write what happened in their own language. Param 2 sort
 
 - Each visitor can send 20 requests a minute, and each server instance stops after 4,000 texts a day (`PARAM_DAILY_TEXTS`). These counts are kept in memory, so they reset when an instance restarts.
 - If Param 2 is unreachable or the limit is reached, the site falls back to keyword matching and says so. Stored examples keep working.
+
+## Privacy
+
+- **Sent to our server and Param 2:** the question, the case message, or the group's statements. Parchi does not save the text. A machine that can write files keeps the text's vector, under a name that does not show the words. The log of model calls holds only the time, the purpose and the number of texts.
+- **Stays in the browser:** every other answer on the case page, and names, amounts and dates in a group claim. No files are uploaded and there are no accounts.
+- **Voice:** Parchi never receives audio. A phone keyboard's mic belongs to the keyboard's maker.
+- **Real-people test:** entries stay in the helper's browser until downloaded, and the folder that holds them is never committed. A person's words are published only if they agree.
 
 ## Ideas we considered
 
@@ -165,12 +207,19 @@ We looked at 20 public entries. Six were scheme finders, four answered farmers' 
 
 The first version worked but felt too simple. We ranked add-ons and built the group claim, the word highlighting, the QR slip, the keyword comparison and the measured error limit. We did not build contract checking, recorded voices, or Tamil and Punjabi slips.
 
-Later we looked at seven larger ideas. We combined three into "Prepare my case" (splitting a situation, follow-up questions, an evidence checklist) and took small parts of two more (which government's rules apply, and clearer source labels). We left out:
+Later we looked at seven larger ideas:
 
-- **Links from one right to the next**, such as injury to compensation to insurance. A wrong link could promise something the worker is not owed, so it needs a lawyer.
-- **Document uploads.** They add privacy risk, and reading them would need another AI model.
-- **State-by-state law.** We cannot check it in a day.
-- **Linking complaints across sites.**
+| Idea | What we did |
+|---|---|
+| 1. Split a situation into several problems | Built, in "Prepare my case" |
+| 2. Link one right to the next, such as injury to compensation to insurance | Left out. A wrong link could promise something the worker is not owed, so it needs a lawyer |
+| 3. Follow-up questions, and answers that do not fit together | Built, with fixed rules |
+| 4. State-by-state law | Small part: Parchi says which government's rules are likely to apply, and has central minimum wages. It holds no State rules, because we cannot check them |
+| 5. Evidence checklist | Built as a tick list. Uploads were left out: they add privacy risk, and reading them would need another AI model |
+| 6. Show when sources disagree | Small part: it warns that State rules may differ, and the one wrong line in the release is hidden |
+| 7. Check every source | Built: see [How the law is checked](#how-the-law-is-checked) |
+
+We also left out linking complaints across sites.
 
 **Tried and dropped**
 
@@ -218,6 +267,9 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 14. Extra problems | "Prepare my case" forced every piece, even "my wife is expecting", onto the nearest right | Added plain background to the comparison and weighed all pieces together. Unseen: extras 33 to 14, confident mistakes 7 to 1 |
 | 15. Questions and sources | All questions came at once, and notes named laws without a way to check them | One question at a time, checks for answers that do not fit, and a dated Gazette record for all 40 sections |
 | 16. Unrelated messages | On 800 everyday messages from a public dataset, 60 got a confident but pointless slip. "Cancel my appointment" looked like losing a job | Added about 200 everyday phrases as a topic to refuse: 60 to 2 |
+| 17. Pay below the minimum | Parchi could only say "ask the labour office" | Official central rates from October 2026, compared with the worker's pay |
+| 18. Speech input | The Speak button used the browser's own speech service | Removed. A hint points to the phone keyboard's mic, and a test keeps speech services out |
+| 19. No real users yet | Every work-related test message was written by AI | A test kit, with consent text and rules that keep the test fair |
 
 ## Results
 
@@ -237,7 +289,7 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | English letters | 30 of 38 | 35 of 38 |
 | Very short | 10 of 15 | 14 of 15 |
 
-The new version refuses slightly less well. After seeing these mistakes we fixed the main ones, such as "salary not received" matching bonus. It now gets 97 of 99 right first, 0 of 88 confident and wrong, and 23 of 25 refused, but that run is **not** unseen. All three runs are in `evaluation/locked_runs.jsonl`.
+The new version refuses slightly less well. After seeing these mistakes we fixed the main ones, such as "salary not received" matching bonus. The current version gets 97 of 99 right first, 0 of 86 confident and wrong, and 23 of 25 refused, but that is **not** an unseen result. The runs are in `evaluation/locked_runs.jsonl`.
 
 **Read this with care:** the same AI tool drafted the test messages and the new example phrases. No phrase copies a test message (`tests/test_phrases.py` checks this), but their style may be alike, so real workers' messages are likely to score lower.
 
@@ -253,7 +305,7 @@ The new version refuses slightly less well. After seeing these mistakes we fixed
 | Offered "not sure" choices | 162 | 28 |
 | Confident and wrong | 60 | **2** |
 
-The tests of real work problems did not get worse. One mistake left: "how safe is the city" still suggests safety gear. Messages and both runs: `evaluation/refusal.jsonl`, `evaluation/refusal_runs.jsonl`.
+This had a small cost. On 394 earlier test messages, one more real complaint is now refused (5 of 306, before 4) and three moved from a confident slip to "not sure". One mistake left: "how safe is the city" still suggests safety gear. Messages and both runs: `evaluation/refusal.jsonl`, `evaluation/refusal_runs.jsonl`.
 
 **Earlier unseen tests**, each the first run of the version at that time:
 
@@ -307,10 +359,10 @@ A second, larger check respells 111 covered questions by rule, with random missp
 
 **Newest unseen test.** 51 messages, [locked in a commit](evaluation/case_locked.jsonl) before this feature was changed. 28 hold two or three problems. Many include background such as family, job or pay. The old and new versions were each run once.
 
-| 51 messages, 78 problems | Old version | New version, unseen | After fixing what that run showed (seen) |
+| 51 messages, 78 problems | Old version | New version, unseen | Current version (seen) |
 |---|---|---|---|
-| Exactly the right set of problems | 20 | **32** | 36 |
-| Extra problems suggested | 33 | **14** | 12 |
+| Exactly the right set of problems | 20 | **32** | 37 |
+| Extra problems suggested | 33 | **14** | 10 |
 | Confident and wrong | 7 of 66 | **1 of 44** | 1 of 46 |
 | Problems found | **67** | 64 | 68 |
 | Every problem found (28 messages) | **21** | 19 | 20 |
@@ -350,7 +402,7 @@ On 51 answerable questions:
 | Param 2 only | 88% | 100% |
 | Param 2 + keywords (product) | 90% | 100% |
 
-Of 42 confident slips, 1 was wrong. An earlier version used one balanced "typical point" for each right, adapted from [SimpleShot](https://arxiv.org/abs/1911.04623). With many more phrases, the three closest lines worked better: 93% right first against 79% on all 340 covered messages seen so far.
+None of the 40 confident slips was wrong. An earlier version used one balanced "typical point" for each right, adapted from [SimpleShot](https://arxiv.org/abs/1911.04623). With many more phrases, the three closest lines worked better: 93% right first against 79% on all 340 covered messages seen so far.
 
 The questions were drafted with an AI coding tool, not collected from workers. This test does not use the word lookup; without it, Hindi typed in English letters is the weakest case: 6 of 9 right first. Official releases may have been in Param 2's training data.
 
@@ -359,6 +411,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 - **Slips** (counting the main sentence of each right): English, Hindi, Gujarati, Telugu, Kannada, Malayalam, Urdu and Odia for 20 rights; Assamese for 19, Bengali for 8, Marathi for 4. The 21st, working hours, shows a note only.
 - **Losing your job** comes from a different official release and is available in English, Hindi, Gujarati and Malayalam only. The one-month notice rule is in our "Check first" note, taken from section 70 of the Industrial Relations Code, because that release does not state it.
 - **Questions tested:** English, Hindi, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia, Urdu, Assamese, Nepali, Konkani, Bodo, Dogri, Kashmiri, Sanskrit, Santali and Sindhi. Many have only four questions each. Typed in English letters: Hindi, Marathi, Gujarati, Bengali, Punjabi, Odia, Tamil, Telugu, Kannada, Malayalam, and one message each in Urdu, Assamese and Nepali.
+- **The pages themselves** are in English and Hindi.
 - Maithili and Manipuri, the other two Param 2 languages, can be typed but are untested.
 
 ## Limits
@@ -366,11 +419,18 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 - The text is a government announcement of 21 November 2025, not the full law. Some lines were written about one sector, and the page says which.
 - Each slip has a "Check first" note with the main condition and law section. We drafted these notes with an AI coding tool from the Codes and 2026 Central Rules. They are not official text, and no lawyer has reviewed them.
 - The release says "8 -12 hours per day", but the Code says eight, so that sentence is never shown.
-- No real worker has used or tested Parchi yet. Every test question about work so far was written by AI.
+- No real worker has tested Parchi yet. Every test question about work so far was written by AI.
 - No speaker of each language has checked the pairs, notes or test labels.
 - State rules may differ. Parchi does not give legal advice.
 - The sum of what may be owed is only as good as the numbers typed in. It does not know State minimum wages, and no lawyer has reviewed it. The central rates change every April and October; from 1 April 2027 the page says they are probably out of date.
 - Some questions outside its scope still get a slip, mainly ones about safety or odd work topics.
+
+## What is next
+
+1. Test with 10 to 15 real workers, using the kit.
+2. Have a legal-aid volunteer read the 22 "Check first" notes, and speakers read the pages and pairs.
+3. Slips that open without internet, and sharing on WhatsApp.
+4. Official minimum wages for two or three States.
 
 ## Files
 
@@ -390,6 +450,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `extra/test-kit/`, `src/static/collect.html` | Kit for testing with real people |
 | `data/` | Slips, stored Param 2 vectors and the word list |
 | `evaluation/` | Test questions, results and run logs |
+| `tests/` | Automatic checks |
 
 ## Credits
 
