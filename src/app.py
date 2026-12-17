@@ -108,6 +108,10 @@ class Claim(BaseModel):
     statements: list[str] = Field(min_length=1, max_length=40)   # no names or phone numbers are sent
 
 
+@app.get("/collect")
+def collect_page(): return FileResponse(Path(__file__).parent / "static/collect.html")
+
+
 @app.get("/claim")
 def claim_page(): return FileResponse(Path(__file__).parent / "static/claim.html")
 

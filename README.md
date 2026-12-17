@@ -241,6 +241,10 @@ The new version refuses slightly less well. After seeing these mistakes we fixed
 
 **Read this with care:** the same AI tool drafted the test messages and the new example phrases. No phrase copies a test message (`tests/test_phrases.py` checks this), but their style may be alike, so real workers' messages are likely to score lower.
 
+<!-- people:start -->
+**Real people.** Not tested yet. The [test kit](extra/test-kit/) is ready: a collecting page (`/collect`), a printable sheet in Hindi and English, and a script that scores the messages and fills in this part.
+<!-- people:end -->
+
 **Unrelated messages, unseen.** Does Parchi stay quiet when someone asks for music or a taxi? We took 200 messages from the public [MASSIVE](https://huggingface.co/datasets/AmazonScience/massive) test set, each in English, Hindi, Bengali, Telugu, Kannada, Malayalam, Tamil and Urdu. People translated these, not AI. We looked at one half to find the problem, and ran the other half only after the fix.
 
 | 800 messages, the half we had not looked at | Before | After |
@@ -383,6 +387,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `src/claim.py`, `src/grounds.py` | Group claim |
 | `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
 | `src/evaluate*.py`, `src/final_test.py` | The tests behind every table here |
+| `extra/test-kit/`, `src/static/collect.html` | Kit for testing with real people |
 | `data/` | Slips, stored Param 2 vectors and the word list |
 | `evaluation/` | Test questions, results and run logs |
 

@@ -9,3 +9,5 @@ reports/
 start_backup.ps1
 .vercel/
 .claude/
+!extra/test-kit/*.pdf
+people/
