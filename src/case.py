@@ -50,7 +50,7 @@ def issues(ix, q):
         t, a, v = texts[k], A[k], V[k]
         if a.get("topic") in ("injury", "harass") and a["topic"] not in other: other.append(a["topic"])
         if not a["ids"]:
-            if k and not a.get("topic"): missed.append(t)
+            if k and not a.get("topic") and not (len(t.split()) < 4 and facts(t, own[k])): missed.append(t)   # a bare amount is not a problem
             continue
         ids, score = a["ids"], a.get("top", 0); rid, state = ids[0], a["state"] if mode == "param2" else "maybe"
         if k and state == "maybe" and mode == "param2" and rid in found:

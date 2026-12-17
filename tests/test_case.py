@@ -1,5 +1,6 @@
 """Splitting, fact reading and the outage fallback of "Prepare my case"."""
-import unittest
+import json, shutil, subprocess, unittest
+from pathlib import Path
 from unittest import mock
 
 from src import case
@@ -17,6 +18,24 @@ class Case(unittest.TestCase):
         f = facts("रोज १२ घंटे काम, दो महीने से ₹4,500 नहीं मिले")
         self.assertEqual((f["hours"]["n"], f["duration"]["n"], f["duration"]["unit"], f["amount"]["n"]), (12, 2, "month", 4500))
         self.assertEqual(facts("They will not pay me"), {})
+
+    def test_numbers(self):
+        for q, key, want in [("डेढ़ महीने से पगार नहीं", "duration", 1.5), ("sadhe teen mahine", "duration", 3.5), ("15 hazaar rupaye baki", "amount", 15000), ("₹12,000/- nahi mila", "amount", 12000),
+                             ("12k salary pending", "amount", 12000), ("roz ke 300 rupay", "pay", 300), ("500 rs kaat liye", "cut", 500), ("subah 8 se raat 10 tak kaam", "hours", 14), ("September se salary nahi", "month", 9)]:
+            self.assertEqual(facts(q).get(key, {}).get("n"), want, q)
+        for q in ("call me 9876543210", "you may call me", "boss calls at 10 pm", "2024 ka paisa baki"): self.assertEqual(facts(q), {}, q)
+
+    @unittest.skipUnless(shutil.which("node"), "needs Node.js")
+    def test_sum(self):
+        js = str(Path(__file__).parents[1] / "src/static/money.js").replace("\\", "/")
+        def owed(on, **v): return json.loads(subprocess.run(["node", "-e", f"console.log(JSON.stringify(require('{js}')({json.dumps(on)},{json.dumps(v)})))"], capture_output=True, check=True).stdout)["total"]
+        self.assertEqual(owed(["late_pay"], pay=13000, per="month", unpaid=2, unit="month"), 26000)
+        self.assertEqual(owed(["late_pay"], pay=13000, per="month", unpaid=10, unit="day"), 5000)
+        self.assertEqual(owed(["overtime"], pay=400, per="day", ohours=12, odays=26), 10400)   # 4 hours x 26 days x Rs 50 x 2
+        self.assertEqual(owed(["gratuity"], pay=26000, per="month", years=6.6), 105000)        # 1000 x 15 x 7
+        self.assertEqual(owed(["gratuity"], pay=26000, per="month", years=4), 0)
+        self.assertEqual(owed(["late_pay"], unpaid=2, unit="month"), 0)
+        self.assertEqual(owed(["deductions", "late_pay"], cut=500, due=9000, pay=8000, unpaid=1), 9500)
 
     def test_outage_is_never_confident(self):
         with mock.patch.object(case, "embed", side_effect=ParamUnavailable("down")):

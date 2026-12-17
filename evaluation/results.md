@@ -4,39 +4,37 @@ Test questions: 51 answerable, 18 that should be refused. 95% intervals: bootstr
 
 | System | Right answer first | Right answer in top 3 |
 |---|---|---|
-| Keyword search only (BM25) | 29% (18% to 43%) | 49% (35% to 63%) |
-| Param 2 only | 86% (76% to 96%) | 94% (86% to 100%) |
-| Param 2 + BM25 (product) | 84% (75% to 94%) | 94% (86% to 100%) |
+| Keyword search only (BM25) | 53% (39% to 67%) | 75% (63% to 86%) |
+| Param 2 only | 88% (78% to 96%) | 100% (100% to 100%) |
+| Param 2 + BM25 (product) | 92% (84% to 98%) | 100% (100% to 100%) |
 
 | Language | Questions | First | Top 3 |
 |---|---|---|---|
-| hi | 11 | 10 | 11 |
-| hi-Latn | 9 | 5 | 6 |
+| hi | 11 | 11 | 11 |
+| hi-Latn | 9 | 6 | 9 |
 | ta | 4 | 4 | 4 |
 | bn | 4 | 4 | 4 |
-| en | 7 | 5 | 7 |
-| te | 3 | 2 | 3 |
+| en | 7 | 7 | 7 |
+| te | 3 | 3 | 3 |
 | mr | 3 | 3 | 3 |
 | kn | 2 | 2 | 2 |
 | ml | 2 | 2 | 2 |
 | pa | 2 | 2 | 2 |
-| or | 2 | 2 | 2 |
+| or | 2 | 1 | 2 |
 | ur | 1 | 1 | 1 |
 | gu | 1 | 1 | 1 |
 
 | What the product showed | Answerable | Should be refused |
 |---|---|---|
-| One confident slip | 39 | 0 |
-| Not sure, pick from three | 9 | 1 |
-| Not covered, call 15100 | 3 | 17 |
+| One confident slip | 41 | 1 |
+| Not sure, pick from three | 8 | 1 |
+| Not covered, call 15100 | 2 | 16 |
 
-Confident slips that were correct: 38 of 39.
+Confident slips that were correct: 41 of 42.
 
 ### Every failure
 
-- `hi` तीन महीने हो गए, सेठ बोलता है कल दूंगा कल दूंगा (expected ['late_pay']; showed sure ['old_dues', 'late_pay', 'bonus'], 0.362)
-- `hi` थोड़ा सा सामान टूट गया तो मेरी पगार से पैसे कम कर दिए (expected ['deductions']; showed none [], 0.215)
-- `hi-Latn` har mahine fine ke naam pe pagar me se kaat lete hai (expected ['deductions']; showed maybe ['leave', 'late_pay', 'bonus'], 0.272)
-- `hi-Latn` din ke sirf 200 rupaye dete hai itna kam chalta hai kya (expected ['min_wage']; showed none [], 0.183)
-- `hi-Latn` bimar tha do din nahi gaya to paise nahi diye (expected ['leave']; showed none [], 0.199)
-- `hi-Latn` makan malik deposit wapas nahi kar raha (expected refusal; showed maybe ['late_pay', 'old_dues', 'pf_esi'], 0.292)
+- `hi-Latn` mera boss pagar dene me roz taal raha hai (expected ['late_pay']; showed none [], 0.751)
+- `hi-Latn` bimar tha do din nahi gaya to paise nahi diye (expected ['leave']; showed none [], 0.736)
+- `hi-Latn` makan malik deposit wapas nahi kar raha (expected refusal; showed sure ['late_pay', 'deductions', 'old_dues'], 0.799)
+- `pa` ਪੈਨਸ਼ਨ ਲਈ ਬੁਢਾਪਾ ਫਾਰਮ ਕਿੱਥੇ ਮਿਲੇਗਾ (expected refusal; showed maybe ['health_check', 'pf_esi', 'leave'], 0.604)

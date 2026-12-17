@@ -5,6 +5,7 @@ import numpy as np, pandas as pd
 from .align import align
 from .param2 import ROOT, embed
 from .checks import CHECK, NOTE_ONLY
+from .phrases import MORE
 from .rights import EXTRA, R
 
 PRID, DIM = "2192463", 512
@@ -51,7 +52,7 @@ def main(path):
         slips.append(dict(id=rid, lines=[] if rid in NOTE_ONLY else rows, check=dict(zip(("section", "en", "hi"), CHECK[rid]))))
         for row in rows:
             for l, v in row["t"].items(): texts.append(v["text"]); owner.append(rid); kind.append("official")
-        for p in phrases: texts.append(p); owner.append(rid); kind.append("phrase")
+        for p in phrases + MORE.get(rid, []): texts.append(p); owner.append(rid); kind.append("phrase")
     for rid, prid, find, phrases in EXTRA:   # same checks, from another release
         x = full[full.en_prid.astype(str) == prid]; el = lines(x.iloc[0].en_body); i = next(k for k, t in enumerate(el) if find in t)
         XE = embed([t[:3000] for t in el], purpose="build: align"); row = {"en": dict(text=tidy(el[i]), prid=prid)}
@@ -64,7 +65,7 @@ def main(path):
             row[r.lang] = v
         slips.append(dict(id=rid, lines=[dict(line=i, section="", t=row)], check=dict(zip(("section", "en", "hi"), CHECK[rid]))))
         for v in row.values(): texts.append(v["text"]); owner.append(rid); kind.append("official")
-        for p in phrases: texts.append(p); owner.append(rid); kind.append("phrase")
+        for p in phrases + MORE.get(rid, []): texts.append(p); owner.append(rid); kind.append("phrase")
         print(rid, {k: (v.get("cos"), v.get("check"), v["text"]) for k, v in row.items()})
     V = embed(texts, purpose="build: index")[:, :DIM]
     V /= np.linalg.norm(V, axis=1, keepdims=True)

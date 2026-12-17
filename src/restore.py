@@ -6,7 +6,7 @@ plus Parchi's own phrases. The closest, most common word wins. The language whos
 word list explains the whole sentence best is used; plain English is left alone.
 
 Build the list: python -m src.restore path/to/pib-parallel/documents/2025-11.parquet"""
-import collections, gzip, math, re, sys
+import collections, gzip, heapq, math, re, sys
 from functools import lru_cache
 
 from .param2 import ROOT
@@ -23,7 +23,7 @@ OWN = {"ne": "मलाई तलब दिएको छैन छ छन् क
        "as": "মোৰ মই আমাৰ দৰমহা পোৱা নাই মাহৰ মালিকে মালিক কথা কাম পইচা ছুটী দিয়া নিদিয়ে"}
 HEAD = dict(en=8.0, hi=2.5)   # head start: leaves short English alone; Hindi before Marathi on a near tie
 SPELL_OUT = True
-UNKNOWN, COST = -19.0, 5.5
+UNKNOWN, COST, RAW = -19.0, 5.0, 0.8
 
 
 def sound(w):
@@ -46,6 +46,12 @@ def distance(a, b):
         for j, y in enumerate(b, 1): q.append(min(p[j] + 1, q[-1] + 1, p[j - 1] + (x != y)))
         p = q
     return p[-1]
+
+
+@lru_cache(20000)
+def spelled(typed, word):
+    """Distance between what was typed and the word's plain spelling, long vowels included."""
+    return min(distance(typed, spell(word)), 6)
 
 
 @lru_cache(1)
@@ -74,7 +80,8 @@ def restore(q, lang=None):
             if l == "en": total += e; continue
             full = CHAT.get(w.lower(), w) if l in ("hi", "pa") else w   # nhi -> nahi
             s = sound(full)
-            c = max(((p - COST * distance(s, r), x) for r, x, p in T[l].get(key(s), ())), default=(UNKNOWN, w))
+            c = heapq.nlargest(5, ((p - COST * distance(s, r), x) for r, x, p in T[l].get(key(s), ())))
+            c = max(((a - RAW * spelled(full.lower(), x), x) for a, x in c), default=(UNKNOWN, w))   # kal is कल, kaal is काल
             if c[0] <= UNKNOWN: c = (UNKNOWN, back(full, BLOCK[l]) if SPELL_OUT and e == UNKNOWN else w)
             if e - 3 > c[0]: c = (e - 3, w)            # an English word inside the sentence
             total += c[0]; out.append(c[1])
@@ -85,14 +92,17 @@ def restore(q, lang=None):
 def build(path):
     import pandas as pd
     from .claim import TEXTS
+    from .facts import UNITS, WORDS
+    from .spoken import SPOKEN
     from .search import Index
     d = pd.read_parquet(path); C = {}
     for l, b in BLOCK.items():
         c = collections.Counter(w for t in d[d.lang == l].body.drop_duplicates() for w in re.findall(f"[{chr(b)}-{chr(b + 0x63)}{chr(b + 0x70)}-{chr(b + 0x7F)}]+", t))
         C[l] = collections.Counter({w: n for w, n in c.items() if n >= (1 if l == "ne" else 3) and len(w) > 1 and w not in ("डॉ", "डा")})   # "Dr.", which would win over "do" (two)
-    for l, t in OWN.items():
-        for w in t.split(): C[l][w] += 40
-    for t in Index().texts + TEXTS + DAILY:                    # everyday words that press releases rarely use
+    for t, n in ((OWN, 40), (SPOKEN, 60)):
+        for l, ws in t.items():
+            for w in set(ws.split()): C[l][w] += n
+    for t in Index().texts + TEXTS + DAILY + " ".join([*UNITS.values(), *WORDS.values()]).split():                    # everyday words that press releases rarely use
         for w in re.findall(r"[\u0900-\u0963\u0970-\u0d7f]+", t):
             for l, b in BLOCK.items():
                 if b <= ord(w[0]) < b + 0x80: C[l][w] += 15

@@ -8,9 +8,9 @@ from . import outside
 from .restore import restore
 from .param2 import ROOT, embed
 
-DIM, LEX_WEIGHT = 512, 0.06
-# Set on evaluation/dev.jsonl only (python -m src.evaluate --tune)
-CFG = dict(out=0.02, near=0.60, sure=0.3, maybe=0.2, gap=0.02)
+DIM, LEX_WEIGHT, NEAREST = 512, 0.04, 3
+# Set on messages already seen (python -m src.evaluate --tune), never on evaluation/locked.jsonl
+CFG = dict(sure=0.05, maybe=0.0, gap=0.02, floor=0.5)
 if (ROOT / "data/thresholds.json").exists():
     CFG.update(json.loads((ROOT / "data/thresholds.json").read_text()))
 
@@ -39,20 +39,16 @@ class BM25:
         return s
 
 
+unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True)
+
+
 class Index:
     def __init__(self):
         j = json.loads((ROOT / "data/index.json").read_text(encoding="utf8"))
         self.texts, self.owner = j["texts"], j["owner"]
-        official = np.array([k == "official" for k in j["kind"]])
         self.V = np.load(ROOT / "data/index.npy").astype(np.float32)
         self.ids = list(dict.fromkeys(self.owner))
         self.rows = [np.array([i for i, o in enumerate(self.owner) if o == r]) for r in self.ids]
-        # One balanced, centred prototype per right, adapted from SimpleShot
-        # (Wang et al., 2019): official and everyday wording count equally, and
-        # what all rights have in common is subtracted.
-        unit = lambda x: x / np.linalg.norm(x, axis=-1, keepdims=True)
-        C = unit(np.stack([.5 * self.V[r[official[r]]].mean(0) + .5 * self.V[r[~official[r]]].mean(0) for r in self.rows]))
-        self.mu = C.mean(0); self.K = unit(C - self.mu)
         self.O = np.load(outside.FILE).astype(np.float32); self.topic = np.array(outside.NAMES)
         self.bm = BM25([tokens(t) for t in self.texts])
 
@@ -61,20 +57,14 @@ class Index:
     def lexical(self, q): return self._best(self.bm.scores(tokens(q)))
 
     def dense(self, v):
-        v = v[:DIM] / np.linalg.norm(v[:DIM])
-        q = v - self.mu
-        return self.K @ (q / np.linalg.norm(q))
+        """For each right, the average similarity to its closest NEAREST stored lines."""
+        s = self.V @ unit(v[:DIM])
+        return np.array([np.sort(s[r])[-NEAREST:].mean() for r in self.rows])
 
-    def nearest(self, v):
-        """Plain best similarity to any stored line: used to spot unrelated questions."""
-        v = v[:DIM] / np.linalg.norm(v[:DIM])
-        return float((self.V @ v).max())
-
-    def outside(self, v, rid):
-        """Nearest topic Parchi does not cover, and its lead over the best right."""
-        v = v[:DIM] / np.linalg.norm(v[:DIM]); top2 = lambda x: float(np.sort(x)[-2:].mean()); s = self.O @ v
-        best = max((top2(s[self.topic == t]), t) for t in set(outside.NAMES))
-        return best[0] - top2(self.V[self.rows[self.ids.index(rid)]] @ v), str(best[1])
+    def outside(self, v):
+        """The closest topic Parchi does not cover, scored the same way."""
+        s = self.O @ unit(v[:DIM])
+        return max((float(np.sort(s[self.topic == t])[-2:].mean()), str(t)) for t in sorted(set(outside.NAMES)))
 
     def rank(self, q, v=None, mode="both"):
         """Returns (right ids best first, combined scores, dense scores)."""
@@ -89,15 +79,12 @@ class Index:
         ids, s, d = self.rank(q, v)
         if d is None:
             return dict(mode="words", state="maybe" if s[0] > 4 else "none", ids=ids[:3] if s[0] > 4 else [])
-        near = self.nearest(v)
-        if near < CFG["near"] or s[0] < CFG["maybe"]: state = "none"
-        elif s[0] >= CFG["sure"] and s[0] - s[1] >= CFG["gap"]: state = "sure"
+        far, topic = self.outside(v); lead, gap = float(d.max()) - far, float(s[0] - s[1])
+        if lead < CFG["maybe"] or s[0] < CFG["floor"]: state = "none"
+        elif lead >= CFG["sure"] and gap >= CFG["gap"]: state = "sure"
         else: state = "maybe"
-        lead, topic = self.outside(v, ids[0])
-        if lead >= CFG["out"]: state = "none"
-        elif lead >= 0 and state == "sure": state = "maybe"
-        return dict(mode="param2", state=state, topic=topic if state == "none" and lead >= CFG["out"] else None, ids=[] if state == "none" else ids[:3],
-                    top=round(float(s[0]), 3), gap=round(float(s[0] - s[1]), 3), near=round(near, 3))
+        return dict(mode="param2", state=state, topic=topic if state == "none" and topic != "other" and lead < 0 else None,
+                    ids=[] if state == "none" else ids[:3], top=round(float(s[0]), 3), gap=round(gap, 3), lead=round(lead, 3))
 
 
 def explain(ix, q, rid):

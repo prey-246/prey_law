@@ -66,6 +66,10 @@ def css(): return FileResponse(Path(__file__).parent / "static/style.css")
 def qr(): return FileResponse(Path(__file__).parent / "static/vendor/qrcode.js")
 
 
+@app.get("/money.js")
+def money(): return FileResponse(Path(__file__).parent / "static/money.js")
+
+
 @app.get("/names.js")
 def names(): return FileResponse(Path(__file__).parent / "static/names.js")
 

@@ -3,22 +3,22 @@
   "mode": "param2",
   "issues": [
    {
-    "id": "late_pay",
-    "state": "sure",
-    "score": 0.388,
-    "said": "The contractor did not pay me for two months",
-    "near": [
-     "old_dues",
-     "overtime"
-    ]
-   },
-   {
     "id": "fired",
     "state": "sure",
-    "score": 0.349,
+    "score": 0.802,
     "said": "removed me without notice",
     "near": [
      "deductions",
+     "late_pay"
+    ]
+   },
+   {
+    "id": "late_pay",
+    "state": "sure",
+    "score": 0.777,
+    "said": "The contractor did not pay me for two months",
+    "near": [
+     "contract",
      "letter"
     ]
    }
@@ -42,23 +42,23 @@
   "mode": "param2",
   "issues": [
    {
-    "id": "overtime",
-    "state": "sure",
-    "score": 0.36,
-    "said": "एक्स्ट्रा पैसा नहीं देते",
-    "near": [
-     "deductions",
-     "late_pay"
-    ]
-   },
-   {
     "id": "leave",
-    "state": "maybe",
-    "score": 0.2072424506451198,
+    "state": "sure",
+    "score": 0.91,
     "said": "छुट्टी भी नहीं मिलती",
     "near": [
      "overtime",
-     "facilities"
+     "bonus"
+    ]
+   },
+   {
+    "id": "overtime",
+    "state": "sure",
+    "score": 0.802,
+    "said": "एक्स्ट्रा पैसा नहीं देते",
+    "near": [
+     "hours",
+     "leave"
     ]
    }
   ],
@@ -78,23 +78,23 @@
   "mode": "param2",
   "issues": [
    {
-    "id": "late_pay",
-    "state": "sure",
-    "score": 0.451,
-    "said": "do mahine ka paisa bhi nahi diya",
-    "near": [
-     "old_dues",
-     "deductions"
-    ]
-   },
-   {
     "id": "fired",
     "state": "sure",
-    "score": 0.392,
+    "score": 0.923,
     "said": "bina bataye kaam se nikal diya",
     "near": [
      "letter",
-     "facilities"
+     "overtime"
+    ]
+   },
+   {
+    "id": "late_pay",
+    "state": "sure",
+    "score": 0.826,
+    "said": "do mahine ka paisa bhi nahi diya",
+    "near": [
+     "bonus",
+     "deductions"
     ]
    }
   ],
@@ -107,7 +107,7 @@
     "said": "do mahine"
    }
   },
-  "read_as": "बिना बताया काम से निकल दिया और दो महीने का पैसा भी नहीं दिया",
+  "read_as": "बिना बताए काम से निकाल दिया और दो महीने का पैसा भी नाही दिया",
   "parts": 2
  }
 }

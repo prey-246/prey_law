@@ -4,8 +4,8 @@
 
 | | Right first | In top 3 | Confident and wrong | Uncovered refused |
 |---|---|---|---|---|
-| Own script | 92% | 96% | 3.0 of 87.0 | 29.0 of 33 |
-| English letters, before | 49% | 75% | 2.3 of 26.0 | 31.0 of 33 |
-| English letters, with word lookup | 81% | 91% | 3.0 of 55.3 | 29.0 of 33 |
+| Own script | 95% | 98% | 1.0 of 92.0 | 30.0 of 33 |
+| English letters, before | 53% | 76% | 9.3 of 36.3 | 14.0 of 33 |
+| English letters, with word lookup | 90% | 97% | 1.0 of 67.7 | 21.3 of 33 |
 
-On the 25 covered questions first written in English letters: right first 80% before, 84% with the lookup; top 3 88% before, 88% with it.
+On the 25 covered questions first written in English letters: right first 88% before, 96% with the lookup; top 3 100% before, 96% with it.

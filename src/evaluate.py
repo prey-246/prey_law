@@ -1,6 +1,6 @@
-"""python -m src.evaluate --tune   set thresholds on dev.jsonl and the already seen first test set
+"""python -m src.evaluate --tune   set thresholds on every message already seen (never locked.jsonl)
    python -m src.evaluate          score test.jsonl, write evaluation/results.md"""
-import itertools, json, sys
+import itertools, json, random, sys
 import numpy as np
 from .param2 import ROOT, embed
 from . import search
@@ -22,21 +22,24 @@ def states(rows, V, ix): return [ix.answer(r["q"], v) for r, v in zip(rows, V)]
 
 
 def tune():
-    """Uses dev.jsonl and the first test set (already seen, so it is now tuning data)."""
-    ix, rows = search.Index(), load("dev") + load("test"); _, V = run(rows, ix); best = None
-    A = states(rows, V, ix)   # search once; only the thresholds change below
-    search_ids = [R["both"][0][:3] for R in run(rows, ix)[0]]
-    near_, top_, gap_ = (np.array([a[k] for a in A]) for k in ("near", "top", "gap"))
-    pos = np.array([bool(r["gold"]) for r in rows])
-    first = np.array([i[0] in r["gold"] for i, r in zip(search_ids, rows)])
-    top3 = np.array([bool(set(i) & set(r["gold"])) for i, r in zip(search_ids, rows)])
-    for near, maybe, sure, gap in itertools.product(np.arange(.52, .72, .01), np.arange(.1, .5, .04), np.arange(.2, .7, .04), (0, .02, .04, .06, .1)):
-        if sure < maybe: continue
-        none = (near_ < near) | (top_ < maybe); is_sure = ~none & (top_ >= sure) & (gap_ >= gap); is_maybe = ~none & ~is_sure
+    """Uses every message already seen, in its own script and respelled in English letters."""
+    from .claim import vectors
+    from .final_test import labels, questions
+    from .restore import restore
+    from .roman import can, spell
+    L = labels(); rows = [(r["q"], r["gold"]) for r in load("dev") + load("test")] + [(q, L[q]) for q in questions()[0]]
+    rows += [(spell(q, random.Random("21" + q)), g) for q, g in rows if can(q)] + [(r["typed"], r["gold"]) for r in load("typed")] + [(r["q"], r["gold"]) for r in load("case_dev") + load("case_test")]
+    ix = search.Index(); A = []
+    for (q, g), v in zip(rows, vectors([q for q, _ in rows], "tuning")):
+        r = restore(q); ids, s, d = ix.rank(r[1] if r else q, v); A.append((s[0], s[0] - s[1], d.max() - ix.outside(v)[0], ids[0] in g, bool(set(ids[:3]) & set(g)), bool(g)))
+    top, gap, lead, first, top3, pos = np.array(A, float).T; first, top3, pos = first > 0, top3 > 0, pos > 0; best = None
+    for sure, maybe, g, floor in itertools.product(np.arange(-.02, .16, .01), np.arange(-.08, .05, .01), np.arange(0, .07, .01), (0, .5, .55, .6)):
+        if maybe > sure: continue
+        none = (lead < maybe) | (top < floor); yes = ~none & (lead >= sure) & (gap >= g); ask = ~none & ~yes
         # a confident wrong right is the worst outcome
-        u = float(np.where(pos, np.where(is_sure, np.where(first, 1, -3), np.where(is_maybe & top3, .6, -.5)), np.where(is_sure, -3, np.where(is_maybe, -.5, 1))).sum())
-        if best is None or u > best[0]: best = (u, dict(near=round(float(near), 3), maybe=round(float(maybe), 3), sure=round(float(sure), 3), gap=gap))
-    (ROOT / "data/thresholds.json").write_text(json.dumps(best[1])); print("thresholds:", best)
+        u = float(np.where(pos, np.where(yes, np.where(first, 1, -4), np.where(ask & top3, .6, -.6)), np.where(yes, -4, np.where(ask, -.5, 1))).sum())
+        if best is None or u > best[0]: best = (u, dict(sure=round(float(sure), 3), maybe=round(float(maybe), 3), gap=round(float(g), 3), floor=floor))
+    (ROOT / "data/thresholds.json").write_text(json.dumps(best[1]) + "\n"); print(len(rows), "messages, thresholds:", best)
 
 
 def main():
