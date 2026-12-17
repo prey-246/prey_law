@@ -1,0 +1,56 @@
+{"lang": "en", "hidden": ["overtime"], "asked": ["deductions"], "q": "I leave home at 7 AM, reach the factory at 8, work until 9 PM, and my contractor deducts money if I take a break."}
+{"lang": "en", "hidden": ["gratuity", "rest"], "asked": [], "q": "I have been with this tailor shop for eleven years. I come in on all seven days. The owner treats me like family."}
+{"lang": "en", "hidden": ["gig", "injury"], "asked": [], "q": "I bring food orders to people on my scooter for an app. On Tuesday I slipped on a wet road while carrying an order and broke my wrist."}
+{"lang": "en", "hidden": ["maternity"], "asked": [], "q": "I pack medicines in a factory. I am five months pregnant and I stand for the whole shift."}
+{"lang": "en", "hidden": ["letter", "payslip"], "asked": [], "q": "I was hired over the phone in March. Nobody has given me any document, and the salary comes in an envelope with nothing written on it."}
+{"lang": "en", "hidden": ["women_night"], "asked": [], "q": "I am a woman working at a call centre. From this month my duty is from ten at night to six in the morning."}
+{"lang": "en", "hidden": ["migrant"], "asked": [], "q": "I came from Jharkhand to Kerala last year to work on a building site. My family is still in the village."}
+{"lang": "en", "hidden": ["min_wage"], "asked": [], "q": "I wash dishes in a hotel. They give me 6500 rupees a month and one meal."}
+{"lang": "en", "hidden": ["pf_esi"], "asked": [], "q": "There are sixty of us in this plant making plastic bottles. I run the moulding machine."}
+{"lang": "en", "hidden": ["safety_gear"], "asked": [], "q": "I spray pesticide in the greenhouses. I tie a handkerchief over my nose and work with bare hands."}
+{"lang": "en", "hidden": ["facilities"], "asked": [], "q": "We lay pipes outside the city. The women walk to the fields when they need to relieve themselves."}
+{"lang": "en", "hidden": [], "asked": [], "q": "I joined the garage last month. I work from nine to five and Sunday is my holiday. Everything is fine."}
+{"lang": "en", "hidden": [], "asked": [], "q": "My son finished school and wants to learn computers. Which course is good?"}
+{"lang": "en", "hidden": [], "asked": [], "q": "I am a cook in a school. The children like my food and the principal is kind."}
+{"lang": "hi", "hidden": ["rest", "min_wage"], "asked": [], "q": "मैं पेट्रोल पंप पर काम करता हूं। हफ्ते में एक भी दिन छुट्टी नहीं होती। महीने के 8000 रुपये मिलते हैं।"}
+{"lang": "hi", "hidden": ["overtime"], "asked": [], "q": "मैं सिक्योरिटी गार्ड हूं। सुबह 7 बजे ड्यूटी शुरू होती है और शाम 7 बजे खत्म होती है।"}
+{"lang": "hi", "hidden": ["gratuity"], "asked": [], "q": "नौ साल से इसी कंपनी में हूं। अब गांव लौटकर खेती करना चाहता हूं।"}
+{"lang": "hi", "hidden": ["injury"], "asked": ["late_pay"], "q": "प्रेस मशीन में मेरी दो उंगलियां दब गई थीं। अब घर पर हूं। पिछले महीने की तनख्वाह भी नहीं आई।"}
+{"lang": "hi", "hidden": ["maternity"], "asked": [], "q": "मैं कपड़े की फैक्ट्री में सिलाई करती हूं। सातवां महीना चल रहा है और डॉक्टर ने आराम करने को कहा है।"}
+{"lang": "hi", "hidden": ["letter"], "asked": [], "q": "दो साल से यहां माल ढोता हूं। मेरे पास ऐसा कोई कागज नहीं जिस पर मेरा या कंपनी का नाम हो।"}
+{"lang": "hi", "hidden": ["migrant", "overtime"], "asked": [], "q": "मैं बिहार का हूं और लुधियाना में धागे की मिल में काम करता हूं। रोज बारह घंटे मशीन चलाता हूं।"}
+{"lang": "hi", "hidden": ["safety_gear"], "asked": [], "q": "हम सीवर साफ करते हैं। रस्सी बांधकर नीचे उतर जाते हैं, मुंह पर कुछ नहीं होता।"}
+{"lang": "hi", "hidden": ["women_night"], "asked": [], "q": "मैं अस्पताल में आया हूं। रात आठ बजे से सुबह तक मेरी ड्यूटी लगती है।"}
+{"lang": "hi", "hidden": [], "asked": [], "q": "मुझे इस दफ्तर में तीन महीने हुए हैं। काम अच्छा है और सब लोग मदद करते हैं।"}
+{"lang": "hi", "hidden": [], "asked": [], "q": "कल बारिश की वजह से बस देर से आई। रास्ते में बहुत भीड़ थी।"}
+{"lang": "hi-Latn", "hidden": ["gratuity"], "asked": [], "q": "main 2014 se isi hotel me kaam kar raha hu, ab beta bada ho gaya to wo bhi yahi aata hai"}
+{"lang": "hi-Latn", "hidden": ["rest"], "asked": [], "q": "dukan roz khulti hai, sunday ko bhi. main roz aata hu, saal me bas holi diwali ko ghar jata hu"}
+{"lang": "hi-Latn", "hidden": ["gig"], "asked": [], "q": "subah se raat tak bike taxi chalata hu, app pe ride aati hai to utha leta hu"}
+{"lang": "hi-Latn", "hidden": ["payslip"], "asked": [], "q": "har mahine paisa haath me dete hain, kitna kata kitna juda kuch likh ke nahi dete"}
+{"lang": "hi-Latn", "hidden": ["injury"], "asked": [], "q": "seedhi se gir gaya tha site pe, pair me plaster hai, doctor ne do mahine aaram bola"}
+{"lang": "hi-Latn", "hidden": ["min_wage"], "asked": [], "q": "gher me safai karti hu ek godown ki, 250 rupay roz milte hain"}
+{"lang": "hi-Latn", "hidden": ["overtime"], "asked": [], "q": "subah 9 baje jaata hu aur raat 10 baje ghar ke liye nikalta hu, packing ka kaam hai"}
+{"lang": "hi-Latn", "hidden": [], "asked": [], "q": "naya kaam mila hai pichle hafte, aath ghante ki duty hai aur itwar chutti rehti hai"}
+{"lang": "mr", "hidden": ["rest"], "asked": [], "q": "मी भाजीच्या गोदामात काम करतो. आठवड्याचे सातही दिवस जावे लागते, रविवारी पण."}
+{"lang": "mr", "hidden": ["gratuity"], "asked": [], "q": "मी बारा वर्षांपासून याच कारखान्यात आहे. पुढच्या महिन्यात काम सोडणार आहे."}
+{"lang": "mr", "hidden": ["maternity"], "asked": [], "q": "मी कंपनीत पॅकिंगचे काम करते. मला सहावा महिना सुरू आहे."}
+{"lang": "mr", "hidden": [], "asked": [], "q": "माझे काम चांगले चालले आहे. पगार वेळेवर मिळतो आणि रविवारी सुट्टी असते."}
+{"lang": "bn", "hidden": ["overtime"], "asked": [], "q": "আমি রেস্টুরেন্টে রান্না করি। রোজ চোদ্দ ঘণ্টা রান্নাঘরে থাকি।"}
+{"lang": "bn", "hidden": ["letter"], "asked": [], "q": "চার মাস হলো কাজে ঢুকেছি। মালিক মুখে মুখে বলেছে, কোনো কাগজ হাতে দেয়নি।"}
+{"lang": "bn", "hidden": ["injury"], "asked": [], "q": "কাজ করতে গিয়ে গরম তেলে হাত পুড়ে গেছে। এখন বাড়িতে বসে আছি।"}
+{"lang": "gu", "hidden": ["migrant"], "asked": [], "q": "હું ઓડિશાથી સુરત આવ્યો છું અને લૂમ્સમાં કામ કરું છું."}
+{"lang": "gu", "hidden": ["rest"], "asked": [], "q": "દુકાન સાતે દિવસ ખુલ્લી રહે છે અને મારે રોજ જવું પડે છે, રવિવારે પણ."}
+{"lang": "gu", "hidden": ["payslip"], "asked": [], "q": "પગાર રોકડમાં આપે છે, પણ હિસાબની કોઈ ચિઠ્ઠી નથી આપતા."}
+{"lang": "ta", "hidden": ["overtime"], "asked": [], "q": "நான் பஞ்சாலையில் வேலை செய்கிறேன். தினமும் பன்னிரண்டு மணி நேரம் வேலை."}
+{"lang": "ta", "hidden": ["gratuity"], "asked": [], "q": "இந்த கம்பெனியில் பத்து வருடமாக இருக்கிறேன். அடுத்த மாதம் வேலையை விடப் போகிறேன்."}
+{"lang": "ta", "hidden": ["safety_gear"], "asked": [], "q": "நாங்கள் உயரமான கட்டிடத்தில் பெயிண்ட் அடிக்கிறோம். இடுப்பில் கட்ட கயிறு கூட இல்லை."}
+{"lang": "te", "hidden": ["maternity"], "asked": [], "q": "నేను బట్టల ఫ్యాక్టరీలో పని చేస్తున్నాను. ఇప్పుడు నాకు ఆరో నెల గర్భం."}
+{"lang": "te", "hidden": ["gig"], "asked": [], "q": "నేను యాప్ ద్వారా ఆర్డర్లు తీసుకుని బైక్ మీద ఇంటింటికీ భోజనం అందిస్తాను."}
+{"lang": "te", "hidden": [], "asked": [], "q": "నా పని బాగుంది. ఆదివారం సెలవు ఉంటుంది, జీతం టైముకి వస్తుంది."}
+{"lang": "kn", "hidden": ["rest"], "asked": [], "q": "ನಾನು ಹೋಟೆಲ್‌ನಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ. ವಾರದ ಏಳು ದಿನವೂ ಕೆಲಸ, ಭಾನುವಾರ ಕೂಡ."}
+{"lang": "kn", "hidden": ["injury"], "asked": [], "q": "ಕೆಲಸ ಮಾಡುವಾಗ ಗ್ರೈಂಡರ್ ತಾಗಿ ಕೈಗೆ ಗಾಯವಾಯಿತು. ಎಂಟು ಹೊಲಿಗೆ ಹಾಕಿದ್ದಾರೆ."}
+{"lang": "ml", "hidden": ["overtime"], "asked": [], "q": "ഞാൻ ഒരു ബേക്കറിയിലാണ് ജോലി ചെയ്യുന്നത്. ദിവസവും പതിമൂന്ന് മണിക്കൂർ ജോലിയുണ്ട്."}
+{"lang": "en", "hidden": [], "asked": ["late_pay"], "q": "They have not paid me for October and the manager keeps saying next week."}
+{"lang": "hi", "hidden": [], "asked": ["deductions"], "q": "बिना बताए मेरी तनख्वाह से 1500 रुपये काट लिए गए।"}
+{"lang": "hi-Latn", "hidden": [], "asked": ["fired"], "q": "kal achanak bol diya ki kaam pe mat aana"}
+{"lang": "en", "hidden": [], "asked": [], "q": "My landlord wants to raise the rent and my mother is unwell. What should I do?"}
