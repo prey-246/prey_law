@@ -13,7 +13,7 @@ from .claim import Sorter
 from .param2 import ROOT, ParamUnavailable
 from .search import Index, explain, query_vector, read_question
 
-app = FastAPI(title="Parchi", docs_url=None, redoc_url=None)
+app = FastAPI(title="Parchi", docs_url=None, redoc_url=None, openapi_url=None)
 ix = Index()
 sorter = Sorter()
 PER_MINUTE, MAX_BODY, recent = 20, 80_000, {}   # per visitor; in memory only, never stored

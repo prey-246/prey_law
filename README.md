@@ -4,6 +4,8 @@
 
 Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). The only AI model in the product is **Param 2 Embedding**.
 
+**Live demo: [parchi-beige.vercel.app](https://parchi-beige.vercel.app)**
+
 ![A question typed in English letters, and the official sentence in Hindi and English](extra/images/slip.png)
 
 **Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
@@ -125,7 +127,7 @@ Workers at one site each write what happened in their own language. Param 2 sort
 
 ### Hosting
 
-`app.py` is the entry point (laid out for Vercel; not deployed yet). Set `PARAM_API_KEY` as an environment variable on the host; it is never sent to the browser.
+`app.py` is the entry point (the live site runs on Vercel). Set `PARAM_API_KEY` as an environment variable on the host; it is never sent to the browser.
 
 - Each visitor can send 20 requests a minute, and each server instance stops after 4,000 texts a day (`PARAM_DAILY_TEXTS`). These counts are kept in memory, so they reset when an instance restarts.
 - If Param 2 is unreachable or the limit is reached, the site falls back to keyword matching and says so. Stored examples keep working.
