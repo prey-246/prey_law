@@ -1,8 +1,10 @@
 """More everyday ways to describe each problem, in 14 languages, including very short ones.
 Static text drafted with an AI coding tool. It only helps search and is never shown.
-src/phrases.py is checked against every test file: no test message may appear here."""
+tests/test_phrases.py checks that no phrase is close to a test message."""
 MORE = {
-"late_pay": """wages are pending | my pay is delayed again | the boss has not given this month's money | unpaid salary | payment is stuck
+"late_pay": """salary not received | no wages for three months | did not get this month's salary | वेतन नहीं मिला | कई महीनों से वेतन नहीं आया | पगार मिळाला नाही | पगार आला नाही | પગાર મળ્યો નથી | પગાર આવ્યો નથી | মাইনে পাইনি এখনো | কয়েক মাস বেতন আসেনি
+சம்பளம் கிடைக்கவில்லை | பல மாதமாக சம்பளம் வரவில்லை | జీతం అందలేదు | కొన్ని నెలలుగా జీతం రావట్లేదు | ಸಂಬಳ ಸಿಕ್ಕಿಲ್ಲ | ಬಹಳ ಕಾಲದಿಂದ ವೇತನ ಸಿಗುತ್ತಿಲ್ಲ | ശമ്പളം ലഭിച്ചില്ല | പല മാസമായി ശമ്പളം വന്നില്ല | ਤਨਖਾਹ ਨਹੀਂ ਆਈ | ଦରମା ଆସିନାହିଁ | দৰমহা অহা নাই | تنخواہ نہیں ملی | तलब आएको छैन
+wages are pending | my pay is delayed again | the boss has not given this month's money | unpaid salary | payment is stuck
 वेतन रुका हुआ है | ठेकेदार पैसे नहीं दे रहा | इस महीने की पगार अब तक नहीं आई | सेठ मजदूरी टाल रहा है
 पगार थकला आहे | मालक पैसे देत नाही | પગાર અટકાવી રાખ્યો છે | શેઠ મજૂરી આપતા નથી | বেতন আটকে রেখেছে | মালিক মজুরি দিচ্ছে না
 கூலி இன்னும் கொடுக்கவில்லை | முதலாளி சம்பளத்தை நிறுத்தி வைத்திருக்கிறார் | కూలి డబ్బులు ఇవ్వలేదు | జీతం ఆపేశారు | ಕೂಲಿ ಹಣ ಕೊಡುತ್ತಿಲ್ಲ | ಸಂಬಳ ತಡವಾಗುತ್ತಿದೆ
@@ -76,7 +78,8 @@ MORE = {
 வேலைக்குச் செல்லும் வழியில் விபத்து | పనికి వెళ్తుండగా ప్రమాదం | ಕೆಲಸಕ್ಕೆ ಹೋಗುವಾಗ ಅಪಘಾತ | ജോലിക്ക് പോകുമ്പോൾ അപകടം | କାମକୁ ଯିବା ବାଟରେ ଦୁର୍ଘଟଣା | کام پر جاتے ہوئے حادثہ""",
 "migrant": """I came from another state to work here | benefits for workers from outside the state | बाहर के राज्य का मजदूर हूं | परराज्यातील कामगार | બીજા રાજ્યનો મજૂર છું | অন্য রাজ্যের শ্রমিক
 வெளி மாநில தொழிலாளி | వేరే రాష్ట్రం నుండి వచ్చిన కార్మికుడు | ಬೇರೆ ರಾಜ್ಯದಿಂದ ಬಂದ ಕಾರ್ಮಿಕ | മറ്റൊരു സംസ്ഥാനത്തു നിന്നുള്ള തൊഴിലാളി | ଅନ୍ୟ ରାଜ୍ୟର ଶ୍ରମିକ""",
-"fired": """told me to stop coming to work | sacked with no reason given | lost my job overnight | kicked out of work
+"fired": """do not come from tomorrow | कल से काम पर मत आओ, मालिक बोला | उद्यापासून येऊ नको म्हणाले | કાલથી ન આવતા એમ કહ્યું | কাল থেকে আসতে মানা করেছে | நாளையிலிருந்து வர வேண்டாம் என்றார் | రేపటి నుంచి రావద్దన్నారు | ನಾಳೆಯಿಂದ ಬರಬೇಡ ಎಂದರು | നാളെ മുതൽ വരണ്ട എന്ന് പറഞ്ഞു | ਕੱਲ੍ਹ ਤੋਂ ਨਾ ਆਉਣਾ ਕਿਹਾ | ତୁମେ କାଲିଠାରୁ ଆସ ନାହିଁ | کل سے مت آنا کہہ دیا
+told me to stop coming to work | sacked with no reason given | lost my job overnight | kicked out of work
 काम से हटा दिया गया | मालिक ने नौकरी खत्म कर दी | कारण बताए बिना निकाल दिया
 कामावरून काढले | अचानक नोकरी गेली | કામ પરથી છૂટો કર્યો | કારણ આપ્યા વિના કાઢ્યો | চাকরি থেকে ছাঁটাই | কারণ না বলে বিদায় করেছে
 வேலையிலிருந்து நிறுத்திவிட்டார்கள் | காரணம் சொல்லாமல் நீக்கம் | ఉద్యోగం నుంచి తీసేశారు | పని మానిపించారు | ಕೆಲಸದಿಂದ ತೆಗೆದರು | ಕಾರಣ ಹೇಳದೆ ವಜಾ
@@ -85,14 +88,16 @@ MORE = {
 MORE = {k: [p.strip() for line in v.splitlines() for p in line.split("|") if p.strip()] for k, v in MORE.items()}
 
 # Everyday things Parchi does not cover.
-NOT_OURS = """how to apply for a passport | my bank account is locked | need a personal loan | flat rent dispute | change the name on my ID card | my phone screen broke | online order refund | dispute over family property | college admission help | what is the weather today | price of onions | electricity bill is wrong | lost my wallet | divorce process | crop disease treatment
+NOT_OURS = """power cut at my house | no water supply in our village | renew my vehicle insurance | car insurance claim | room owner keeps my security money | my parcel has not arrived | पार्सल अभी तक नहीं पहुंचा | घर में बिजली नहीं है | गांव में पानी नहीं आता | गाड़ी का बीमा कराना है | मकान मालिक डिपॉजिट नहीं लौटा रहा | घरात वीज नाही | गाडीचा विमा काढायचा आहे | ઘરમાં લાઇટ નથી | ગાડીનો વીમો | বাড়িতে কারেন্ট নেই | গাড়ির বীমা
+வீட்டில் மின்சாரம் இல்லை | வண்டி காப்பீடு புதுப்பிக்க | ఇంట్లో కరెంట్ లేదు | బండి బీమా రెన్యూవల్ | ಮನೆಯಲ್ಲಿ ಕರೆಂಟ್ ಇಲ್ಲ | ವಾಹನ ವಿಮೆ ನವೀಕರಣ | വീട്ടിൽ കറന്റ് ഇല്ല | വാഹന ഇൻഷുറൻസ് പുതുക്കണം | ਘਰ ਬਿਜਲੀ ਨਹੀਂ | ଘରେ ବିଜୁଳି ନାହିଁ | گھر میں بجلی نہیں
+how to apply for a passport | my bank account is locked | need a personal loan | flat rent dispute | change the name on my ID card | my phone screen broke | online order refund | dispute over family property | college admission help | what is the weather today | price of onions | electricity bill is wrong | lost my wallet | divorce process | crop disease treatment
 आधार कार्ड में पता बदलना है | बैंक से कर्ज चाहिए | मकान मालिक किराया बढ़ा रहा है | मोबाइल खराब हो गया | जमीन के कागज | स्कूल की फीस | बस का पास कैसे बनवाएं | फसल में कीड़ा लग गया
 पासपोर्ट काढायचा आहे | घरभाडे वाद | પાન કાર્ડ બનાવવું છે | જમીનનો ઝઘડો | ভোটার কার্ড হারিয়ে গেছে | বাড়ি ভাড়া নিয়ে ঝামেলা
 ரேஷன் கார்டு வேண்டும் | வீட்டு வாடகை பிரச்சனை | రేషన్ కార్డు కావాలి | ఇంటి అద్దె సమస్య | ಪಾಸ್‌ಪೋರ್ಟ್ ಬೇಕು | ಮನೆ ಬಾಡಿಗೆ ಜಗಳ
 ബാങ്ക് വായ്പ വേണം | വാടക തർക്കം | ਬਿਜਲੀ ਦਾ ਬਿੱਲ ਗਲਤ ਹੈ | ਜ਼ਮੀਨ ਦਾ ਝਗੜਾ | ବ୍ୟାଙ୍କ ଋଣ ଦରକାର | ବିଜୁଳି ବିଲ୍ | বেংকৰ ঋণ লাগে | بجلی کا بل زیادہ ہے | नागरिकता कसरी बनाउने"""
 NOT_OURS = [p.strip() for line in NOT_OURS.splitlines() for p in line.split("|") if p.strip()]
 # Small annoyances at work that no labour right covers.
-OFFICE = """the AC is too cold | my boss is rude | my colleague talks loudly | the coffee machine is broken | office wifi is down | the cab is dirty | team lunch was bad | my chair is broken | too many meetings
+OFFICE = """a tap is leaking in the office | ऑफिस का नल टपक रहा है | ऑफिसमधला पंखा बंद आहे | ઓફિસનો પંખો બગડ્યો છે | the AC is too cold | my boss is rude | my colleague talks loudly | the coffee machine is broken | office wifi is down | the cab is dirty | team lunch was bad | my chair is broken | too many meetings
 एसी बहुत ठंडा है | बॉस का मूड खराब रहता है | ऑफिस का इंटरनेट धीमा है | सहकर्मी बहुत बोलता है | ऑफिसमध्ये एसी बंद आहे | ઓફિસનું કમ્પ્યુટર બંધ છે | অফিসের এসি খারাপ
 அலுவலக இணையம் மெதுவாக உள்ளது | ఆఫీసు కంప్యూటర్ పాడైంది | ಆಫೀಸ್ ಎಸಿ ಕೆಟ್ಟಿದೆ | ഓഫീസിലെ ഇന്റർനെറ്റ് പതുക്കെയാണ് | ਦਫ਼ਤਰ ਦਾ ਏਸੀ ਖਰਾਬ ਹੈ | ଅଫିସ୍ କମ୍ପ୍ୟୁଟର ଖରାପ | دفتر کا انٹرنیٹ بند ہے | अफिसको एसी बिग्रियो"""
 OFFICE = [p.strip() for line in OFFICE.splitlines() for p in line.split("|") if p.strip()]

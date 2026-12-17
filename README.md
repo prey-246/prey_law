@@ -39,6 +39,7 @@ We set ourselves two more: **say "not sure" rather than guess**, because a wrong
 | **"Check first" note** | Gives the main condition and the section of law |
 | **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
 | **Prepare my case** | Finds several problems in one message, asks only for what is missing, lists the papers to collect, and prints one page for the labour office |
+| **What may be owed** | Works out unpaid pay, overtime, cuts and gratuity from the worker's own numbers, and shows every sum and the law behind it |
 | **Group claim (Saanjhi Parchi)** | Turns several workers' statements, in different languages, into one draft of the official Form II |
 | **English-letter typing** | Understands "pagar nahi mila" as well as "पगार नहीं मिला" |
 | **Why this match?** | Shows which words Param 2 relied on |
@@ -90,8 +91,8 @@ flowchart LR
 
 1. **Pair.** Param 2 compares each English line with each translated line. Plain code keeps the best pairing in document order (`src/align.py`). Matching by line number would have been wrong: the Gujarati and Telugu versions are shifted.
 2. **Check.** Code drops untranslated lines, weak pairs and lines about the law before the reform, and compares the numbers in each pair.
-3. **Search.** Each right has one Param 2 "typical point", built equally from official and everyday wording. BM25 keyword search adds a small boost.
-4. **Decide.** Plain thresholds choose between one slip, "not sure, pick one", and "not covered, call 15100". Phrases for other topics, such as office annoyances, help it refuse. The closest other rights are always shown.
+3. **Search.** Each right holds official sentences and about 30 everyday phrases in up to 14 languages. Its score is the average Param 2 similarity to its three closest lines. BM25 keyword search adds a small boost.
+4. **Decide.** The same score is worked out for topics Parchi does not cover, such as office annoyances and rent. Plain thresholds on the difference choose between one slip, "not sure, pick one", and "not covered, call 15100". The closest other rights are always shown.
 
 ### On every slip
 
@@ -106,9 +107,15 @@ A real complaint is often several problems at once: "removed without telling me,
 
 1. **Split.** Fixed rules cut the message at full stops, commas and joining words such as "and", "और" and "ஆனால்".
 2. **Match.** Param 2 matches each part, and the whole message, to a right. Unsure matches are not ticked, and the worker can change them. A part that matches nothing is shown to the worker, not dropped.
-3. **Ask.** Each right has its own short list of questions, written in advance. Durations and daily hours already in the message are filled in by fixed rules and marked for checking.
-4. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
-5. **Print.** One page set with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
+3. **Ask.** Each right has its own short list of questions, written in advance. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
+4. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
+   - A month is 26 days and a day is 8 hours: Code on Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4).
+   - Overtime is at least twice the normal rate: Code on Wages, section 14.
+   - Gratuity is 15 days' pay for each year, usually after five years: Code on Social Security, section 53.
+
+   It is marked as an estimate. State rules may differ, and not every job is covered.
+5. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
+6. **Print.** One page set with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
 
 Only the message goes to the server and to Param 2. All other answers stay in the browser, and no files are uploaded. The questions and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
 
@@ -181,18 +188,42 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 8. 31 chat-style messages, unseen | 16 of 25 right first, against 13 without the lookup | Added short forms, letter-by-letter backup, Nepali and Assamese: 18 of 25 |
 | 9. Honesty check | Reports did not say who wrote the test questions | Labelled them as AI-written and renamed the files |
 | 10. Messages with two problems | One slip can never answer both | "Prepare my case" found both in 17 of 26 unseen messages |
+| 11. Short and everyday wording | "No leave either" and similar phrases failed | Added about 450 everyday phrases for the rights and 100 for other topics, and scored against the three closest lines. On 99 unseen covered messages, right-first answers rose from 73 to 94 |
+| 12. Spoken spellings | The official word list lacks words like "solranga" and "kodtilla" | Added everyday spoken words for 12 languages, and let long vowels decide between "kal" and "kaal" |
+| 13. Numbers | "15 hazaar", "डेढ़" and dates were ignored | New number reader, and the sum of what may be owed |
 
 ## Results
 
-**In short**
+**In short: the newest unseen test.** 124 messages, written and [locked in a commit](evaluation/locked.jsonl) before the improvements in steps 11 to 13. Old and new versions were each run once.
 
-| Test | Right first | Confident and wrong | Unseen? |
-|---|---|---|---|
-| 84 questions, 20 Indian languages and English (45 covered) | 82% (keyword search: 44%) | 7 of 35 | Yes |
-| 31 chat-style messages in English letters (25 covered) | 16 of 25 (no lookup: 13) | 1 of 11 | Yes |
-| 26 messages with two problems | Both found in 17 (one slip: 0; three choices: 16) | 2 of 42 | Yes |
-| 42 group-claim statements | 39 of 42 (keyword search: 14) | 0 of 32 | Yes |
-| 51 covered questions used for tuning | 84% (keyword search: 29%) | 0 of 38 | No |
+| 99 covered, 25 not covered | Old version | New version, unseen |
+|---|---|---|
+| Right first | 73 of 99 | **94 of 99** |
+| In top 3 | 81 of 99 | **99 of 99** |
+| Covered, but wrongly refused | 14 of 99 | **0 of 99** |
+| Confident and wrong | 2 of 53 | 4 of 86 |
+| Not covered, correctly refused | **22 of 25** | 20 of 25 |
+
+| Right first, by kind | Old | New, unseen |
+|---|---|---|
+| Own script | 33 of 46 | 45 of 46 |
+| English letters | 30 of 38 | 35 of 38 |
+| Very short | 10 of 15 | 14 of 15 |
+
+The new version refuses slightly less well. After seeing these mistakes we fixed the main ones, such as "salary not received" matching bonus. It now gets 97 of 99 right first, 0 of 88 confident and wrong, and 23 of 25 refused, but that run is **not** unseen. All three runs are in `evaluation/locked_runs.jsonl`.
+
+**Read this with care:** the same AI tool drafted the test messages and the new example phrases. No phrase copies a test message (`tests/test_phrases.py` checks this), but their style may be alike, so real workers' messages are likely to score lower.
+
+**Earlier unseen tests**, each the first run of the version at that time:
+
+| Test | Right first | Confident and wrong |
+|---|---|---|
+| 84 questions, 20 Indian languages and English (45 covered) | 82% (keyword search: 44%) | 7 of 35 |
+| 31 chat-style messages in English letters (25 covered) | 16 of 25 (no lookup: 13) | 1 of 11 |
+| 26 messages with two problems | Both found in 17 (one slip: 0; three choices: 16) | 2 of 42 |
+| 42 group-claim statements | 39 of 42 (keyword search: 14) | 0 of 32 |
+
+The current version, on those same messages (now seen, and used for tuning): 58 of 61 right first on the 84 (61 are covered since the job-loss slip was added), 24 of 25 on the 31, both problems found in 21 of 26, and 40 of 42 statements. Its weak spot there: confident wrong problems in "Prepare my case" rose to 4 of 55.
 
 **All test questions were written by AI, and an AI coding tool marked the right answers.** They show how Parchi behaves, not how it would do with real workers.
 
@@ -225,15 +256,15 @@ We tested this on 31 casual messages written by AI to imitate chat typing, each 
 | Own script | 19 | 24 | 1 of 16 |
 | English letters, no lookup | 13 | 16 | 3 of 10 |
 | English letters, with lookup, **first run, unseen** | **16** | **20** | 1 of 11 |
-| English letters, after fixing what that run showed | 18 | 23 | 0 of 10 |
+| English letters, current version | 24 | 25 | 0 of 16 |
 
 Only the first run is an unseen result ([first run](evaluation/typed_run1.md), [latest](evaluation/typed.md)). The fixes included short forms such as "nhi", and a few everyday Nepali and Assamese words, some of which appear in these messages. An AI coding tool marked the right answers before any output was seen.
 
-A second, larger check respells 111 covered questions by rule, with random misspellings: right first went from 49% to 81%, against 92% in their own script ([details](evaluation/roman.md)). Real typing is harder to predict. Urdu typed in English letters is read as Hindi.
+A second, larger check respells 111 covered questions by rule, with random misspellings: right first is 54% without the lookup and 91% with it, against 95% in their own script ([details](evaluation/roman.md)). Real typing is harder to predict. Urdu typed in English letters is read as Hindi.
 
 ### Messages with more than one problem
 
-36 messages, 26 of them with two problems, written with an AI coding tool before the feature was built. This is the only run ([details](evaluation/case_run1.md)).
+36 messages, 26 of them with two problems, written with an AI coding tool before the feature was built. These are first-run results ([details](evaluation/case_run1.md)).
 
 | | Both problems found | Problems found | Extra ones suggested | Confident and wrong |
 |---|---|---|---|---|
@@ -241,7 +272,7 @@ A second, larger check respells 111 covered questions by rule, with random missp
 | One question, all three choices | 16 of 26 | 48 of 60 | 48 | 1 of 18 |
 | Prepare my case | 17 of 26 | 49 of 60 | 9 | 2 of 42 |
 
-It finds about as many problems as showing three choices, with far fewer wrong suggestions. The weak spot is short parts such as "no leave either". The injury note also appeared on four messages with no injury, so it is worded "if someone was hurt".
+It finds about as many problems as showing three choices, with far fewer wrong suggestions. The weak spot then was short parts such as "no leave either"; step 11 above targets it. The injury note also appeared on four messages with no injury, so it is worded "if someone was hurt".
 
 ### Group-claim statements
 
@@ -261,18 +292,13 @@ On 51 answerable questions:
 
 | System | Right answer first | In top 3 |
 |---|---|---|
-| Keyword search only | 29% | 51% |
-| Param 2 only | 86% | 94% |
-| Param 2 + keywords (product) | 84% | 94% |
+| Keyword search only | 53% | 75% |
+| Param 2 only | 88% | 100% |
+| Param 2 + keywords (product) | 90% | 100% |
 
-| Scoring | Confident slips | Wrong |
-|---|---|---|
-| Best single match (first version) | 39 | 4 |
-| Balanced, centred prototypes (now) | 38 | 0 |
+Of 42 confident slips, 1 was wrong. An earlier version used one balanced "typical point" for each right, adapted from [SimpleShot](https://arxiv.org/abs/1911.04623). With many more phrases, the three closest lines worked better: 93% right first against 79% on all 340 covered messages seen so far.
 
-The prototype scoring is adapted from [SimpleShot](https://arxiv.org/abs/1911.04623) (2019). When each of our 85 example phrases was hidden in turn, the right answer came first 75 times, against 64 before. It did not improve ranking on the 51 questions. Its benefit there was knowing when to be unsure.
-
-The questions were drafted with an AI coding tool, not collected from workers. This test does not use the word lookup; without it, Hindi typed in English letters is the weakest case: 5 of 9 right first. Official releases may have been in Param 2's training data.
+The questions were drafted with an AI coding tool, not collected from workers. This test does not use the word lookup; without it, Hindi typed in English letters is the weakest case: 6 of 9 right first. Official releases may have been in Param 2's training data.
 
 ## Languages
 
@@ -289,6 +315,8 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 - No real worker has used or tested Parchi yet. Every test question so far was written by AI.
 - No speaker of each language has checked the pairs, notes or test labels.
 - State rules may differ. Parchi does not give legal advice.
+- The sum of what may be owed is only as good as the numbers typed in. It does not check minimum wages, and no lawyer has reviewed it.
+- Refusals are the weaker side: some questions outside its scope still get a slip.
 
 ## Files
 
@@ -297,8 +325,9 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `app.py`, `src/app.py` | Hosting entry point, and the web server |
 | `src/param2.py` | The only file that contacts a model |
 | `src/search.py`, `src/outside.py` | Search, confidence and refusals |
-| `src/restore.py`, `src/roman.py` | Word lookup for English-letter typing |
-| `src/case.py`, `src/facts.py`, `src/static/case.html` | Prepare my case |
+| `src/phrases.py` | Everyday phrases for each right and for topics not covered |
+| `src/restore.py`, `src/roman.py`, `src/spoken.py` | Word lookup for English-letter typing |
+| `src/case.py`, `src/facts.py`, `src/static/case.html`, `src/static/money.js` | Prepare my case, number reading and the sum |
 | `src/claim.py`, `src/grounds.py` | Group claim |
 | `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
 | `src/evaluate*.py`, `src/final_test.py` | The tests behind every table here |

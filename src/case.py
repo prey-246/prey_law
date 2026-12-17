@@ -49,6 +49,7 @@ def issues(ix, q):
     for k in sorted(range(len(texts)), key=lambda k: (k == 0, A[k]["state"] != "sure")):
         t, a, v = texts[k], A[k], V[k]
         if a.get("topic") in ("injury", "harass") and a["topic"] not in other: other.append(a["topic"])
+        if k and a["ids"][:1] == ["late_pay"] and len(t.split()) < 6 and "pay" in facts(t, own[k]): continue   # "salary 20000 per month" only states the pay
         if not a["ids"]:
             if k and not a.get("topic") and not (len(t.split()) < 4 and facts(t, own[k])): missed.append(t)   # a bare amount is not a problem
             continue

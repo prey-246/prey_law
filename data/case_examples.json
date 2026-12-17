@@ -15,7 +15,7 @@
    {
     "id": "late_pay",
     "state": "sure",
-    "score": 0.777,
+    "score": 0.794,
     "said": "The contractor did not pay me for two months",
     "near": [
      "contract",
@@ -48,7 +48,7 @@
     "said": "छुट्टी भी नहीं मिलती",
     "near": [
      "overtime",
-     "bonus"
+     "late_pay"
     ]
    },
    {
@@ -84,13 +84,13 @@
     "said": "bina bataye kaam se nikal diya",
     "near": [
      "letter",
-     "overtime"
+     "late_pay"
     ]
    },
    {
     "id": "late_pay",
     "state": "sure",
-    "score": 0.826,
+    "score": 0.863,
     "said": "do mahine ka paisa bhi nahi diya",
     "near": [
      "bonus",
