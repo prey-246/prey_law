@@ -1,0 +1,124 @@
+{"kind": "native", "lang": "en", "gold": ["late_pay"], "q": "It is the 20th and last month's salary has not reached my account."}
+{"kind": "native", "lang": "en", "gold": ["deductions"], "q": "They took 1500 out of my wages because I came ten minutes late."}
+{"kind": "native", "lang": "en", "gold": ["gratuity"], "q": "I resigned after eight years and the company says no gratuity."}
+{"kind": "native", "lang": "en", "gold": ["equal_pay"], "q": "The men doing the same packing work earn more than us women."}
+{"kind": "native", "lang": "en", "gold": ["commute"], "q": "I fell off the bus going to my shift and broke my arm."}
+{"kind": "native", "lang": "en", "gold": ["gig"], "q": "I ride for a delivery app, is there any insurance for me?"}
+{"kind": "native", "lang": "en", "gold": ["health_check"], "q": "Does my employer have to pay for a yearly medical check up?"}
+{"kind": "native", "lang": "en", "gold": ["contract"], "q": "I have been a contract worker for four years doing the same job as permanent staff."}
+{"kind": "native", "lang": "hi", "gold": ["min_wage"], "q": "महीने भर काम के सिर्फ 6000 रुपये देते हैं, सरकारी रेट कितना है?"}
+{"kind": "native", "lang": "hi", "gold": ["hours", "overtime"], "q": "सुबह 7 से रात 9 बजे तक काम कराया जाता है।"}
+{"kind": "native", "lang": "hi", "gold": ["fired"], "q": "मैनेजर ने कहा कल से मत आना, कोई चिट्ठी भी नहीं दी।"}
+{"kind": "native", "lang": "hi", "gold": ["pf_esi"], "q": "कंपनी पीएफ का पैसा काटती है पर मेरे खाते में नहीं दिखता।"}
+{"kind": "native", "lang": "hi", "gold": ["women_night"], "q": "हम लड़कियों की ड्यूटी रात 11 बजे खत्म होती है, घर छोड़ने की गाड़ी नहीं है।"}
+{"kind": "native", "lang": "hi", "gold": ["migrant"], "q": "मैं झारखंड से आकर केरल में काम करता हूं, मुझे क्या फायदे मिलेंगे?"}
+{"kind": "native", "lang": "hi", "gold": ["old_dues"], "q": "2024 का मेरा पैसा मालिक ने आज तक नहीं दिया, अब मांग सकता हूं क्या?"}
+{"kind": "native", "lang": "hi", "gold": ["safety_gear"], "q": "वेल्डिंग करते हैं पर चश्मा और दस्ताने नहीं मिलते।"}
+{"kind": "native", "lang": "mr", "gold": ["deductions"], "q": "काच फुटली म्हणून माझ्या पगारातून पैसे कापले."}
+{"kind": "native", "lang": "mr", "gold": ["leave"], "q": "आजारी असताना सुद्धा सुट्टी देत नाहीत."}
+{"kind": "native", "lang": "mr", "gold": ["bonus"], "q": "यावर्षी दिवाळीचा बोनस कोणालाच दिला नाही."}
+{"kind": "native", "lang": "gu", "gold": ["min_wage"], "q": "આખો દિવસ કામ કરીએ તો પણ ફક્ત 200 રૂપિયા આપે છે."}
+{"kind": "native", "lang": "gu", "gold": ["facilities"], "q": "કારખાનામાં પીવાનું પાણી કે શૌચાલય નથી."}
+{"kind": "native", "lang": "gu", "gold": ["fired"], "q": "શેઠે અચાનક કહ્યું કે હવે કામ પર આવતા નહીં."}
+{"kind": "native", "lang": "bn", "gold": ["overtime", "hours"], "q": "রোজ দশটা পর্যন্ত খাটায়, বাড়তি সময়ের টাকা দেয় না।"}
+{"kind": "native", "lang": "bn", "gold": ["letter"], "q": "দুই বছর কাজ করছি, কোনো নিয়োগপত্র পাইনি।"}
+{"kind": "native", "lang": "bn", "gold": ["leave"], "q": "অসুস্থ হলেও একদিনের ছুটি দেয় না।"}
+{"kind": "native", "lang": "ta", "gold": ["late_pay"], "q": "பத்தாம் தேதி ஆகியும் சம்பளம் வரவில்லை."}
+{"kind": "native", "lang": "ta", "gold": ["pf_esi"], "q": "பி.எஃப் பணம் பிடிக்கிறார்கள் ஆனால் கணக்கில் கட்டவில்லை."}
+{"kind": "native", "lang": "ta", "gold": ["equal_pay"], "q": "ஆண்களுக்கு அதிக கூலி, எங்களுக்கு குறைவு, வேலை ஒன்றுதான்."}
+{"kind": "native", "lang": "te", "gold": ["fired"], "q": "కారణం చెప్పకుండా రేపటి నుండి పనికి రావద్దు అన్నారు."}
+{"kind": "native", "lang": "te", "gold": ["safety_gear"], "q": "ఎత్తులో పని చేస్తాం కానీ బెల్టు, హెల్మెట్ ఇవ్వరు."}
+{"kind": "native", "lang": "te", "gold": ["gratuity"], "q": "ఆరేళ్ళు పని చేసి మానేశాను, గ్రాట్యుటీ ఇవ్వడం లేదు."}
+{"kind": "native", "lang": "kn", "gold": ["deductions"], "q": "ತಡವಾಗಿ ಬಂದಿದ್ದಕ್ಕೆ ಸಂಬಳದಲ್ಲಿ ಐನೂರು ರೂಪಾಯಿ ಕಟ್ ಮಾಡಿದ್ದಾರೆ."}
+{"kind": "native", "lang": "kn", "gold": ["leave"], "q": "ಜ್ವರ ಬಂದರೂ ರಜೆ ಕೊಡುವುದಿಲ್ಲ."}
+{"kind": "native", "lang": "kn", "gold": ["overtime", "hours"], "q": "ದಿನಕ್ಕೆ 13 ಗಂಟೆ ದುಡಿಸುತ್ತಾರೆ, ಹೆಚ್ಚುವರಿ ಹಣ ಇಲ್ಲ."}
+{"kind": "native", "lang": "ml", "gold": ["late_pay"], "q": "ശമ്പളം ചോദിച്ചാൽ അടുത്ത മാസം തരാം എന്നാണ് പറയുന്നത്."}
+{"kind": "native", "lang": "ml", "gold": ["facilities"], "q": "കടയിൽ ഇരിക്കാൻ കസേരയോ കുടിക്കാൻ വെള്ളമോ ഇല്ല."}
+{"kind": "native", "lang": "ml", "gold": ["pf_esi"], "q": "ശമ്പളത്തിൽ നിന്ന് പിഎഫ് പിടിക്കുന്നുണ്ട്, പക്ഷേ അടച്ചിട്ടില്ല."}
+{"kind": "native", "lang": "pa", "gold": ["late_pay"], "q": "ਮਾਲਕ ਨੇ ਤਿੰਨ ਮਹੀਨੇ ਤੋਂ ਕੋਈ ਪੈਸਾ ਨਹੀਂ ਦਿੱਤਾ।"}
+{"kind": "native", "lang": "pa", "gold": ["fired"], "q": "ਬਿਨਾਂ ਕੁਝ ਦੱਸੇ ਮੈਨੂੰ ਕੰਮ ਤੋਂ ਹਟਾ ਦਿੱਤਾ।"}
+{"kind": "native", "lang": "or", "gold": ["leave"], "q": "ଦେହ ଖରାପ ହେଲେ ମଧ୍ୟ ଛୁଟି ଦିଅନ୍ତି ନାହିଁ।"}
+{"kind": "native", "lang": "or", "gold": ["min_wage"], "q": "ଦିନକୁ ମାତ୍ର ୧୫୦ ଟଙ୍କା ମଜୁରୀ ଦିଅନ୍ତି।"}
+{"kind": "native", "lang": "as", "gold": ["late_pay"], "q": "যোৱা মাহৰ দৰমহা এতিয়াও পোৱা নাই।"}
+{"kind": "native", "lang": "as", "gold": ["fired"], "q": "কোনো কাৰণ নোকোৱাকৈ কামৰ পৰা বাদ দিলে।"}
+{"kind": "native", "lang": "ur", "gold": ["overtime", "hours"], "q": "رات دس بجے تک کام کراتے ہیں اور اضافی پیسے نہیں دیتے۔"}
+{"kind": "native", "lang": "ur", "gold": ["leave"], "q": "بیمار ہونے پر بھی چھٹی نہیں ملتی۔"}
+{"kind": "native", "lang": "ne", "gold": ["late_pay"], "q": "दुई महिना भयो तलब आएको छैन।"}
+{"kind": "latin", "lang": "hi", "gold": ["late_pay"], "q": "bhai 2 mahine ho gye salary ka kuch pata nhi"}
+{"kind": "latin", "lang": "hi", "gold": ["deductions"], "q": "late aane pe 500 rs kaat liye salary se"}
+{"kind": "latin", "lang": "hi", "gold": ["overtime", "hours"], "q": "subah 8 se raat 10 tak kaam krte h extra kuch nhi milta"}
+{"kind": "latin", "lang": "hi", "gold": ["pf_esi"], "q": "mera pf account me paisa jama nhi ho rha"}
+{"kind": "latin", "lang": "hi", "gold": ["fired"], "q": "achanak bola kal se mat aana"}
+{"kind": "latin", "lang": "hi", "gold": ["leave"], "q": "bukhar me bhi chhutti nhi di"}
+{"kind": "latin", "lang": "hi", "gold": ["min_wage"], "q": "poore din ke 250 rupay dete hai bas"}
+{"kind": "latin", "lang": "hi", "gold": ["letter"], "q": "kaam pe rakha par koi letter ya kagaj nhi diya"}
+{"kind": "latin", "lang": "hi", "gold": ["gratuity"], "q": "7 saal kaam kiya chhodne pe gratuity nhi di"}
+{"kind": "latin", "lang": "hi", "gold": ["safety_gear"], "q": "bina helmet ke upar chadha dete hai"}
+{"kind": "latin", "lang": "hi", "gold": ["bonus"], "q": "diwali ka bonus nhi mila is baar"}
+{"kind": "latin", "lang": "hi", "gold": ["facilities"], "q": "factory me toilet hi nhi h aur pani bhi ganda"}
+{"kind": "latin", "lang": "hi", "gold": ["equal_pay"], "q": "ladko ko zyada paisa dete hai hum ladkiyo ko kam same kaam ka"}
+{"kind": "latin", "lang": "mr", "gold": ["late_pay"], "q": "don mahinyacha pagar ajun milala nahi"}
+{"kind": "latin", "lang": "mr", "gold": ["leave"], "q": "aajari aslo tari sutti det nahit"}
+{"kind": "latin", "lang": "mr", "gold": ["overtime", "hours"], "q": "roj 12 tas kaam karun ghetat jasta paise det nahit"}
+{"kind": "latin", "lang": "gu", "gold": ["late_pay"], "q": "tran mahina thi pagar nathi aapyo"}
+{"kind": "latin", "lang": "gu", "gold": ["fired"], "q": "kai karan vagar nokri mathi kadhi mukyo"}
+{"kind": "latin", "lang": "gu", "gold": ["overtime", "hours"], "q": "roj 12 kalak kaam karave che vadhara na paisa nathi aapta"}
+{"kind": "latin", "lang": "bn", "gold": ["late_pay"], "q": "gato maser maine ekhono paini"}
+{"kind": "latin", "lang": "bn", "gold": ["leave"], "q": "sorir kharap holeo chuti dey na"}
+{"kind": "latin", "lang": "bn", "gold": ["fired"], "q": "kono notice chara kaj theke ber kore dilo"}
+{"kind": "latin", "lang": "ta", "gold": ["late_pay"], "q": "moonu maasama sambalam varala"}
+{"kind": "latin", "lang": "ta", "gold": ["overtime", "hours"], "q": "daily 12 mani neram velai extra kaasu tharala"}
+{"kind": "latin", "lang": "ta", "gold": ["leave"], "q": "udambu sari illanalum leave kudukka matranga"}
+{"kind": "latin", "lang": "te", "gold": ["late_pay"], "q": "rendu nelala nundi jeetam raledu"}
+{"kind": "latin", "lang": "te", "gold": ["fired"], "q": "notice ivvakunda job nundi teesesaru"}
+{"kind": "latin", "lang": "te", "gold": ["overtime", "hours"], "q": "roju 12 gantalu pani extra dabbulu ivvaru"}
+{"kind": "latin", "lang": "kn", "gold": ["late_pay"], "q": "eradu tingalinda sambala bandilla"}
+{"kind": "latin", "lang": "kn", "gold": ["leave"], "q": "hushar illa andru raje kodalla"}
+{"kind": "latin", "lang": "kn", "gold": ["fired"], "q": "yavude notice illade kelasadinda tegedu hakidru"}
+{"kind": "latin", "lang": "ml", "gold": ["late_pay"], "q": "randu maasam aayi shambalam kittiyilla"}
+{"kind": "latin", "lang": "ml", "gold": ["leave"], "q": "pani vannalum leave tharilla"}
+{"kind": "latin", "lang": "ml", "gold": ["fired"], "q": "notice illathe joliyil ninnu paranju vittu"}
+{"kind": "latin", "lang": "pa", "gold": ["late_pay"], "q": "do mahine ton tankhah nahi mili"}
+{"kind": "latin", "lang": "pa", "gold": ["overtime", "hours"], "q": "roz 12 ghante kamm karvaunde ne vaadhu paise nahi dinde"}
+{"kind": "latin", "lang": "or", "gold": ["late_pay"], "q": "dui masa hela darama miluni"}
+{"kind": "latin", "lang": "or", "gold": ["fired"], "q": "bina karana re kamaru bahara karidele"}
+{"kind": "short", "lang": "en", "gold": ["leave"], "q": "no leave"}
+{"kind": "short", "lang": "en", "gold": ["overtime"], "q": "extra hours unpaid"}
+{"kind": "short", "lang": "hi", "gold": ["leave"], "q": "छुट्टी नहीं देते"}
+{"kind": "short", "lang": "hi", "gold": ["safety_gear"], "q": "हेलमेट नहीं"}
+{"kind": "short", "lang": "hi", "gold": ["pf_esi"], "q": "पीएफ जमा नहीं"}
+{"kind": "short", "lang": "hi", "gold": ["fired"], "q": "नौकरी से निकाला"}
+{"kind": "short", "lang": "gu", "gold": ["leave"], "q": "રજા નથી આપતા"}
+{"kind": "short", "lang": "te", "gold": ["leave"], "q": "సెలవు ఇవ్వరు"}
+{"kind": "short", "lang": "ta", "gold": ["leave"], "q": "விடுமுறை இல்லை"}
+{"kind": "short", "lang": "ml", "gold": ["leave"], "q": "അവധി ഇല്ല"}
+{"kind": "short", "lang": "kn", "gold": ["bonus"], "q": "ಬೋನಸ್ ಕೊಟ್ಟಿಲ್ಲ"}
+{"kind": "short", "lang": "bn", "gold": ["late_pay"], "q": "বেতন পাইনি"}
+{"kind": "short", "lang": "mr", "gold": ["letter"], "q": "नियुक्ती पत्र नाही"}
+{"kind": "short", "lang": "hi", "gold": ["min_wage"], "q": "मजदूरी बहुत कम"}
+{"kind": "short", "lang": "hi", "gold": ["late_pay"], "q": "payment nahi aaya"}
+{"kind": "neg", "lang": "en", "gold": [], "q": "The landlord will not return my deposit."}
+{"kind": "neg", "lang": "en", "gold": [], "q": "How do I link Aadhaar with my bank account?"}
+{"kind": "neg", "lang": "en", "gold": [], "q": "My manager shouts at everyone in meetings."}
+{"kind": "neg", "lang": "en", "gold": [], "q": "The office chair is hurting my back."}
+{"kind": "neg", "lang": "en", "gold": [], "q": "Which crop should I plant this season?"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "बिजली का कनेक्शन कैसे मिलेगा?"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "मेरे बेटे का स्कूल में दाखिला नहीं हो रहा।"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "पड़ोसी से जमीन का झगड़ा है।"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "ऑफिस की कैब हमेशा गंदी रहती है।"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "gas cylinder abhi tak nahi aaya"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "train ka ticket cancel hua refund nahi mila"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "boss mujhe pasand nahi karta"}
+{"kind": "neg", "lang": "hi", "gold": [], "q": "sim card band ho gaya kya karu"}
+{"kind": "neg", "lang": "mr", "gold": [], "q": "रेशन कार्डमध्ये नाव कसे घालायचे?"}
+{"kind": "neg", "lang": "gu", "gold": [], "q": "મારે નવું મકાન ભાડે લેવું છે."}
+{"kind": "neg", "lang": "bn", "gold": [], "q": "পাসপোর্ট করতে কত দিন লাগে?"}
+{"kind": "neg", "lang": "ta", "gold": [], "q": "என் போன் திருடு போய்விட்டது."}
+{"kind": "neg", "lang": "te", "gold": [], "q": "నా బైక్ ఇన్సూరెన్స్ ఎలా చేయాలి?"}
+{"kind": "neg", "lang": "kn", "gold": [], "q": "ನನ್ನ ಮಗಳ ಮದುವೆಗೆ ಸಾಲ ಬೇಕು."}
+{"kind": "neg", "lang": "ml", "gold": [], "q": "ഓഫീസിലെ എസി വളരെ തണുപ്പാണ്."}
+{"kind": "neg", "lang": "ta", "gold": [], "q": "en veetla current illa"}
+{"kind": "neg", "lang": "te", "gold": [], "q": "naa phone charger pani cheyatledu"}
+{"kind": "neg", "lang": "pa", "gold": [], "q": "ਮੈਨੂੰ ਡਰਾਈਵਿੰਗ ਲਾਇਸੈਂਸ ਬਣਵਾਉਣਾ ਹੈ।"}
+{"kind": "neg", "lang": "ur", "gold": [], "q": "میرا شناختی کارڈ گم ہو گیا ہے۔"}
+{"kind": "neg", "lang": "or", "gold": [], "q": "ମୋର ଗାଈ ଅସୁସ୍ଥ ଅଛି।"}
