@@ -1,6 +1,6 @@
 // Which question to ask next, and which answers do not fit together. Fixed rules, no AI model.
 // on: rights ticked; A, V: answers so far; need: question ids in play; skip: questions set aside.
-const WEIGHT = { place: 10, state: 9, unpaid: 8, last: 8, pay: 7, cut: 7, years: 7, period: 6, ohours: 6, odays: 6, emp: 5, boss: 5, since: 5, hours: 4, reason: 4, count: 4, due: 3, asked: 3 };
+const WEIGHT = { place: 10, work: 8.5, city: 8, skill: 6.5, wdays: 5.5, state: 9, unpaid: 8, last: 8, pay: 7, cut: 7, years: 7, period: 6, ohours: 6, odays: 6, emp: 5, boss: 5, since: 5, hours: 4, reason: 4, count: 4, due: 3, asked: 3 };
 const ENOUGH = 5;   // questions below this weight are optional
 function nextQuestion(need, count, A, V, skip) {
   const has = k => { const v = k in V ? V[k] : A[k]; return v !== undefined && v !== "" && v !== null }, weight = k => {
@@ -32,6 +32,8 @@ function conflicts(on, A, V, facts, today) {
   if (has("overtime") && n("ohours") > 24) add(["ohours"], "A day has only 24 hours.", "एक दिन में 24 घंटे ही होते हैं।");
   else if (has("overtime") && n("ohours") && n("ohours") <= 8) add(["ohours"], "You ticked overtime, but wrote 8 hours or less a day. Include the extra hours.", "आपने ओवरटाइम चुना, पर रोज 8 घंटे या कम लिखे। अतिरिक्त घंटे भी जोड़िए।");
   if (has("overtime") && n("odays") && worked !== null && n("odays") > worked * 31 + 31) add(["odays", "since"], "The days of extra work are more than the days since you started.", "ज्यादा काम के दिन, नौकरी के कुल दिनों से भी ज्यादा हैं।");
+  const from = new Date(2026, 9, 1);
+  if (has("min_wage") && n("wdays") > Math.max(0, (now - from) / 864e5) + 2) add(["wdays"], "That is more days than have passed since 1 October 2026.", "1 अक्टूबर 2026 से अब तक इतने दिन नहीं हुए हैं।");
   if (A.emp == "dir" && facts && facts.contractor) add(["emp"], "Your message mentions a contractor, but you chose the company.", "आपके संदेश में ठेकेदार है, पर आपने कंपनी चुनी।");
   if (last && (now - last) / MONTH > 36) add(["last"], "This is more than three years ago. Wage claims usually must be filed within three years (Code on Wages, s. 45). Call free legal aid soon: 15100.", "यह तीन साल से पुराना है। वेतन का दावा आम तौर पर तीन साल में करना होता है (वेतन संहिता, धारा 45)। मुफ्त कानूनी मदद को जल्दी फोन करें: 15100.");
   else if (last && has("fired") && (now - last) / MONTH > 24) add(["last"], "This is more than two years ago. Claims about losing a job must usually reach the Tribunal within two years (Industrial Relations Code, s. 4). Call free legal aid soon: 15100.", "यह दो साल से पुराना है। नौकरी जाने का दावा आम तौर पर दो साल में ट्रिब्यूनल तक पहुंचना चाहिए (औद्योगिक संबंध संहिता, धारा 4)। मुफ्त कानूनी मदद को जल्दी फोन करें: 15100.");

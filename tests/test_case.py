@@ -38,6 +38,22 @@ class Case(unittest.TestCase):
         self.assertEqual(owed(["deductions", "late_pay"], cut=500, due=9000, pay=8000, unpaid=1), 9500)
 
     @unittest.skipUnless(shutil.which("node"), "needs Node.js")
+    def test_minimum_wage(self):
+        js = str(Path(__file__).parents[1] / "src/static/money.js").replace("\\", "/"); R = (Path(__file__).parents[1] / "data/rates.json").read_text(encoding="utf8")
+        def m(a, **v): return json.loads(subprocess.run(["node", "-e", f"const o=require('{js}'),m=o.minimum({R},{json.dumps(a)},{json.dumps(v)});console.log(JSON.stringify(m&&{{...m,total:o(['min_wage'],{json.dumps(v)},null,m).total}}))"], capture_output=True, check=True, encoding="utf8").stdout)
+        x = m(dict(place="central", work="clean", city="Delhi"), pay=600, per="day", wdays=10)
+        self.assertEqual((x["rate"], x["area"], x["short"], x["total"]), (840, "A", 240, 2400))
+        self.assertEqual(m(dict(place="central", work="build", skill="skill", city="Patna"), pay=20000, per="month")["rate"], 933)
+        self.assertEqual(m(dict(place="central", work="build", skill="unk", city="other"), pay=565, per="day")["short"], 0)
+        self.assertEqual(m(dict(place="central", work="mine_down", skill="high"), pay=1000, per="day")["short"], 95)
+        self.assertIsNone(m(dict(place="other", work="clean", city="Delhi"), pay=300, per="day"))      # State rates are not ours to state
+        self.assertIsNone(m(dict(place="central", work="none", city="Delhi"), pay=300, per="day"))
+
+    def test_rates_add_up(self):
+        from src import rates
+        rates.check(); d = json.loads(rates.FILE.read_text(encoding="utf8")); self.assertEqual(d["doc"]["sha256"], rates.DOC["sha256"]); self.assertEqual(d["rates"]["clean"], [840, 704, 565])
+
+    @unittest.skipUnless(shutil.which("node"), "needs Node.js")
     def test_questions_and_conflicts(self):
         js = str(Path(__file__).parents[1] / "src/static/ask.js").replace("\\", "/")
         def run(code): return json.loads(subprocess.run(["node", "-e", f"const m=require('{js}');console.log(JSON.stringify({code}))"], capture_output=True, check=True, encoding="utf8").stdout)

@@ -20,7 +20,7 @@ sorter = Sorter()
 PER_MINUTE, MAX_BODY, recent = 20, 80_000, {}   # per visitor; in memory only, never stored
 HEADERS = {
     "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
-    "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", "Permissions-Policy": "microphone=(self), camera=(), geolocation=()"}
+    "X-Content-Type-Options": "nosniff", "Referrer-Policy": "no-referrer", "Permissions-Policy": "microphone=(), camera=(), geolocation=()"}
 
 
 @app.middleware("http")
@@ -41,6 +41,7 @@ async def guard(req: Request, go):
 
 SLIPS = json.loads((ROOT / "data/slips.json").read_text(encoding="utf8"))
 SLIPS["law"] = json.loads(LAW.read_text(encoding="utf8"))
+SLIPS["rates"] = json.loads((ROOT / "data/rates.json").read_text(encoding="utf8"))
 for s in SLIPS["slips"]: s["law"] = ["|".join(r) for r in refs(s["check"]["section"])]
 EX = json.loads((ROOT / "data/examples.json").read_text(encoding="utf8")) if (ROOT / "data/examples.json").exists() else []
 EXV = np.load(ROOT / "data/examples.npy").astype(np.float32) if EX else None

@@ -1,0 +1,1600 @@
+{"id": "14544", "half": "look", "lang": "en", "kind": "qa_stock", "q": "please find out the share price of microsoft in nasdaq"}
+{"id": "14544", "half": "look", "lang": "hi", "kind": "qa_stock", "q": "कृपया नैस्डैक में रिलायंस के शेयर मूल्य का पता लगाएं"}
+{"id": "14544", "half": "look", "lang": "bn", "kind": "qa_stock", "q": "অনুগ্রহ করে নাসডাকে মাইক্রোসফ্টের শেয়ারের দাম খুঁজে বের করুন"}
+{"id": "14544", "half": "look", "lang": "te", "kind": "qa_stock", "q": "దయచేసి nseలో మైక్రోసాఫ్ట్ షేర్ ధరను కనుగొనండి"}
+{"id": "14544", "half": "look", "lang": "kn", "kind": "qa_stock", "q": "ದಯವಿಟ್ಟು ನಾಸ್ಡಾಕ್‌ನಲ್ಲಿ ಮೈಕ್ರೋಸಾಫ್ಟ್ ಷೇರು ಬೆಲೆಯನ್ನು ಕಂಡುಹಿಡಿಯಿರಿ"}
+{"id": "14544", "half": "look", "lang": "ml", "kind": "qa_stock", "q": "മുംബൈ ഉള്ള മൈക്രോസോഫ്റ്റ് ഷെയർ വില എന്താണെന്നു നോക്കുക"}
+{"id": "14544", "half": "look", "lang": "ta", "kind": "qa_stock", "q": "நாஸ்டாக்கில் உள்ள ஏர்டெல் பங்கு விலையைக் கண்டறி"}
+{"id": "14544", "half": "look", "lang": "ur", "kind": "qa_stock", "q": "براہ کرم نیس ڈیک میں نیٹ سول کے شیئر کی قیمت معلوم کریں"}
+{"id": "5149", "half": "look", "lang": "en", "kind": "iot_coffee", "q": "set the coffee maker to on"}
+{"id": "5149", "half": "look", "lang": "hi", "kind": "iot_coffee", "q": "coffee maker को चालू पर set करें"}
+{"id": "5149", "half": "look", "lang": "bn", "kind": "iot_coffee", "q": "কফি মেকার চালু করুন"}
+{"id": "5149", "half": "look", "lang": "te", "kind": "iot_coffee", "q": "కాఫీ మేకర్‌ని ఆన్‌కి సెట్ చేయండి"}
+{"id": "5149", "half": "look", "lang": "kn", "kind": "iot_coffee", "q": "ಕಾಫಿ ಮೇಕರ್ ಅನ್ನು ಆನ್ ಮಾಡಲು ಸೆಟ್"}
+{"id": "5149", "half": "look", "lang": "ml", "kind": "iot_coffee", "q": "കോഫി മേക്കർ ഓണാക്കി"}
+{"id": "5149", "half": "look", "lang": "ta", "kind": "iot_coffee", "q": "காஃபி மேக்கரை செட்பண்ணி பண்ணு இயக்கவும்"}
+{"id": "5149", "half": "look", "lang": "ur", "kind": "iot_coffee", "q": "کافی میکر کو آن رکھنا"}
+{"id": "1537", "half": "look", "lang": "en", "kind": "datetime_query", "q": "show me the current time in germany"}
+{"id": "1537", "half": "look", "lang": "hi", "kind": "datetime_query", "q": "मुझे भारत में वर्तमान समय दिखाओ"}
+{"id": "1537", "half": "look", "lang": "bn", "kind": "datetime_query", "q": "আমাকে বাংলাদেশের বর্তমান সময় দেখান"}
+{"id": "1537", "half": "look", "lang": "te", "kind": "datetime_query", "q": "ప్రస్తుతం జర్మనీ లో సమయాన్ని నాకు చూపించు"}
+{"id": "1537", "half": "look", "lang": "kn", "kind": "datetime_query", "q": "ಇಂಡಿಯಾ ಪ್ರಸ್ತುತ ಸಮಯವನ್ನು ನನಗೆ ತೋರಿಸು"}
+{"id": "1537", "half": "look", "lang": "ml", "kind": "datetime_query", "q": "ഇന്ത്യയിലെ ഇപ്പോഴത്തെ സമയം കാണിക്കൂ"}
+{"id": "1537", "half": "look", "lang": "ta", "kind": "datetime_query", "q": "ஜெர்மனியில் தற்போதைய நேரத்தை எனக்கு காட்டு"}
+{"id": "1537", "half": "look", "lang": "ur", "kind": "datetime_query", "q": "مجھے پاکستان میں موجودہ وقت دکھائیں"}
+{"id": "6672", "half": "look", "lang": "en", "kind": "general_quirky", "q": "go on sweet talk me"}
+{"id": "6672", "half": "look", "lang": "hi", "kind": "general_quirky", "q": "मीठी-मीठी बातें करते रहो"}
+{"id": "6672", "half": "look", "lang": "bn", "kind": "general_quirky", "q": "আমার সাথে মিষ্টি কথা বল"}
+{"id": "6672", "half": "look", "lang": "te", "kind": "general_quirky", "q": "నాతో తీపిగా మాట్లాడండి"}
+{"id": "6672", "half": "look", "lang": "kn", "kind": "general_quirky", "q": "ನನ್ನೊಂದಿಗೆ ಸಿಹಿಯಾಗಿ ಮಾತನಾಡಿ"}
+{"id": "6672", "half": "look", "lang": "ml", "kind": "general_quirky", "q": "എന്നോട് സംസാരിക്കൂ"}
+{"id": "6672", "half": "look", "lang": "ta", "kind": "general_quirky", "q": "என்னை இனிமையான பேச்சு போ"}
+{"id": "6672", "half": "look", "lang": "ur", "kind": "general_quirky", "q": "چلو مجھ سے میٹھی باتیں کرو"}
+{"id": "2611", "half": "look", "lang": "en", "kind": "weather_query", "q": "current weather forecast"}
+{"id": "2611", "half": "look", "lang": "hi", "kind": "weather_query", "q": "वर्तमान मौसम पूर्वानुमान"}
+{"id": "2611", "half": "look", "lang": "bn", "kind": "weather_query", "q": "বর্তমান আবহাওয়ার পূর্বাভাস"}
+{"id": "2611", "half": "look", "lang": "te", "kind": "weather_query", "q": "ప్రస్తుత వాతావరణ ప్రకటన"}
+{"id": "2611", "half": "look", "lang": "kn", "kind": "weather_query", "q": "ಪ್ರಸ್ತುತ ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ"}
+{"id": "2611", "half": "look", "lang": "ml", "kind": "weather_query", "q": "നിലവിലെ കാലാവസ്ഥാ പ്രവചനം"}
+{"id": "2611", "half": "look", "lang": "ta", "kind": "weather_query", "q": "தற்போதைய வானிலை அறிக்கை"}
+{"id": "2611", "half": "look", "lang": "ur", "kind": "weather_query", "q": "موجودہ موسم کی پیشن گوئی"}
+{"id": "8055", "half": "look", "lang": "en", "kind": "calendar_remove", "q": "erase my appointment for march seven"}
+{"id": "8055", "half": "look", "lang": "hi", "kind": "calendar_remove", "q": "मेरी नियुक्ति सात मार्च के लिए हटा दो"}
+{"id": "8055", "half": "look", "lang": "bn", "kind": "calendar_remove", "q": "সাত মার্চের জন্য আমার অ্যাপয়েন্টমেন্ট মুছে দিন"}
+{"id": "8055", "half": "look", "lang": "te", "kind": "calendar_remove", "q": "మార్చి ఏడు నా అపాయింట్‌మెంట్‌ని తొలగించు"}
+{"id": "8055", "half": "look", "lang": "kn", "kind": "calendar_remove", "q": "ಮಾರ್ಚ್ ಏಳರ ನನ್ನ ನೇಮಕಾತಿಯನ್ನು ಅಳಿಸಿ"}
+{"id": "8055", "half": "look", "lang": "ml", "kind": "calendar_remove", "q": "എന്‍റെ മാര്‍ച്ച് ഏഴിനുള്ള നിയമനങ്ങള്‍ ഒഴിവാക്കുക"}
+{"id": "8055", "half": "look", "lang": "ta", "kind": "calendar_remove", "q": "மார்ச் ஏழாம் தேதிக்கான என்னுடைய நியமனத்தை அழிக்கவும்"}
+{"id": "8055", "half": "look", "lang": "ur", "kind": "calendar_remove", "q": "سات مارچ کو میری مصروفیت مٹا دو"}
+{"id": "14241", "half": "look", "lang": "en", "kind": "qa_currency", "q": "how much is the euro worth versus u. s. dollar"}
+{"id": "14241", "half": "look", "lang": "hi", "kind": "qa_currency", "q": "यूरो की तुलना में यू एस डॉलर का मूल्य कितना है"}
+{"id": "14241", "half": "look", "lang": "bn", "kind": "qa_currency", "q": "রুপি মূল্য কত বাংলাদেশি টাকা"}
+{"id": "14241", "half": "look", "lang": "te", "kind": "qa_currency", "q": "పైసా తో పోలిస్తే రూపాయీ విలువ ఎంత"}
+{"id": "14241", "half": "look", "lang": "kn", "kind": "qa_currency", "q": "ಯು. ರು. ಡಾಲರ್ ವಿರುದ್ಧ ಯುರೋ ಮೌಲ್ಯ ಎಷ್ಟು"}
+{"id": "14241", "half": "look", "lang": "ml", "kind": "qa_currency", "q": "യൂറോ യുടെ മൂല്യം എത്രയാണ് ഇന്ത്യൻ രൂപ യിൽ"}
+{"id": "14241", "half": "look", "lang": "ta", "kind": "qa_currency", "q": "அமெரிக்க டாலருக்கு எதிராக யூரோ மதிப்பு எவ்வளவு"}
+{"id": "14241", "half": "look", "lang": "ur", "kind": "qa_currency", "q": "یورو کی ایک ڈالر کے مقابلے میں کیا قدر ہے"}
+{"id": "333", "half": "look", "lang": "en", "kind": "weather_query", "q": "what is the weather condition in new york"}
+{"id": "333", "half": "look", "lang": "hi", "kind": "weather_query", "q": "पटना में मौसम की स्थिति क्या है"}
+{"id": "333", "half": "look", "lang": "bn", "kind": "weather_query", "q": "সিলেটের আবহাওয়ার পরিস্থিতি কেমন"}
+{"id": "333", "half": "look", "lang": "te", "kind": "weather_query", "q": "పూణేలో వాతావరణ పరిస్థితి ఏంటి"}
+{"id": "333", "half": "look", "lang": "kn", "kind": "weather_query", "q": "ದೆಹಲಿ ನಲ್ಲಿ ಹವಾಮಾನ ಹೇಗಿದೆ"}
+{"id": "333", "half": "look", "lang": "ml", "kind": "weather_query", "q": "കൊച്ചിയിലെ കാലാവസ്ഥ എന്താണ്"}
+{"id": "333", "half": "look", "lang": "ta", "kind": "weather_query", "q": "சென்னை வானிலை நிலைமை"}
+{"id": "333", "half": "look", "lang": "ur", "kind": "weather_query", "q": "پشاور میں موسم کی کیا حالت ہے"}
+{"id": "11700", "half": "look", "lang": "en", "kind": "recommendation_locations", "q": "show me reviews of my nearest location food court"}
+{"id": "11700", "half": "look", "lang": "hi", "kind": "recommendation_locations", "q": "मुझे मेरे निकटतम स्थान फ़ूड कोर्ट की समीक्षाएँ दिखाएँ"}
+{"id": "11700", "half": "look", "lang": "bn", "kind": "recommendation_locations", "q": "আমাকে আমার নিকটের স্থান অবস্থানের রেস্তোরা রিভিউ দেখান"}
+{"id": "11700", "half": "look", "lang": "te", "kind": "recommendation_locations", "q": "నా దగ్గరి లొకేషన్ ఫుడ్ కోర్ట్ రివ్యూలను నాకు చూపించు"}
+{"id": "11700", "half": "look", "lang": "kn", "kind": "recommendation_locations", "q": "ನನ್ನ ಹತ್ತಿರದ ಸ್ಥಳದ ಆಹಾರ ನ್ಯಾಯಾಲಯದ ವಿಮರ್ಶೆಗಳನ್ನು ನನಗೆ ತೋರಿಸಿ"}
+{"id": "11700", "half": "look", "lang": "ml", "kind": "recommendation_locations", "q": "എൻ്റെ അടുത്തുള്ള സ്ഥലം ത്തുള്ള ഭക്ഷണ ശാല കുറിച്ചുള്ള അഭിപ്രായങ്ങള്‍ കാണിക്കുക"}
+{"id": "11700", "half": "look", "lang": "ta", "kind": "recommendation_locations", "q": "எனது அருகிலுள்ள இருப்பிட உணவு நீதிமன்றத்தின் விமர்சனங்களை எனக்குக் காட்டுங்கள்"}
+{"id": "11700", "half": "look", "lang": "ur", "kind": "recommendation_locations", "q": "مجھے اپنے قریبی مقام فوڈ کورٹ کے جائزے دکھائیں"}
+{"id": "7741", "half": "look", "lang": "en", "kind": "calendar_remove", "q": "clear my calendar for saturday"}
+{"id": "7741", "half": "look", "lang": "hi", "kind": "calendar_remove", "q": "शनिवार के लिए मेरा कैलेंडर मिटा दो"}
+{"id": "7741", "half": "look", "lang": "bn", "kind": "calendar_remove", "q": "শনিবারের জন্য আমার ক্যালেন্ডার সাফ করুন"}
+{"id": "7741", "half": "look", "lang": "te", "kind": "calendar_remove", "q": "శనివారం కొరకు నా క్యాలెండర్ క్లియర్ చేయండి"}
+{"id": "7741", "half": "look", "lang": "kn", "kind": "calendar_remove", "q": "ಶನಿವಾರ ನನ್ನ ಕ್ಯಾಲೆಂಡರ್ ಅನ್ನು ತೆರವುಗೊಳಿಸಿ"}
+{"id": "7741", "half": "look", "lang": "ml", "kind": "calendar_remove", "q": "ശനിയാഴ്ചത്തെ എൻ്റെ കലണ്ടർ മായ്‌ക്കുക"}
+{"id": "7741", "half": "look", "lang": "ta", "kind": "calendar_remove", "q": "சனிக்கிழமை எனது காலண்டரை அழிக்கவும்"}
+{"id": "7741", "half": "look", "lang": "ur", "kind": "calendar_remove", "q": "ہفتہ کے لیے میرا کیلنڈر صاف کریں"}
+{"id": "13252", "half": "look", "lang": "en", "kind": "qa_factoid", "q": "what was george eliot's first november el"}
+{"id": "13252", "half": "look", "lang": "hi", "kind": "qa_factoid", "q": "विक्रम सेठ का पहला नवंबर क्या था"}
+{"id": "13252", "half": "look", "lang": "bn", "kind": "qa_factoid", "q": "ইসমাইল হোসেন প্রথম নভেম্বর এল কি ছিল"}
+{"id": "13252", "half": "look", "lang": "te", "kind": "qa_factoid", "q": "విశ్వనాధ సత్యనారాయణ యొక్క మొదటి నవంబరు ఏమిటి"}
+{"id": "13252", "half": "look", "lang": "kn", "kind": "qa_factoid", "q": "ಜಾರ್ಜ್ ಎಲಿಯಟ್ ಅವರ ಮೊದಲ ನವೆಂಬರ್ ಎಲ್"}
+{"id": "13252", "half": "look", "lang": "ml", "kind": "qa_factoid", "q": "എന്താണ് രാഹുല്‍ ഗാന്ധിയുടെ ആദ്യ നവംബർ"}
+{"id": "13252", "half": "look", "lang": "ta", "kind": "qa_factoid", "q": "ஜார்ஜ் எலியட்டின் முதல் நவம்பர் என்ன"}
+{"id": "13252", "half": "look", "lang": "ur", "kind": "qa_factoid", "q": "علی حیدر کا پہلا نومبر کیا تھا"}
+{"id": "9015", "half": "look", "lang": "en", "kind": "calendar_remove", "q": "clear my calendar all events"}
+{"id": "9015", "half": "look", "lang": "hi", "kind": "calendar_remove", "q": "मेरा कैलेंडर सभी ईवेंट साफ़ करें"}
+{"id": "9015", "half": "look", "lang": "bn", "kind": "calendar_remove", "q": "আমার ক্যালেন্ডার সব ঘটনাগুলি সাফ করুন"}
+{"id": "9015", "half": "look", "lang": "te", "kind": "calendar_remove", "q": "నా క్యాలెండర్ అన్ని ఈవెంట్‌లను క్లియర్ చేయి"}
+{"id": "9015", "half": "look", "lang": "kn", "kind": "calendar_remove", "q": "ನನ್ನ ಕ್ಯಾಲೆಂಡರ್ ಎಲ್ಲಾ ಈವೆಂಟ್‌ಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"}
+{"id": "9015", "half": "look", "lang": "ml", "kind": "calendar_remove", "q": "എൻ്റെ കലണ്ടറിലെ എല്ലാ പരിപാടികളും നീക്കുക"}
+{"id": "9015", "half": "look", "lang": "ta", "kind": "calendar_remove", "q": "அனைத்து நிகழ்வுகளையும் என்னுடைய காலண்டரிலிருந்து அழிக்கவும்"}
+{"id": "9015", "half": "look", "lang": "ur", "kind": "calendar_remove", "q": "میرے کیلنڈر سے تمام تقریبات صاف کر دو"}
+{"id": "5062", "half": "look", "lang": "en", "kind": "play_music", "q": "please play me songs from the eighties"}
+{"id": "5062", "half": "look", "lang": "hi", "kind": "play_music", "q": "कृपया मेरे लिए अस्सी दशक के गाने बजाएं"}
+{"id": "5062", "half": "look", "lang": "bn", "kind": "play_music", "q": "আমাকে আশির দশকের গানগুলি শোনাও"}
+{"id": "5062", "half": "look", "lang": "te", "kind": "play_music", "q": "దయచేసి నాకు ఎనభైల నాటి పాటలను ప్లే చేయండి"}
+{"id": "5062", "half": "look", "lang": "kn", "kind": "play_music", "q": "ದಯವಿಟ್ಟು ನನಗೆ ಈಘಟಿಎಸ್ ದಶಕದ ಹಾಡುಗಳನ್ನು ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "5062", "half": "look", "lang": "ml", "kind": "play_music", "q": "എൺപതുകളിൽ ഇലെ സോങ്ങുകൾ പ്ലേ ചെയ്യുക"}
+{"id": "5062", "half": "look", "lang": "ta", "kind": "play_music", "q": "எண்பதுகளின் பாடல்களை எனக்கு இசையுங்கள்"}
+{"id": "5062", "half": "look", "lang": "ur", "kind": "play_music", "q": "مجھے پلیز فولک گانے لگا دو"}
+{"id": "486", "half": "look", "lang": "en", "kind": "datetime_query", "q": "what time is it in new york city"}
+{"id": "486", "half": "look", "lang": "hi", "kind": "datetime_query", "q": "शिमला में क्या टाइम हो रहा है"}
+{"id": "486", "half": "look", "lang": "bn", "kind": "datetime_query", "q": "ঢাকা শহরে কটা বাজে"}
+{"id": "486", "half": "look", "lang": "te", "kind": "datetime_query", "q": "న్యూయార్క్ నగరంలో సమయం ఎంత"}
+{"id": "486", "half": "look", "lang": "kn", "kind": "datetime_query", "q": "ಇಂಡಿಯಾ ನಗರದಲ್ಲಿ ಸಮಯ ಎಷ್ಟು"}
+{"id": "486", "half": "look", "lang": "ml", "kind": "datetime_query", "q": "ചെന്നൈ നഗരത്തിൽ സമയം എത്രയാണ്"}
+{"id": "486", "half": "look", "lang": "ta", "kind": "datetime_query", "q": "சென்னை நேரம் என்ன"}
+{"id": "486", "half": "look", "lang": "ur", "kind": "datetime_query", "q": "لاہور شہر میں کتنے بجے ہیں"}
+{"id": "10699", "half": "look", "lang": "en", "kind": "lists_query", "q": "inform me on the items on the list"}
+{"id": "10699", "half": "look", "lang": "hi", "kind": "lists_query", "q": "मुझे सूची में आइटम के बारे में सूचित करें"}
+{"id": "10699", "half": "look", "lang": "bn", "kind": "lists_query", "q": "তালিকার আইটেম সম্পর্কে আমাকে অবহিত করুন"}
+{"id": "10699", "half": "look", "lang": "te", "kind": "lists_query", "q": "జాబితాలోని అంశాల గురించి నాకు తెలియజేయండి"}
+{"id": "10699", "half": "look", "lang": "kn", "kind": "lists_query", "q": "ಪಟ್ಟಿಯಲ್ಲಿರುವ ವಸ್ತುಗಳ ಬಗ್ಗೆ ಲಿಸ್ಟ್ ನನಗೆ ತಿಳಿಸಿ"}
+{"id": "10699", "half": "look", "lang": "ml", "kind": "lists_query", "q": "പട്ടികയിലെ ഇനങ്ങളെക്കുറിച്ച് എന്നെ അറിയിക്കുക"}
+{"id": "10699", "half": "look", "lang": "ta", "kind": "lists_query", "q": "பட்டியலில் உள்ள உருப்படிகளை எனக்கு தெரிவிக்கவும்"}
+{"id": "10699", "half": "look", "lang": "ur", "kind": "lists_query", "q": "فہرست میں موجود اشیاء کے بارے میں مجھے مطلع کریں"}
+{"id": "6489", "half": "look", "lang": "en", "kind": "general_quirky", "q": "web searches"}
+{"id": "6489", "half": "look", "lang": "hi", "kind": "general_quirky", "q": "वेब सर्च"}
+{"id": "6489", "half": "look", "lang": "bn", "kind": "general_quirky", "q": "ওয়েব অনুসন্ধান করুন"}
+{"id": "6489", "half": "look", "lang": "te", "kind": "general_quirky", "q": "వెబ్ శోధనలు"}
+{"id": "6489", "half": "look", "lang": "kn", "kind": "general_quirky", "q": "ವೆಬ್ ಹುಡುಕಾಟಗಳು"}
+{"id": "6489", "half": "look", "lang": "ml", "kind": "general_quirky", "q": "വെബ് തിരയലുകൾ"}
+{"id": "6489", "half": "look", "lang": "ta", "kind": "general_quirky", "q": "வலை தேடல்கள்"}
+{"id": "6489", "half": "look", "lang": "ur", "kind": "general_quirky", "q": "ویب سرچس"}
+{"id": "14214", "half": "look", "lang": "en", "kind": "transport_query", "q": "find the ways of travel for the same"}
+{"id": "14214", "half": "look", "lang": "hi", "kind": "transport_query", "q": "उसी के लिए यात्रा के तरीके खोजें"}
+{"id": "14214", "half": "look", "lang": "bn", "kind": "transport_query", "q": "একই জন্য ভ্রমণের উপায় খুঁজুন"}
+{"id": "14214", "half": "look", "lang": "te", "kind": "transport_query", "q": "దాని కోసం ప్రయాణ మార్గాలను కనుగొనండి"}
+{"id": "14214", "half": "look", "lang": "kn", "kind": "transport_query", "q": "ಅದೇ ಪ್ರಯಾಣದ ಮಾರ್ಗಗಳನ್ನು ಕಂಡುಕೊಳ್ಳಿ"}
+{"id": "14214", "half": "look", "lang": "ml", "kind": "transport_query", "q": "അതിനുള്ള യാത്രാമാർഗ്ഗങ്ങൾ കണ്ടെത്തുക"}
+{"id": "14214", "half": "look", "lang": "ta", "kind": "transport_query", "q": "அதற்கான பயண வழிகளைக் கண்டறியவும்"}
+{"id": "14214", "half": "look", "lang": "ur", "kind": "transport_query", "q": "اسی کے لیے سفر کے طریقے تلاش کریں"}
+{"id": "10247", "half": "look", "lang": "en", "kind": "play_game", "q": "play a game with me"}
+{"id": "10247", "half": "look", "lang": "hi", "kind": "play_game", "q": "मेरे साथ एक मैच खेलो"}
+{"id": "10247", "half": "look", "lang": "bn", "kind": "play_game", "q": "আমার সাথে একটি গেম খেল"}
+{"id": "10247", "half": "look", "lang": "te", "kind": "play_game", "q": "నాతో ఒక ఆట ఆడుకో"}
+{"id": "10247", "half": "look", "lang": "kn", "kind": "play_game", "q": "ನನ್ನ ಜೊತೆ ಆಟ ಆಡು"}
+{"id": "10247", "half": "look", "lang": "ml", "kind": "play_game", "q": "എന്നോടൊപ്പം ഒരു ഗെയിം കളിക്കൂ"}
+{"id": "10247", "half": "look", "lang": "ta", "kind": "play_game", "q": "என்னுடன் சேர்ந்து ஒரு விளையாட்டு விளையாடு"}
+{"id": "10247", "half": "look", "lang": "ur", "kind": "play_game", "q": "میرے سات ایک کھیل کھیلو"}
+{"id": "9706", "half": "look", "lang": "en", "kind": "play_music", "q": "play jingle bells"}
+{"id": "9706", "half": "look", "lang": "hi", "kind": "play_music", "q": "हैप्पी दिवाली चालू करो"}
+{"id": "9706", "half": "look", "lang": "bn", "kind": "play_music", "q": "অনেক সাধনার পরে আমি বাজাও"}
+{"id": "9706", "half": "look", "lang": "te", "kind": "play_music", "q": "జింగిల్ బెల్స్ ప్లే చేయండి"}
+{"id": "9706", "half": "look", "lang": "kn", "kind": "play_music", "q": "ಜಿಂಗಲ್ ಬೆಲ್ಸ್ ನುಡಿಸಿ"}
+{"id": "9706", "half": "look", "lang": "ml", "kind": "play_music", "q": "ജിംഗിൾ ബെൽസ് വെക്കുക"}
+{"id": "9706", "half": "look", "lang": "ta", "kind": "play_music", "q": "வெண்ணிலவே வெண்ணிலவே என்ற பாடலை போடவும்"}
+{"id": "9706", "half": "look", "lang": "ur", "kind": "play_music", "q": "جنگل بیلس چلاؤ"}
+{"id": "15829", "half": "look", "lang": "en", "kind": "email_sendemail", "q": "go to contacts and enter a new email address"}
+{"id": "15829", "half": "look", "lang": "hi", "kind": "email_sendemail", "q": "संपर्कों पर जाएं और एक नया ईमेल पता दर्ज करें"}
+{"id": "15829", "half": "look", "lang": "bn", "kind": "email_sendemail", "q": "যোগাযোগ যান এবং একটি নতুন ইমেল ঠিকানা লিখুন"}
+{"id": "15829", "half": "look", "lang": "te", "kind": "email_sendemail", "q": "పరిచయాలకు వెళ్లి కొత్త ఇమెయిల్ చిరునామాను నమోదు చేయండి"}
+{"id": "15829", "half": "look", "lang": "kn", "kind": "email_sendemail", "q": "ಸಂಪರ್ಕಗಳಿಗೆ ಹೋಗಿ ಮತ್ತು ಹೊಸ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ"}
+{"id": "15829", "half": "look", "lang": "ml", "kind": "email_sendemail", "q": "കോൺടാക്റ്റുകളിലേക്ക് പോയി ഒരു പുതിയ ഇമെയിൽ വിലാസം നൽകുക"}
+{"id": "15829", "half": "look", "lang": "ta", "kind": "email_sendemail", "q": "தொடர்புகள் சென்று புதிய மின்னஞ்சல் முகவரியை உள்ளிடவும்"}
+{"id": "15829", "half": "look", "lang": "ur", "kind": "email_sendemail", "q": "رابطوں پر جائیں اور ایک نیا ای میل ایڈریس درج کریں"}
+{"id": "790", "half": "look", "lang": "en", "kind": "weather_query", "q": "mild or heavy weather"}
+{"id": "790", "half": "look", "lang": "hi", "kind": "weather_query", "q": "सुहावना या भारी मौसम"}
+{"id": "790", "half": "look", "lang": "bn", "kind": "weather_query", "q": "আবহাওয়া মৃদু নাকি ঘন"}
+{"id": "790", "half": "look", "lang": "te", "kind": "weather_query", "q": "వాతావరణం తేలికైన లేదా భారీ"}
+{"id": "790", "half": "look", "lang": "kn", "kind": "weather_query", "q": "ಸೌಮ್ಯ ಅಥವಾ ಭಾರೀ ಹವಾಮಾನ"}
+{"id": "790", "half": "look", "lang": "ml", "kind": "weather_query", "q": "തീവ്രമായ അല്ലെങ്കില്‍ തീവ്രത കുറഞ്ഞ കാലാവസ്ഥ"}
+{"id": "790", "half": "look", "lang": "ta", "kind": "weather_query", "q": "லேசான அல்லது கனமான வானிலை"}
+{"id": "790", "half": "look", "lang": "ur", "kind": "weather_query", "q": "معتدل یا بھاری موسم"}
+{"id": "10045", "half": "look", "lang": "en", "kind": "cooking_recipe", "q": "can you give me a recipe for homemade chicken noodle soup"}
+{"id": "10045", "half": "look", "lang": "hi", "kind": "cooking_recipe", "q": "क्या आप मुझे घर के बने चिकन नूडल सूप की रेसिपी बता सकते हैं"}
+{"id": "10045", "half": "look", "lang": "bn", "kind": "cooking_recipe", "q": "আপনি কি আমাকে ঘরে তৈরি চিকেন স্যুপ রেসিপি দিতে পারেন"}
+{"id": "10045", "half": "look", "lang": "te", "kind": "cooking_recipe", "q": "ఇంటిలో చేసిన స్ప్రౌట్స్ సూప్ రెసిపి నువ్వు నాకు ఇవ్వగలవా"}
+{"id": "10045", "half": "look", "lang": "kn", "kind": "cooking_recipe", "q": "ಮನೆಯಲ್ಲಿ ತಯಾರಿಸಿದ ಚಿಕನ್ ನೂಡಲ್ ಸೂಪ್‌ನ ಪಾಕವಿಧಾನವನ್ನು ನೀವು ನನಗೆ ನೀಡಬಹುದೇ"}
+{"id": "10045", "half": "look", "lang": "ml", "kind": "cooking_recipe", "q": "വീട്ടിൽ ഉണ്ടാക്കുന്ന കോഴിത്തോരനുള്ള ഒരു പാചകക്കുറിപ്പ് തരാമോ"}
+{"id": "10045", "half": "look", "lang": "ta", "kind": "cooking_recipe", "q": "வீட்டில் ஆட்டுக்கால் சூப் செய்முறையைக் கொடுக்க முடியுமா"}
+{"id": "10045", "half": "look", "lang": "ur", "kind": "cooking_recipe", "q": "کیا آپ مجھے گھر کے بنے ہوئے چکن نوڈل سوپ کی ترکیب بتا سکتے ہیں"}
+{"id": "4994", "half": "look", "lang": "en", "kind": "audio_volume_mute", "q": "please mute my speaker"}
+{"id": "4994", "half": "look", "lang": "hi", "kind": "audio_volume_mute", "q": "कृपया मेरा स्पीकर को म्यूट करें"}
+{"id": "4994", "half": "look", "lang": "bn", "kind": "audio_volume_mute", "q": "আমার স্পিকার নিঃশব্দ করুন"}
+{"id": "4994", "half": "look", "lang": "te", "kind": "audio_volume_mute", "q": "దయచేసి నా స్పీకర్‌ని మ్యూట్ చేయండి"}
+{"id": "4994", "half": "look", "lang": "kn", "kind": "audio_volume_mute", "q": "ದಯವಿಟ್ಟು ನನ್ನ ಸ್ಪೀಕರ್‌ ಮ್ಯೂಟ್ ಮಾಡಿ"}
+{"id": "4994", "half": "look", "lang": "ml", "kind": "audio_volume_mute", "q": "ദയവായി എൻ്റെ സ്പീക്കർ നിശബ്ദമാക്കുക"}
+{"id": "4994", "half": "look", "lang": "ta", "kind": "audio_volume_mute", "q": "தயவுசெய்து எனது ஸ்பீக்கரை முடக்கு"}
+{"id": "4994", "half": "look", "lang": "ur", "kind": "audio_volume_mute", "q": "براہ کرم میرے اسپیکر کو خاموش کر دیں"}
+{"id": "2898", "half": "look", "lang": "en", "kind": "news_query", "q": "are there any updates in regard to the election"}
+{"id": "2898", "half": "look", "lang": "hi", "kind": "news_query", "q": "क्या चुनाव के संबंध में कोई अपडेट हैं"}
+{"id": "2898", "half": "look", "lang": "bn", "kind": "news_query", "q": "নির্বাচন সংক্রান্ত কোন আপডেট আছে"}
+{"id": "2898", "half": "look", "lang": "te", "kind": "news_query", "q": "ఎన్నికలకు సంబంధించి ఏవైనా అప్‌డేట్‌లు ఉన్నాయా"}
+{"id": "2898", "half": "look", "lang": "kn", "kind": "news_query", "q": "ಚುನಾವಣೆಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಯಾವುದೇ ನವೀಕರಣಗಳಿವೆಯೇ"}
+{"id": "2898", "half": "look", "lang": "ml", "kind": "news_query", "q": "തിരഞ്ഞെടുപ്പുമായി ബന്ധപ്പെട്ട് എന്തെങ്കിലും അപ്ഡേറ്റുകൾ ഉണ്ടോ"}
+{"id": "2898", "half": "look", "lang": "ta", "kind": "news_query", "q": "தேர்தல் பற்றி எதாவது செய்தி இருக்கிறதா"}
+{"id": "2898", "half": "look", "lang": "ur", "kind": "news_query", "q": "کيا وہاں کوئی بتاۓ گا انتخابات حوالے سے"}
+{"id": "12745", "half": "look", "lang": "en", "kind": "transport_taxi", "q": "book an uber to pick me up now"}
+{"id": "12745", "half": "look", "lang": "hi", "kind": "transport_taxi", "q": "अभी मुझे लेने के लिए uber बूक करो"}
+{"id": "12745", "half": "look", "lang": "bn", "kind": "transport_taxi", "q": "আমাকে এখনই নিতে একটি উবার বুক করুন"}
+{"id": "12745", "half": "look", "lang": "te", "kind": "transport_taxi", "q": "ఇప్పుడే నన్ను పికప్ చేయడానికి ఉబెర్ బుక్ చేయి"}
+{"id": "12745", "half": "look", "lang": "kn", "kind": "transport_taxi", "q": "ಈಗ ನನ್ನನ್ನು ಕರೆದುಕೊಂಡು ಹೋಗಲು uber ಅನ್ನು ಬುಕ್ ಮಾಡಿ"}
+{"id": "12745", "half": "look", "lang": "ml", "kind": "transport_taxi", "q": "എന്നെ പിക്ക് ചെയ്യാൻ ഇപ്പോൾ ഒരു യൂബർ ബുക്ക് ചെയ്യൂ"}
+{"id": "12745", "half": "look", "lang": "ta", "kind": "transport_taxi", "q": "இப்போது என்னை அழைத்துச் செல்ல ஊபரை முன்பதிவு செய்யுங்கள்"}
+{"id": "12745", "half": "look", "lang": "ur", "kind": "transport_taxi", "q": "مجھے ابھی لینے کے لیے ایک uber بک کرو"}
+{"id": "14356", "half": "look", "lang": "en", "kind": "general_quirky", "q": "i think i can travel the whole world in a day"}
+{"id": "14356", "half": "look", "lang": "hi", "kind": "general_quirky", "q": "मुझे लगता है कि मैं एक दिन में पूरी दुनिया की यात्रा कर सकता हूं"}
+{"id": "14356", "half": "look", "lang": "bn", "kind": "general_quirky", "q": "আমি মনে করি আমি একদিনে পুরো বিশ্ব ভ্রমণ করতে পারি"}
+{"id": "14356", "half": "look", "lang": "te", "kind": "general_quirky", "q": "నేను ఒక రోజులో ప్రపంచం మొత్తం ప్రయాణించగలనని అనుకుంటున్నాను"}
+{"id": "14356", "half": "look", "lang": "kn", "kind": "general_quirky", "q": "ನಾನು ಒಂದು ದಿನದಲ್ಲಿ ಇಡೀ ಪ್ರಪಂಚವನ್ನು ಪ್ರಯಾಣಿಸಬಹುದು ಎಂದು ನಾನು ಭಾವಿಸುತ್ತೇನೆ"}
+{"id": "14356", "half": "look", "lang": "ml", "kind": "general_quirky", "q": "ഒരു ദിവസം കൊണ്ട് എനിക്ക് ലോകം മുഴുവൻ സഞ്ചരിക്കാൻ കഴിയുമെന്ന് ഞാൻ കരുതുന്നു"}
+{"id": "14356", "half": "look", "lang": "ta", "kind": "general_quirky", "q": "நான் ஒரு நாளில் உலகம் முழுவதும் பயணம் செய்ய முடியும் என்று நினைக்கிறேன்"}
+{"id": "14356", "half": "look", "lang": "ur", "kind": "general_quirky", "q": "مجھے لگتا ہے کہ میں ایک دن میں پوری دنیا کا سفر کر سکتا ہوں"}
+{"id": "3228", "half": "look", "lang": "en", "kind": "datetime_query", "q": "what day of the week does christmas fall on this year"}
+{"id": "3228", "half": "look", "lang": "hi", "kind": "datetime_query", "q": "इस साल होली सप्ताह के किस दिन पड़ती है"}
+{"id": "3228", "half": "look", "lang": "bn", "kind": "datetime_query", "q": "এই বছর ঈদ সপ্তাহের কোন বার পড়ছে"}
+{"id": "3228", "half": "look", "lang": "te", "kind": "datetime_query", "q": "ఈ సంవత్సరము వారంలో ఏ రోజు క్రిస్మస్ పడుతుంది"}
+{"id": "3228", "half": "look", "lang": "kn", "kind": "datetime_query", "q": "ಈ ವರ್ಷ ಕ್ರಿಸ್ಮಸ್ ವಾರದ ಯಾವ ದಿನ ಬರುತ್ತದೆ"}
+{"id": "3228", "half": "look", "lang": "ml", "kind": "datetime_query", "q": "ഈ വർഷം ആഴ്ചയിലെ ഏത് ദിവസമാണ് ക്രിസ്മസ് വരുന്നത്"}
+{"id": "3228", "half": "look", "lang": "ta", "kind": "datetime_query", "q": "இந்த வருடம் கிறிஸ்துமஸ்"}
+{"id": "3228", "half": "look", "lang": "ur", "kind": "datetime_query", "q": "اس سال عید الحضی ہفتے کا کون سا دن آتا ہے"}
+{"id": "12604", "half": "look", "lang": "en", "kind": "transport_query", "q": "how do i book a train ticket online"}
+{"id": "12604", "half": "look", "lang": "hi", "kind": "transport_query", "q": "मैं रेल का ऑनलाइन टिकट कैसे बुक कर सकता हूं"}
+{"id": "12604", "half": "look", "lang": "bn", "kind": "transport_query", "q": "আমি কিভাবে অনলাইনে ট্রেনের টিকিট বুক করব"}
+{"id": "12604", "half": "look", "lang": "te", "kind": "transport_query", "q": "నేను ఆన్లైనలో రైలు టికెట్ ఎలా బుక్ చేయాలి"}
+{"id": "12604", "half": "look", "lang": "kn", "kind": "transport_query", "q": "ನನ್ನ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ರೈಲು ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡುವುದು ಹೇಗೆ"}
+{"id": "12604", "half": "look", "lang": "ml", "kind": "transport_query", "q": "എങ്ങനെയാണ് ഓൺലൈനിൽ ഞാൻ തീവണ്ടി ടിക്കറ്റ് ബുക്ക് ചെയ്യേണ്ടത്"}
+{"id": "12604", "half": "look", "lang": "ta", "kind": "transport_query", "q": "நான் ஆன்லைனில் ரயில் டிக்கெட்டை எப்படி பதிவு செய்வது"}
+{"id": "12604", "half": "look", "lang": "ur", "kind": "transport_query", "q": "میں آن لائین ٹرین کی ٹکیٹ کس طرح بوک کروں"}
+{"id": "11067", "half": "look", "lang": "en", "kind": "lists_createoradd", "q": "please add oranges to my grocery list"}
+{"id": "11067", "half": "look", "lang": "hi", "kind": "lists_createoradd", "q": "कृपया मेरी किराने की सूची में संतरे जोड़ें"}
+{"id": "11067", "half": "look", "lang": "bn", "kind": "lists_createoradd", "q": "আমার মুদির তালিকায় কমলা যোগ করুন"}
+{"id": "11067", "half": "look", "lang": "te", "kind": "lists_createoradd", "q": "దయచేసి నా కిరాణా జాబితా కు నారింజలను జోడించండి"}
+{"id": "11067", "half": "look", "lang": "kn", "kind": "lists_createoradd", "q": "ದಯವಿಟ್ಟು ನನ್ನ ಗ್ರೋಸರಿ ಲಿಸ್ಟನಲ್ಲಿ ಕಿತ್ತಳೆ ಸೇರಿಸಿ"}
+{"id": "11067", "half": "look", "lang": "ml", "kind": "lists_createoradd", "q": "ദയവായി എൻ്റെ പലചരക്ക് പട്ടികയിലേക്ക് ഓറഞ്ച് ചേർക്കുക"}
+{"id": "11067", "half": "look", "lang": "ta", "kind": "lists_createoradd", "q": "தயவுசெய்து எனது மளிகைப் பட்டியலில் ஆரஞ்சுகளைச் சேர்க்கவும்"}
+{"id": "11067", "half": "look", "lang": "ur", "kind": "lists_createoradd", "q": "براہ کرم میری سودا سلف کی فھرست میں نارنگیاں شامل کریں"}
+{"id": "4319", "half": "look", "lang": "en", "kind": "alarm_set", "q": "i need to get up at ten tomorrow"}
+{"id": "4319", "half": "look", "lang": "hi", "kind": "alarm_set", "q": "मुझे कल दस बजे उठना है"}
+{"id": "4319", "half": "look", "lang": "bn", "kind": "alarm_set", "q": "আমাকে আগামীকাল দশটায় উঠতে হবে"}
+{"id": "4319", "half": "look", "lang": "te", "kind": "alarm_set", "q": "రేపు పది గంటలు కి నేను నిద్ర లేవాలి"}
+{"id": "4319", "half": "look", "lang": "kn", "kind": "alarm_set", "q": "ನಾನು ನಾಳೆ ಹತ್ತು ಗಂಟೆಗೆ ಏಳಬೇಕು"}
+{"id": "4319", "half": "look", "lang": "ml", "kind": "alarm_set", "q": "എനിക്ക് നാളെ പത്തിന് എഴുന്നേൽക്കണം"}
+{"id": "4319", "half": "look", "lang": "ta", "kind": "alarm_set", "q": "நான் நாளைக்கு பத்து மணிக்கு எழுந்திருக்க வேண்டும்"}
+{"id": "4319", "half": "look", "lang": "ur", "kind": "alarm_set", "q": "مجھے کل دس بجے اٹھنا ہے"}
+{"id": "14597", "half": "look", "lang": "en", "kind": "qa_factoid", "q": "what is the population of new york"}
+{"id": "14597", "half": "look", "lang": "hi", "kind": "qa_factoid", "q": "मुंबई की जनसँख्या कितनी है"}
+{"id": "14597", "half": "look", "lang": "bn", "kind": "qa_factoid", "q": "বাংলাদেশের জনসংখ্যা কত"}
+{"id": "14597", "half": "look", "lang": "te", "kind": "qa_factoid", "q": "బెంగళూరు జనాభా ఎంత"}
+{"id": "14597", "half": "look", "lang": "kn", "kind": "qa_factoid", "q": "ಇಂಡಿಯಾ ಜನಸಂಖ್ಯೆ ಎಷ್ಟು"}
+{"id": "14597", "half": "look", "lang": "ml", "kind": "qa_factoid", "q": "ഗോവ ജനസംഖ്യ എത്രയാണ്"}
+{"id": "14597", "half": "look", "lang": "ta", "kind": "qa_factoid", "q": "சென்னை மக்கள் தொகை எவ்வளவு"}
+{"id": "14597", "half": "look", "lang": "ur", "kind": "qa_factoid", "q": "کراچی کی آبادی کتنی ہے"}
+{"id": "5557", "half": "look", "lang": "en", "kind": "play_music", "q": "i want reggae"}
+{"id": "5557", "half": "look", "lang": "hi", "kind": "play_music", "q": "मुझे राग संगीत चाहिए"}
+{"id": "5557", "half": "look", "lang": "bn", "kind": "play_music", "q": "আমি চাই রেগে"}
+{"id": "5557", "half": "look", "lang": "te", "kind": "play_music", "q": "నాకు గజల్ కావాలి"}
+{"id": "5557", "half": "look", "lang": "kn", "kind": "play_music", "q": "ನನಗೆ ರೆಗ್ಗೀ ಬೇಕು"}
+{"id": "5557", "half": "look", "lang": "ml", "kind": "play_music", "q": "എനിക്ക് പവിഴ മഴ കേള്‍ക്കണം"}
+{"id": "5557", "half": "look", "lang": "ta", "kind": "play_music", "q": "எனக்கு ரெக்கை முலைத்து பாடல் வேண்டும்"}
+{"id": "5557", "half": "look", "lang": "ur", "kind": "play_music", "q": "مجھے ریگے چاہیے"}
+{"id": "10494", "half": "look", "lang": "en", "kind": "lists_remove", "q": "remove pencil from stationary"}
+{"id": "10494", "half": "look", "lang": "hi", "kind": "lists_remove", "q": "स्टेशनरी से पेंसिल हटाओ"}
+{"id": "10494", "half": "look", "lang": "bn", "kind": "lists_remove", "q": "ষ্টেশনারী জিনিস থেকে পেন্সিল সরান"}
+{"id": "10494", "half": "look", "lang": "te", "kind": "lists_remove", "q": "స్టేషనరి నుండి పెన్సిల్ తొలగించండి"}
+{"id": "10494", "half": "look", "lang": "kn", "kind": "lists_remove", "q": "ಸ್ಥಾಯಿಯಿಂದ ಪೆನ್ಸಿಲ್ ತೆಗೆದುಹಾಕಿ"}
+{"id": "10494", "half": "look", "lang": "ml", "kind": "lists_remove", "q": "സ്റ്റേഷനറിയിൽ നിന്നും പെൻസിൽ ഒഴിവാക്കുക"}
+{"id": "10494", "half": "look", "lang": "ta", "kind": "lists_remove", "q": "நிலையான இருந்து பென்சில் நீக்கவும்"}
+{"id": "10494", "half": "look", "lang": "ur", "kind": "lists_remove", "q": "تحریر کے سامان سے پینسل کو ہٹا دیں"}
+{"id": "11257", "half": "look", "lang": "en", "kind": "play_podcasts", "q": "olly play next recording"}
+{"id": "11257", "half": "look", "lang": "hi", "kind": "play_podcasts", "q": "olly अगले रिकॉर्डिंग को चालू करो"}
+{"id": "11257", "half": "look", "lang": "bn", "kind": "play_podcasts", "q": "আসমা পরবর্তী রেকর্ডিং চালাও"}
+{"id": "11257", "half": "look", "lang": "te", "kind": "play_podcasts", "q": "olly తదుపరి రికార్డింగ్ ప్లే"}
+{"id": "11257", "half": "look", "lang": "kn", "kind": "play_podcasts", "q": "ಒಲ್ಲಿ ಮುಂದಿನ ರೆಕಾರ್ಡಿಂಗ್ ಅನ್ನು ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "11257", "half": "look", "lang": "ml", "kind": "play_podcasts", "q": "അടുത്ത റിക്കോര്‍ഡിങ് പ്ലേ ചെയ്യുക"}
+{"id": "11257", "half": "look", "lang": "ta", "kind": "play_podcasts", "q": "காவியா அடுத்த பதிவை இயக்கவும்"}
+{"id": "11257", "half": "look", "lang": "ur", "kind": "play_podcasts", "q": "pob اگلی ریکا ڈنگ چلائیں"}
+{"id": "1454", "half": "look", "lang": "en", "kind": "alarm_remove", "q": "set the alarm off"}
+{"id": "1454", "half": "look", "lang": "hi", "kind": "alarm_remove", "q": "अलार्म बंद करो"}
+{"id": "1454", "half": "look", "lang": "bn", "kind": "alarm_remove", "q": "alarm বন্ধ করুন"}
+{"id": "1454", "half": "look", "lang": "te", "kind": "alarm_remove", "q": "అలారం ఆఫ్ లో పెట్టు"}
+{"id": "1454", "half": "look", "lang": "kn", "kind": "alarm_remove", "q": "ಅಲಾರಾಂ ಆಫ್ ಮಾಡಿ"}
+{"id": "1454", "half": "look", "lang": "ml", "kind": "alarm_remove", "q": "അലാറം ഓഫ് ചെയ്യുക"}
+{"id": "1454", "half": "look", "lang": "ta", "kind": "alarm_remove", "q": "அலாரத்தை அணைக்கவும்"}
+{"id": "1454", "half": "look", "lang": "ur", "kind": "alarm_remove", "q": "الارم بند کر دیں"}
+{"id": "14599", "half": "look", "lang": "en", "kind": "qa_currency", "q": "currency exchange"}
+{"id": "14599", "half": "look", "lang": "hi", "kind": "qa_currency", "q": "मुद्रा विनिमय"}
+{"id": "14599", "half": "look", "lang": "bn", "kind": "qa_currency", "q": "মুদ্রা বিনিময়"}
+{"id": "14599", "half": "look", "lang": "te", "kind": "qa_currency", "q": "ద్రవ్య మారకం"}
+{"id": "14599", "half": "look", "lang": "kn", "kind": "qa_currency", "q": "ಕರೆನ್ಸಿ ವಿನಿಮಯ"}
+{"id": "14599", "half": "look", "lang": "ml", "kind": "qa_currency", "q": "നാണയ വിനിമയം"}
+{"id": "14599", "half": "look", "lang": "ta", "kind": "qa_currency", "q": "நாணய பரிமாற்றம்"}
+{"id": "14599", "half": "look", "lang": "ur", "kind": "qa_currency", "q": "کرنسی ایکسچینج"}
+{"id": "10731", "half": "look", "lang": "en", "kind": "lists_query", "q": "read what is on my list"}
+{"id": "10731", "half": "look", "lang": "hi", "kind": "lists_query", "q": "पढ़ो मेरी सूची में क्या है"}
+{"id": "10731", "half": "look", "lang": "bn", "kind": "lists_query", "q": "আমার তালিকায় কি আছে তা পড়ুন"}
+{"id": "10731", "half": "look", "lang": "te", "kind": "lists_query", "q": "నా జాబితా లో ఏముందో చదవండి"}
+{"id": "10731", "half": "look", "lang": "kn", "kind": "lists_query", "q": "ನನ್ನ ಲಿಸ್ಟನಲ್ಲಿ ಏನಿದೆ ಎಂಬುದನ್ನು ಓದಿ"}
+{"id": "10731", "half": "look", "lang": "ml", "kind": "lists_query", "q": "എന്റെ പട്ടികയിൽ ഉള്ളത് വായിക്കുക"}
+{"id": "10731", "half": "look", "lang": "ta", "kind": "lists_query", "q": "எனது பட்டியலில் உள்ளதைப் படியுங்கள்"}
+{"id": "10731", "half": "look", "lang": "ur", "kind": "lists_query", "q": "میری فہرست میں کیا ہے پڑھیں"}
+{"id": "17051", "half": "look", "lang": "en", "kind": "email_query", "q": "get me new email"}
+{"id": "17051", "half": "look", "lang": "hi", "kind": "email_query", "q": "मुझे नया ईमेल प्राप्त करें"}
+{"id": "17051", "half": "look", "lang": "bn", "kind": "email_query", "q": "আমাকে নতুন ইমেইল দিন"}
+{"id": "17051", "half": "look", "lang": "te", "kind": "email_query", "q": "కొత్త email చూపించు"}
+{"id": "17051", "half": "look", "lang": "kn", "kind": "email_query", "q": "ನನಗೆ ಹೊಸ ಇಮೇಲ್ ಪಡೆಯಿರಿ"}
+{"id": "17051", "half": "look", "lang": "ml", "kind": "email_query", "q": "എനിക്ക് പുതിയ ഇമെയിൽ തരൂ"}
+{"id": "17051", "half": "look", "lang": "ta", "kind": "email_query", "q": "புது ஈமெயில் அனுப்பு"}
+{"id": "17051", "half": "look", "lang": "ur", "kind": "email_query", "q": "مجھے نیا ای میل حاصل کریں"}
+{"id": "9204", "half": "look", "lang": "en", "kind": "play_radio", "q": "start b. b. c. radio"}
+{"id": "9204", "half": "look", "lang": "hi", "kind": "play_radio", "q": "बी। बी। सी। रेडियो"}
+{"id": "9204", "half": "look", "lang": "bn", "kind": "play_radio", "q": "বিবিসি রেডিও চালু কর"}
+{"id": "9204", "half": "look", "lang": "te", "kind": "play_radio", "q": "రేడియో సిటీ రేడియో ప్రారంభించు"}
+{"id": "9204", "half": "look", "lang": "kn", "kind": "play_radio", "q": "ಬಿ. ಬಿ. ಸಿ. ರೇಡಿಯೋ ಪ್ರಾರಂಭಿಸಿ"}
+{"id": "9204", "half": "look", "lang": "ml", "kind": "play_radio", "q": "റേഡിയോ മിർച്ചി റേഡിയോ പ്ലേ ചെയ്യുക"}
+{"id": "9204", "half": "look", "lang": "ta", "kind": "play_radio", "q": "பி.பி.சி. வானொலி தொடங்கு"}
+{"id": "9204", "half": "look", "lang": "ur", "kind": "play_radio", "q": "مست ریڈیو چلاؤ"}
+{"id": "158", "half": "look", "lang": "en", "kind": "iot_hue_lightdim", "q": "lower the lights"}
+{"id": "158", "half": "look", "lang": "hi", "kind": "iot_hue_lightdim", "q": "रोशनी कम करें"}
+{"id": "158", "half": "look", "lang": "bn", "kind": "iot_hue_lightdim", "q": "আলো কমান"}
+{"id": "158", "half": "look", "lang": "te", "kind": "iot_hue_lightdim", "q": "లైట్లు తగ్గించండి"}
+{"id": "158", "half": "look", "lang": "kn", "kind": "iot_hue_lightdim", "q": "ಲೈಟ್ಸ್ ಕಡಿಮೆ ಮಾಡಿ"}
+{"id": "158", "half": "look", "lang": "ml", "kind": "iot_hue_lightdim", "q": "വെളിച്ചം കുറയ്ക്കുക"}
+{"id": "158", "half": "look", "lang": "ta", "kind": "iot_hue_lightdim", "q": "விளக்குகளை குறைக்கவும்"}
+{"id": "158", "half": "look", "lang": "ur", "kind": "iot_hue_lightdim", "q": "روشنی کو کم کرو"}
+{"id": "9541", "half": "look", "lang": "en", "kind": "play_radio", "q": "play the sweet song on radio"}
+{"id": "9541", "half": "look", "lang": "hi", "kind": "play_radio", "q": "रेडियो पर मधुर गीत बजाएं"}
+{"id": "9541", "half": "look", "lang": "bn", "kind": "play_radio", "q": "রেডিওতে মিষ্টি গান বাজাও"}
+{"id": "9541", "half": "look", "lang": "te", "kind": "play_radio", "q": "రేడియోలో మధురమైన పాటను ప్లే చేయండి"}
+{"id": "9541", "half": "look", "lang": "kn", "kind": "play_radio", "q": "ರೇಡಿಯೊದಲ್ಲಿ ಸಿಹಿ ಹಾಡನ್ನು ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "9541", "half": "look", "lang": "ml", "kind": "play_radio", "q": "പാട്ടുപെട്ടിയിൽ അമ്പലപ്പുഴേ എന്ന പാട്ട് വെക്കുക"}
+{"id": "9541", "half": "look", "lang": "ta", "kind": "play_radio", "q": "வானொலியில் இனிமையான பாடலைப் பாடுங்கள்"}
+{"id": "9541", "half": "look", "lang": "ur", "kind": "play_radio", "q": "میٹھا گانا سناؤ ریڈیو پر"}
+{"id": "1658", "half": "look", "lang": "en", "kind": "alarm_query", "q": "i want to see all set alarms"}
+{"id": "1658", "half": "look", "lang": "hi", "kind": "alarm_query", "q": "मैं अपने सारे सेट अलार्म्स देखना चाहता हूँ"}
+{"id": "1658", "half": "look", "lang": "bn", "kind": "alarm_query", "q": "আমি সমস্ত সেট অ্যালার্ম দেখতে চাই"}
+{"id": "1658", "half": "look", "lang": "te", "kind": "alarm_query", "q": "నేను పెట్టిన అన్నీ అలారములు చూడాలి"}
+{"id": "1658", "half": "look", "lang": "kn", "kind": "alarm_query", "q": "ನಾನು ಎಲ್ಲಾ ಸೆಟ್ ಅಲಾರಂಗಳನ್ನು ನೋಡಲು ಬಯಸುತ್ತೇನೆ"}
+{"id": "1658", "half": "look", "lang": "ml", "kind": "alarm_query", "q": "എനിക്ക് എല്ലാ അലാമുകളും കാണണം"}
+{"id": "1658", "half": "look", "lang": "ta", "kind": "alarm_query", "q": "நான் அனைத்து அலாரங்களையும் பார்க்க விரும்புகிறேன்"}
+{"id": "1658", "half": "look", "lang": "ur", "kind": "alarm_query", "q": "میں تمام سیٹ الارم دیکھنا چاہتا ہوں"}
+{"id": "281", "half": "look", "lang": "en", "kind": "news_query", "q": "what is the exchange rate of us dollar to pound sterling"}
+{"id": "281", "half": "look", "lang": "hi", "kind": "news_query", "q": "अमेरिकी डॉलर से पाउंड स्टर्लिंग की विनिमय दर क्या है"}
+{"id": "281", "half": "look", "lang": "bn", "kind": "news_query", "q": "ডলার থেকে পাউন্ড স্টার্লিং এর বিনিময় হার কত"}
+{"id": "281", "half": "look", "lang": "te", "kind": "news_query", "q": "డాలర్ నుంచి పవుండ్ స్టెర్లింగ్ ఎక్స్చేంజ్ రేటు ఏమిటి"}
+{"id": "281", "half": "look", "lang": "kn", "kind": "news_query", "q": "ನಮ್ಮ ಡಾಲರ್ ಗೆ ಪೌಂಡ್ ಸ್ಟರ್ಲಿಂಗ್ ನ ವಿನಿಮಯ ದರ ಏನು"}
+{"id": "281", "half": "look", "lang": "ml", "kind": "news_query", "q": "ഡോളർ മുതൽ പൗണ്ട് സ്റ്റെർലിങ്ങ് വരെയുള്ള വിനിമയ നിരക്ക് എന്താണ്"}
+{"id": "281", "half": "look", "lang": "ta", "kind": "news_query", "q": "ஸ்டெர்லிங் பவுண்டுக்கு டாலர் ன் மாற்று விகிதம் என்ன"}
+{"id": "281", "half": "look", "lang": "ur", "kind": "news_query", "q": "پاکستانی روپے اور سعودی ریال میں زر مبادلہ کی شرح کیا ہے"}
+{"id": "8245", "half": "look", "lang": "en", "kind": "calendar_set", "q": "i would need to be notified of church services on sundays at eleven am"}
+{"id": "8245", "half": "look", "lang": "hi", "kind": "calendar_set", "q": "मुझे रविवार को सुबह ग्यारह बजे चर्च सेवाओं के बारे में सूचित करने की आवश्यकता होगी"}
+{"id": "8245", "half": "look", "lang": "bn", "kind": "calendar_set", "q": "আমাকে রবিবার সকাল এগারোটায় গির্জার পরিষেবার বিষয়ে অবহিত করতে হবে"}
+{"id": "8245", "half": "look", "lang": "te", "kind": "calendar_set", "q": "ఆదివారం ఉదయం పదకొండు ఏ. ఎం. కు చర్చి సేవల గురించి నాకు తెలియజేయాలి"}
+{"id": "8245", "half": "look", "lang": "kn", "kind": "calendar_set", "q": "ಭಾನುವಾರದಂದು ಬೆಳಿಗ್ಗೆ ಹನ್ನೊಂದು ಗಂಟೆಗೆ ಚರ್ಚ್ ಸೇವೆಗಳ ಬಗ್ಗೆ ನನಗೆ ತಿಳಿಸಬೇಕಾಗಿದೆ"}
+{"id": "8245", "half": "look", "lang": "ml", "kind": "calendar_set", "q": "ഞായറാഴ്ചകളിൽ പതിനൊന്നിന് പള്ളിയിലെ ശുശ്രൂഷകളെക്കുറിച്ച് എനിക്ക് അറിയിപ്പ് ലഭിക്കേണ്ടതുണ്ട്"}
+{"id": "8245", "half": "look", "lang": "ta", "kind": "calendar_set", "q": "ஞாயிற்றுக்கிழமை முற்பகல் பதினொரு மணிக்கு தேவாலய ஆராதனைகள் பற்றி எனக்கு அறிவிக்க வேண்டும்"}
+{"id": "8245", "half": "look", "lang": "ur", "kind": "calendar_set", "q": "ہر اتوار گیارہ a. m. گرجا گھر کی خدمات کے لیے مجھے مطلع ہونے کی ضرورت ہے"}
+{"id": "2610", "half": "look", "lang": "en", "kind": "takeaway_query", "q": "i've canceled the order placed at mcd did it go through"}
+{"id": "2610", "half": "look", "lang": "hi", "kind": "takeaway_query", "q": "मैंने देवा भोजनालय पर दिए गए ऑर्डर को रद्द कर दिया है क्या यह पूरा हुआ"}
+{"id": "2610", "half": "look", "lang": "bn", "kind": "takeaway_query", "q": "আমি ফুড পাণ্ডার দেওয়া অর্ডারটি বাতিল করে দিয়েছি কি না"}
+{"id": "2610", "half": "look", "lang": "te", "kind": "takeaway_query", "q": "నేను మెక్ డొనాల్డ్స్ కి పెట్టిన ఆర్డర్ కెన్సెల్ చేశాను అది వెళ్ళిందా"}
+{"id": "2610", "half": "look", "lang": "kn", "kind": "takeaway_query", "q": "ಬಿ ಸಿ ನಲ್ಲಿ ಇರಿಸಲಾದ ಆದೇಶವನ್ನು ನಾನು ರದ್ದುಗೊಳಿಸಿದ್ದೇನೆ ಅದು ಜಾರಿಯಲ್ಲಿದೆಯೇ"}
+{"id": "2610", "half": "look", "lang": "ml", "kind": "takeaway_query", "q": "മക്ഡൊണാൾഡ്സിൽ നൽകിയ ഓർഡർ ഞാൻ റദ്ദാക്കി അത് നടന്നോ"}
+{"id": "2610", "half": "look", "lang": "ta", "kind": "takeaway_query", "q": "ஸ்விக்கி இல் போடப்பட்ட ஆர்டரை நான் ரத்து செய்துவிட்டேன் அது நிறைவேறியதா"}
+{"id": "2610", "half": "look", "lang": "ur", "kind": "takeaway_query", "q": "میں نے کے ایف سی پر دیا گیا آرڈر منسوخ کر دیا ہے کیا یہ گزر گیا تھا"}
+{"id": "7686", "half": "look", "lang": "en", "kind": "calendar_set", "q": "include mike and jack to festival calendar"}
+{"id": "7686", "half": "look", "lang": "hi", "kind": "calendar_set", "q": "त्योहार कैलेंडर में हरीश और कमल शामिल करें"}
+{"id": "7686", "half": "look", "lang": "bn", "kind": "calendar_set", "q": "উত্সব ক্যালেন্ডারে মঈন আলী এবং শুভমান রহমান অন্তর্ভুক্ত করুন"}
+{"id": "7686", "half": "look", "lang": "te", "kind": "calendar_set", "q": "పండుగ క్యాలెండర్‌లో మోను మరియు సోను లను చేర్చండి"}
+{"id": "7686", "half": "look", "lang": "kn", "kind": "calendar_set", "q": "ಹಬ್ಬ ಕ್ಯಾಲೆಂಡರ್‌ಗೆ ಯೋಹಾನ್ ಮತ್ತು ಸಿದ್ರಾಮೇಶ್ ಅನ್ನು ಸೇರಿಸಿ"}
+{"id": "7686", "half": "look", "lang": "ml", "kind": "calendar_set", "q": "ഉത്സവ കലണ്ടറിൽ സൂരജിനെയും ശ്യാമിനെയും ഉൾപ്പെടുത്തുക"}
+{"id": "7686", "half": "look", "lang": "ta", "kind": "calendar_set", "q": "திருவிழா காலண்டரில் மைக் மற்றும் ஜாக் ஆகியவை அடங்கும்"}
+{"id": "7686", "half": "look", "lang": "ur", "kind": "calendar_set", "q": "میکائیل اور جابر کو کیلنڈری تہوار میں شامل کر دو"}
+{"id": "12724", "half": "look", "lang": "en", "kind": "transport_ticket", "q": "find me a train ticket to boston"}
+{"id": "12724", "half": "look", "lang": "hi", "kind": "transport_ticket", "q": "मेरे लिए दिल्ली के लिए रेल टिकट ढूँढो"}
+{"id": "12724", "half": "look", "lang": "bn", "kind": "transport_ticket", "q": "আমার জন্য ফেনীর রেলগাড়ীর টিকিট খুঁজুন"}
+{"id": "12724", "half": "look", "lang": "te", "kind": "transport_ticket", "q": "హైదరాబాద్ వెళ్లడానికి రైలు టిక్కెట్ వెతుకు"}
+{"id": "12724", "half": "look", "lang": "kn", "kind": "transport_ticket", "q": "ಕರ್ನಾಟಕಕ್ಕೆ ಹೋಗಲು ನನಗೆ ರೈಲು ಟಿಕೆಟ್ ಹುಡುಕಿ"}
+{"id": "12724", "half": "look", "lang": "ml", "kind": "transport_ticket", "q": "എനിക്ക് വേണ്ടി തിരുവനന്തപുരത്തേക്കുള്ള ഒരു തീവണ്ടി ടിക്കറ്റ് കണ്ടെത്തൂ"}
+{"id": "12724", "half": "look", "lang": "ta", "kind": "transport_ticket", "q": "சென்னை தொடர் வண்டி பயணச்சீட்டு எங்கே"}
+{"id": "12724", "half": "look", "lang": "ur", "kind": "transport_ticket", "q": "میرے لئے کراچی کے لئے ریل گاڑی کی ایک ٹکٹ تلاش کرو"}
+{"id": "10078", "half": "look", "lang": "en", "kind": "cooking_recipe", "q": "what should i cook for supper"}
+{"id": "10078", "half": "look", "lang": "hi", "kind": "cooking_recipe", "q": "मुझे रात के खाने के लिए क्या पकाना चाहिए"}
+{"id": "10078", "half": "look", "lang": "bn", "kind": "cooking_recipe", "q": "আমার রাতের খাবারের জন্য কি রান্না করা উচিত"}
+{"id": "10078", "half": "look", "lang": "te", "kind": "cooking_recipe", "q": "మధ్యాహ్నము భోజనము కి ఏమి వండాలి"}
+{"id": "10078", "half": "look", "lang": "kn", "kind": "cooking_recipe", "q": "ನಾನು ಸಪ್ಪರ್ ಏನು ಬೇಯಿಸಬೇಕು"}
+{"id": "10078", "half": "look", "lang": "ml", "kind": "cooking_recipe", "q": "അത്താഴത്തിന് ഞാൻ എന്താണ് പാചകം ചെയ്യേണ്ടത്"}
+{"id": "10078", "half": "look", "lang": "ta", "kind": "cooking_recipe", "q": "இரவு உணவிற்கு நான் என்ன சமைக்க வேண்டும்"}
+{"id": "10078", "half": "look", "lang": "ur", "kind": "cooking_recipe", "q": "مجھے رات کے کھانے کے لیے کیا پکانا چاہیے"}
+{"id": "8430", "half": "look", "lang": "en", "kind": "calendar_remove", "q": "cancel all my appointments"}
+{"id": "8430", "half": "look", "lang": "hi", "kind": "calendar_remove", "q": "मेरी सभी नियुक्तियों को रद्द करें"}
+{"id": "8430", "half": "look", "lang": "bn", "kind": "calendar_remove", "q": "আমার সমস্ত অ্যাপয়েন্টমেন্ট বাতিল করুন"}
+{"id": "8430", "half": "look", "lang": "te", "kind": "calendar_remove", "q": "నా నియామకములు అన్నింటినీ రద్దు చేయండి"}
+{"id": "8430", "half": "look", "lang": "kn", "kind": "calendar_remove", "q": "ನನ್ನ ಎಲ್ಲಾ ಅಪ್ಪೋಯಿಂಟ್ಮೆಂಟ್ಸ್ ರದ್ದುಮಾಡಿ"}
+{"id": "8430", "half": "look", "lang": "ml", "kind": "calendar_remove", "q": "എൻ്റെ എല്ലാ അപ്പോയിൻമെൻ്റുകളും റദ്ദാക്കുക"}
+{"id": "8430", "half": "look", "lang": "ta", "kind": "calendar_remove", "q": "எனது அனைத்து சந்திப்புகளையும் ரத்து செய்"}
+{"id": "8430", "half": "look", "lang": "ur", "kind": "calendar_remove", "q": "میری تمام اپائنٹمنٹس منسوخ کر دیں"}
+{"id": "10308", "half": "look", "lang": "en", "kind": "play_game", "q": "play ping pong"}
+{"id": "10308", "half": "look", "lang": "hi", "kind": "play_game", "q": "पिंग पांग खेलो"}
+{"id": "10308", "half": "look", "lang": "bn", "kind": "play_game", "q": "পিং পং চালান"}
+{"id": "10308", "half": "look", "lang": "te", "kind": "play_game", "q": "టేబల్ టెన్నిస్ ఆడండి"}
+{"id": "10308", "half": "look", "lang": "kn", "kind": "play_game", "q": "ಪಿಂಗ್ ಪಾಂಗ್ ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "10308", "half": "look", "lang": "ml", "kind": "play_game", "q": "പിങ്ങ് പോങ്ങ് കളിക്കാം"}
+{"id": "10308", "half": "look", "lang": "ta", "kind": "play_game", "q": "பிங் பாங் விளையாடு"}
+{"id": "10308", "half": "look", "lang": "ur", "kind": "play_game", "q": "پنگ پونگ چلائیں"}
+{"id": "4992", "half": "look", "lang": "en", "kind": "iot_wemo_off", "q": "turn off sockets"}
+{"id": "4992", "half": "look", "lang": "hi", "kind": "iot_wemo_off", "q": "सॉकेट्स को बंद कर दो"}
+{"id": "4992", "half": "look", "lang": "bn", "kind": "iot_wemo_off", "q": "সকেট বন্ধ করুন"}
+{"id": "4992", "half": "look", "lang": "te", "kind": "iot_wemo_off", "q": "సాకెట్లు ఆఫ్ చేయండి"}
+{"id": "4992", "half": "look", "lang": "kn", "kind": "iot_wemo_off", "q": "ಸಾಕೆಟ್ಗಳನ್ನು ಟರ್ನ್ ಆಫ್ ಮಾಡಿ"}
+{"id": "4992", "half": "look", "lang": "ml", "kind": "iot_wemo_off", "q": "സോക്കറ്റുകൾ ഓഫ് ചെയ്യുക"}
+{"id": "4992", "half": "look", "lang": "ta", "kind": "iot_wemo_off", "q": "சாக்கெட்டுகளை அணைக்கவும்"}
+{"id": "4992", "half": "look", "lang": "ur", "kind": "iot_wemo_off", "q": "ساکٹ بند کریں"}
+{"id": "2035", "half": "look", "lang": "en", "kind": "takeaway_query", "q": "olly where is my food"}
+{"id": "2035", "half": "look", "lang": "hi", "kind": "takeaway_query", "q": "olly मेरा खाना कहाँ है"}
+{"id": "2035", "half": "look", "lang": "bn", "kind": "takeaway_query", "q": "অলি আমার খাবার কোথায়"}
+{"id": "2035", "half": "look", "lang": "te", "kind": "takeaway_query", "q": "ఓలి నా ఆహారము ఎక్కడ"}
+{"id": "2035", "half": "look", "lang": "kn", "kind": "takeaway_query", "q": "ಓಲಿ ನನ್ನ ಆಹಾರ ಎಲ್ಲಿದೆ"}
+{"id": "2035", "half": "look", "lang": "ml", "kind": "takeaway_query", "q": "ഓളി എൻ്റെ ഭക്ഷണം എവിടെ"}
+{"id": "2035", "half": "look", "lang": "ta", "kind": "takeaway_query", "q": "ஓலி என் உணவு எங்கே"}
+{"id": "2035", "half": "look", "lang": "ur", "kind": "takeaway_query", "q": "علی میرا کھانا کہاں ہے"}
+{"id": "11796", "half": "look", "lang": "en", "kind": "recommendation_locations", "q": "which bar has the most affordable drinks near sixth street"}
+{"id": "11796", "half": "look", "lang": "hi", "kind": "recommendation_locations", "q": "छठी गली के पास किस बार में सबसे किफ़ायती पेय हैं"}
+{"id": "11796", "half": "look", "lang": "bn", "kind": "recommendation_locations", "q": "ঋষিকেশ দাশ রোডের কাছে কোন বারে সবচেয়ে সাশ্রয়ী মূল্যের পানীয় রয়েছে"}
+{"id": "11796", "half": "look", "lang": "te", "kind": "recommendation_locations", "q": "ఏ బార్ ఆరవ వీధి కి సమీపంలో అత్యంత సరసమైన పానీయాలను కలిగి ఉంది"}
+{"id": "11796", "half": "look", "lang": "kn", "kind": "recommendation_locations", "q": "ಆರನೇ ಬೀದಿಯ ಬಳಿ ಯಾವ ಬಾರ್ ಅತ್ಯಂತ ಒಳ್ಳೆ ಪಾನೀಯಗಳನ್ನು ಹೊಂದಿದೆ"}
+{"id": "11796", "half": "look", "lang": "ml", "kind": "recommendation_locations", "q": "മിഠായി തെരുവിന് സമീപം ഏറ്റവും താങ്ങാവുന്ന വിലയ്ക്ക് പാനീയങ്ങൾ ലഭിക്കുന്ന ബാർ ഏതാണ്"}
+{"id": "11796", "half": "look", "lang": "ta", "kind": "recommendation_locations", "q": "ஆறாவது தெருவுக்கு அருகில் எந்த பட்டியில் மிகவும் மலிவு பானங்கள் உள்ளன"}
+{"id": "11796", "half": "look", "lang": "ur", "kind": "recommendation_locations", "q": "چھٹی گلی کے کس بار میں سب سے زیادہ سستے مشروب ہیں"}
+{"id": "5401", "half": "look", "lang": "en", "kind": "play_music", "q": "music"}
+{"id": "5401", "half": "look", "lang": "hi", "kind": "play_music", "q": "संगीत"}
+{"id": "5401", "half": "look", "lang": "bn", "kind": "play_music", "q": "গান"}
+{"id": "5401", "half": "look", "lang": "te", "kind": "play_music", "q": "మ్యూజిక్"}
+{"id": "5401", "half": "look", "lang": "kn", "kind": "play_music", "q": "ಸಂಗೀತ"}
+{"id": "5401", "half": "look", "lang": "ml", "kind": "play_music", "q": "പാട്ട്"}
+{"id": "5401", "half": "look", "lang": "ta", "kind": "play_music", "q": "இசை"}
+{"id": "5401", "half": "look", "lang": "ur", "kind": "play_music", "q": "موسیقی"}
+{"id": "7194", "half": "look", "lang": "en", "kind": "calendar_set", "q": "i am having a meeting on tomorrow set it"}
+{"id": "7194", "half": "look", "lang": "hi", "kind": "calendar_set", "q": "मैं कल एक बैठक कर रहा हूँ इसे सेट करें"}
+{"id": "7194", "half": "look", "lang": "bn", "kind": "calendar_set", "q": "আমি আগামীকাল একটি মিটিং করছি এটা সেট"}
+{"id": "7194", "half": "look", "lang": "te", "kind": "calendar_set", "q": "నేను రేపు సమావేశాన్ని ఏర్పాటు చేస్తున్నాను"}
+{"id": "7194", "half": "look", "lang": "kn", "kind": "calendar_set", "q": "ನಾನು ನಾಳೆ ಸಭೆ ನಡೆಸುತ್ತಿದ್ದೇನೆ ಅದನ್ನು ಹೊಂದಿಸಿ"}
+{"id": "7194", "half": "look", "lang": "ml", "kind": "calendar_set", "q": "ഞാൻ നാളെ ഒരു യോഗം നടത്തുന്നുണ്ട് അത് സെറ്റ് ചെയ്യുക"}
+{"id": "7194", "half": "look", "lang": "ta", "kind": "calendar_set", "q": "நான் நாளை ஒரு சந்திப்பை வைக்கிறேன்"}
+{"id": "7194", "half": "look", "lang": "ur", "kind": "calendar_set", "q": "کل میری میٹنگ ہے اسے سیٹ کر دو"}
+{"id": "6819", "half": "look", "lang": "en", "kind": "calendar_set", "q": "olly there's a good band playing tonight at nine at jazz bar i want to go"}
+{"id": "6819", "half": "look", "lang": "hi", "kind": "calendar_set", "q": "olly वहाँ एक अच्छा बैंड बज रहा है जो आज रात नौ बजे सागर रत्ना में मैं जाना चाहता हूँ"}
+{"id": "6819", "half": "look", "lang": "bn", "kind": "calendar_set", "q": "অলি আজ রাত নয়টায় নিউ মার্কেট একটা ভালো ব্যান্ড বাজছে আমি যেতে চাই"}
+{"id": "6819", "half": "look", "lang": "te", "kind": "calendar_set", "q": "ఒల్లీ జాజ్ బార్‌లో ఈ రాత్రి తొమ్మిదికి మంచి బ్యాండ్ ప్లే అవుతోంది"}
+{"id": "6819", "half": "look", "lang": "kn", "kind": "calendar_set", "q": "ಓಲಿ ನಾನು ಹೋಗಬೇಕೆಂದಿರುವ ಕೋಲಾರ ನಲ್ಲಿ ಇಂದು ರಾತ್ರಿ ಒಂಬತ್ತಕ್ಕೆ ಉತ್ತಮ ಬ್ಯಾಂಡ್ ನುಡಿಸುತ್ತಿದೆ"}
+{"id": "6819", "half": "look", "lang": "ml", "kind": "calendar_set", "q": "olly ഞാൻ പോകാൻ ആഗ്രഹിക്കുന്ന ജാസ് ബാറിൽ ഇന്ന് രാത്രി ഒമ്പത് മണിക്ക് ഒരു നല്ല ബാൻഡ് വാദനം നടക്കുന്നു"}
+{"id": "6819", "half": "look", "lang": "ta", "kind": "calendar_set", "q": "ஒல்லி ஈஷாவில் இன்று இரவு ஒன்பது மணிக்கு ஒரு நல்ல இசைக்குழு விளையாடுகிறது நான் செல்ல விரும்புகிறேன்"}
+{"id": "6819", "half": "look", "lang": "ur", "kind": "calendar_set", "q": "علی یہاں نو بجے آج رات جاز بار میں اچھا بینڈ بجانا ہے میں جانا چاہوں گا"}
+{"id": "4550", "half": "look", "lang": "en", "kind": "music_likeness", "q": "hey olly i like music by sigur ros"}
+{"id": "4550", "half": "look", "lang": "hi", "kind": "music_likeness", "q": "हे olly मुझे जुबिन नौटियाल का दिल लौट दो संगीत पसंद है"}
+{"id": "4550", "half": "look", "lang": "bn", "kind": "music_likeness", "q": "আরে অলি আমি আর্টসেল এর সঙ্গীত পছন্দ করি"}
+{"id": "4550", "half": "look", "lang": "te", "kind": "music_likeness", "q": "హే ఒల్లీ నాకు సిగుర్ రోస్ సంగీతం అంటే ఇష్టం"}
+{"id": "4550", "half": "look", "lang": "kn", "kind": "music_likeness", "q": "ಹೇ olly ನಾನು ಸಿಗೂರ್ ರೋಸ್ ಅವರ ಮ್ಯೂಸಿಕ್ ವನ್ನು ಇಷ್ಟಪಡುತ್ತೇನೆ"}
+{"id": "4550", "half": "look", "lang": "ml", "kind": "music_likeness", "q": "ഹേയ് ഒല്ലി എനിക്ക് യേശുദാസിൻ്റെ പാട്ട് ഇഷ്ടമാണ്"}
+{"id": "4550", "half": "look", "lang": "ta", "kind": "music_likeness", "q": "ஏய் olly எனக்கு ஏ. ஆர். ரஹ்மான் பாடிய சந்தோஷம் சந்தோஷம் வாழ்க்கையில் இசை பிடிக்கும்"}
+{"id": "4550", "half": "look", "lang": "ur", "kind": "music_likeness", "q": "ہے اولی میں گانا پسند کرتا ہوں عاطف اسلم کا"}
+{"id": "197", "half": "look", "lang": "en", "kind": "datetime_query", "q": "what time is it"}
+{"id": "197", "half": "look", "lang": "hi", "kind": "datetime_query", "q": "अभी क्या समय है"}
+{"id": "197", "half": "look", "lang": "bn", "kind": "datetime_query", "q": "ক 'টা বাজে"}
+{"id": "197", "half": "look", "lang": "te", "kind": "datetime_query", "q": "ఇప్పుడు సమయం ఎంత"}
+{"id": "197", "half": "look", "lang": "kn", "kind": "datetime_query", "q": "ಈಗ ಸಮಯ ಎಷ್ಟು"}
+{"id": "197", "half": "look", "lang": "ml", "kind": "datetime_query", "q": "സമയം എത്രയായി"}
+{"id": "197", "half": "look", "lang": "ta", "kind": "datetime_query", "q": "நேரம் என்ன"}
+{"id": "197", "half": "look", "lang": "ur", "kind": "datetime_query", "q": "کیا وقت ہوا ہے"}
+{"id": "8029", "half": "look", "lang": "en", "kind": "calendar_query", "q": "what events are upcoming today"}
+{"id": "8029", "half": "look", "lang": "hi", "kind": "calendar_query", "q": "आज कौन सी योजना होने वाली हैं"}
+{"id": "8029", "half": "look", "lang": "bn", "kind": "calendar_query", "q": "আজকের আসন্ন ইভেন্টগুলি কি কি"}
+{"id": "8029", "half": "look", "lang": "te", "kind": "calendar_query", "q": "ఈరోజు ఏ ఈవెంట్‌లు జరగబోతున్నాయి"}
+{"id": "8029", "half": "look", "lang": "kn", "kind": "calendar_query", "q": "ಇವತ್ತು ಯಾವ ಇವೆಂಟ್ಸ್ ಗಳು ನಡೆಯಲಿವೆ"}
+{"id": "8029", "half": "look", "lang": "ml", "kind": "calendar_query", "q": "എന്തൊകെ പരിപടികള്‍ ആണ് ഇന്ന് ഇനി ഉള്ളത്"}
+{"id": "8029", "half": "look", "lang": "ta", "kind": "calendar_query", "q": "இன்று என்ன நிகழ்வுகள் நடக்கின்றன"}
+{"id": "8029", "half": "look", "lang": "ur", "kind": "calendar_query", "q": "آج آنے والی تقریبات کون سی ہیں"}
+{"id": "2438", "half": "look", "lang": "en", "kind": "news_query", "q": "send tech news"}
+{"id": "2438", "half": "look", "lang": "hi", "kind": "news_query", "q": "तकनीकी समाचार भेजें"}
+{"id": "2438", "half": "look", "lang": "bn", "kind": "news_query", "q": "প্রযুক্তিগত খবর পাঠান"}
+{"id": "2438", "half": "look", "lang": "te", "kind": "news_query", "q": "సాంకేతిక వార్తలు పంపండి"}
+{"id": "2438", "half": "look", "lang": "kn", "kind": "news_query", "q": "ತಾಂತ್ರಿಕ ಸುದ್ದಿಗಳನ್ನು ಕಳುಹಿಸಿ"}
+{"id": "2438", "half": "look", "lang": "ml", "kind": "news_query", "q": "സാങ്കേതിക വാർത്തകൾ അയയ്ക്കുക"}
+{"id": "2438", "half": "look", "lang": "ta", "kind": "news_query", "q": "தொழில்நுட்பம் செய்தி"}
+{"id": "2438", "half": "look", "lang": "ur", "kind": "news_query", "q": "کرونا وائرس کی خبریں بھیجو"}
+{"id": "16151", "half": "look", "lang": "en", "kind": "email_query", "q": "check meeting schedule in todays mail"}
+{"id": "16151", "half": "look", "lang": "hi", "kind": "email_query", "q": "आज के मेल में मीटिंग शेड्यूल चेक करें"}
+{"id": "16151", "half": "look", "lang": "bn", "kind": "email_query", "q": "আজকের মেইলে সভার অনুসূচী চেক করুন"}
+{"id": "16151", "half": "look", "lang": "te", "kind": "email_query", "q": "ఈరోజు సమావేశం యొక్క ప్రణాళికను మెయిల్ లో పరిశీలించు"}
+{"id": "16151", "half": "look", "lang": "kn", "kind": "email_query", "q": "ಇಂದಿನ ಮೇಲ್‌ನಲ್ಲಿ ಸಭೆಯ ವೇಳಾಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ"}
+{"id": "16151", "half": "look", "lang": "ml", "kind": "email_query", "q": "ഇന്നത്തെ മെയിലിൽ മീറ്റിംഗ് ഷെഡ്യൂൾ പരിശോധിക്കുക"}
+{"id": "16151", "half": "look", "lang": "ta", "kind": "email_query", "q": "இன்றைய மின்னஞ்சலில் சந்திப்பு அட்டவணையை சரிபார்க்கவும்"}
+{"id": "16151", "half": "look", "lang": "ur", "kind": "email_query", "q": "آج کی میل میں ملاقات کا شیڈول چیک کریں"}
+{"id": "3829", "half": "look", "lang": "en", "kind": "alarm_remove", "q": "please remove the alarm that is set for weekdays at nine"}
+{"id": "3829", "half": "look", "lang": "hi", "kind": "alarm_remove", "q": "कृपया उस अलार्म को हटा दें जो कार्यदिवसों के लिए नौ बजे सेट किया गया है"}
+{"id": "3829", "half": "look", "lang": "bn", "kind": "alarm_remove", "q": "কর্মদিবসের জন্য নয়টায় সেট করা অ্যালার্মটি সরিয়ে দিন"}
+{"id": "3829", "half": "look", "lang": "te", "kind": "alarm_remove", "q": "దయచేసి వారం రోజుల పాటు తొమ్మిది కి సెట్ చేసిన అలారంని తీసివేయండి"}
+{"id": "3829", "half": "look", "lang": "kn", "kind": "alarm_remove", "q": "ದಯವಿಟ್ಟು ವಾರದ ದಿನಗಳಲ್ಲಿ ಒಂಬತ್ತಕ್ಕೆ ಹೊಂದಿಸಿರುವ ಅಲಾರಾಂ ಅನ್ನು ತೆಗೆದುಹಾಕಿ"}
+{"id": "3829", "half": "look", "lang": "ml", "kind": "alarm_remove", "q": "പ്രവൃത്തിദിവസങ്ങളിൽ ഒമ്പതിന് സജ്ജീകരിച്ചിരിക്കുന്ന അലാറം ദയവായി നീക്കം ചെയ്യുക"}
+{"id": "3829", "half": "look", "lang": "ta", "kind": "alarm_remove", "q": "வார நாட்களில் ஒன்பது மணிக்கு அமைக்கப்பட்டுள்ள அலாரத்தை அகற்றவும்"}
+{"id": "3829", "half": "look", "lang": "ur", "kind": "alarm_remove", "q": "براہ کرم اس الارم کو ہٹا دیں جو ہفتے کے دنوں کے لیے نو بجے سیٹ کیا گیا ہے"}
+{"id": "2816", "half": "look", "lang": "en", "kind": "iot_hue_lightchange", "q": "set the living room lights to fifty percent"}
+{"id": "2816", "half": "look", "lang": "hi", "kind": "iot_hue_lightchange", "q": "बैठक कक्ष में बत्तियाँ पचास प्रतिशत तक करें"}
+{"id": "2816", "half": "look", "lang": "bn", "kind": "iot_hue_lightchange", "q": "বসার ঘরের আলো পঞ্চাশ শতাংশে সেট করুন"}
+{"id": "2816", "half": "look", "lang": "te", "kind": "iot_hue_lightchange", "q": "లివింగ్ రూమ్ లైట్లను యాభై శాతానికి సెట్ చేయండి"}
+{"id": "2816", "half": "look", "lang": "kn", "kind": "iot_hue_lightchange", "q": "ಲಿವಿಂಗ್ ರೂಮ್ ದೀಪಗಳನ್ನು ಐವತ್ತು ಪ್ರತಿಶತಕ್ಕೆ ಹೊಂದಿಸಿ"}
+{"id": "2816", "half": "look", "lang": "ml", "kind": "iot_hue_lightchange", "q": "സ്വീകരണമുറിയിലെ ലൈറ്റുകൾ അമ്പത് ശതമാനത്തിലേയ്ക്ക് സജ്ജമാക്കുക"}
+{"id": "2816", "half": "look", "lang": "ta", "kind": "iot_hue_lightchange", "q": "வாழ்க்கை அறை விளக்குகளை ஐம்பது சதவீதமாக அமைக்கவும்"}
+{"id": "2816", "half": "look", "lang": "ur", "kind": "iot_hue_lightchange", "q": "رہنے کا کمرا کی روشنی کو پچاس فیصد پر سیٹ کریں"}
+{"id": "6485", "half": "look", "lang": "en", "kind": "general_quirky", "q": "what i like today"}
+{"id": "6485", "half": "look", "lang": "hi", "kind": "general_quirky", "q": "मुझे आज क्या पसंद है"}
+{"id": "6485", "half": "look", "lang": "bn", "kind": "general_quirky", "q": "আমি আজ কি পছন্দ করি"}
+{"id": "6485", "half": "look", "lang": "te", "kind": "general_quirky", "q": "ఈరోజు నాకు ఏది ఇష్టం"}
+{"id": "6485", "half": "look", "lang": "kn", "kind": "general_quirky", "q": "ನಾನು ಇವತ್ತು ಏನು ಇಷ್ಟಪಡುತ್ತೇನೆ"}
+{"id": "6485", "half": "look", "lang": "ml", "kind": "general_quirky", "q": "ഇന്ന് ഞാൻ എന്താണ് ഇഷ്ടപ്പെടുന്നത്"}
+{"id": "6485", "half": "look", "lang": "ta", "kind": "general_quirky", "q": "இன்று எனக்கு என்ன பிடிக்கும்"}
+{"id": "6485", "half": "look", "lang": "ur", "kind": "general_quirky", "q": "آج مجھے کیا پسند ہے"}
+{"id": "11306", "half": "look", "lang": "en", "kind": "play_podcasts", "q": "play that podcast i was listening to yesterday"}
+{"id": "11306", "half": "look", "lang": "hi", "kind": "play_podcasts", "q": "वह पॉडकास्ट चलाओ जो मैं listening to yesterday"}
+{"id": "11306", "half": "look", "lang": "bn", "kind": "play_podcasts", "q": "ঐ পডক্যাস্টটি আবার চালাও যেটি আমি গতকাল শুনছিলাম"}
+{"id": "11306", "half": "look", "lang": "te", "kind": "play_podcasts", "q": "నేను నిన్న వింటున్నాను పాడ్‌కాస్ట్ ప్లే చేయి"}
+{"id": "11306", "half": "look", "lang": "kn", "kind": "play_podcasts", "q": "ನಾನು ನಿನ್ನೆ ಕೇಳುತ್ತಿದ್ದ ಪಾಡ್‌ಕ್ಯಾಸ್ಟ್ ಅನ್ನು ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "11306", "half": "look", "lang": "ml", "kind": "play_podcasts", "q": "ഞാൻ ഇന്നലെ കേൾക്കുന്ന പോഡ്‌കാസ്റ്റ് പ്ലേ ചെയ്യൂ"}
+{"id": "11306", "half": "look", "lang": "ta", "kind": "play_podcasts", "q": "நான் நேற்று கேட்ட போட்காஸ்டை விளையாடு"}
+{"id": "11306", "half": "look", "lang": "ur", "kind": "play_podcasts", "q": "وہ پوڈ کاسٹ چلائیں کل کی بات سن رہا ہوں"}
+{"id": "13547", "half": "look", "lang": "en", "kind": "general_quirky", "q": "where was will ferrell seen last night"}
+{"id": "13547", "half": "look", "lang": "hi", "kind": "general_quirky", "q": "अमिताभ बच्चन पिछली रात कहाँ देखा गया था"}
+{"id": "13547", "half": "look", "lang": "bn", "kind": "general_quirky", "q": "জেমস কে গত রাত এ কোথায় দেখা গিয়েছিল"}
+{"id": "13547", "half": "look", "lang": "te", "kind": "general_quirky", "q": "నిన్న రాత్రి బ్రహ్మానందం ఎక్కడ కనిపించాడు"}
+{"id": "13547", "half": "look", "lang": "kn", "kind": "general_quirky", "q": "ನಿನ್ನೆ ರಾತ್ರಿ ಫೆರೆಲ್ ಎಲ್ಲಿ ನೋಡಿದರು"}
+{"id": "13547", "half": "look", "lang": "ml", "kind": "general_quirky", "q": "ഇന്നലെ രാത്രി മോഹൻലാലിനെ എവിടെയാണ് കണ്ടത്"}
+{"id": "13547", "half": "look", "lang": "ta", "kind": "general_quirky", "q": "நேற்று இரவு பார்த்த முத்து குமார் எங்கே"}
+{"id": "13547", "half": "look", "lang": "ur", "kind": "general_quirky", "q": "گزشتہ رات فہد مصطفی کہاں دیکھا گیا"}
+{"id": "8598", "half": "look", "lang": "en", "kind": "calendar_set", "q": "remind me to pick up mark at the airport at six p. m."}
+{"id": "8598", "half": "look", "lang": "hi", "kind": "calendar_set", "q": "मुझे छह पी.एम. पर हवाई अड्डे से राम को लेने के लिए याद दिलाएं"}
+{"id": "8598", "half": "look", "lang": "bn", "kind": "calendar_set", "q": "সন্ধ্যা ছয়টায় মার্ককে বিমানবন্দর থেকে তুলতে মনে করিয়ে দিন"}
+{"id": "8598", "half": "look", "lang": "te", "kind": "calendar_set", "q": "ఆరు పి. ఎం. కు విమానాశ్రయం లో గుర్తును తీయమని నాకు గుర్తు చేయండి"}
+{"id": "8598", "half": "look", "lang": "kn", "kind": "calendar_set", "q": "ಸಂಜೆ ಆರು ಗಂಟೆ ಗೆ ವಿಮಾನ ನಿಲ್ದಾಣ ದಲ್ಲಿ ಗುರುತು ತೆಗೆದುಕೊಳ್ಳಲು ನನಗೆ ನೆನಪಿಸಿ"}
+{"id": "8598", "half": "look", "lang": "ml", "kind": "calendar_set", "q": "ആറ് പി. എം സമയത്ത് വിമാനത്താവളം ത്തില്‍ നിന്ന് മാർക്കിനെ കൂട്ടി കൊണ്ടുവരാൻ ഓർമ്മപ്പെടുത്തുക"}
+{"id": "8598", "half": "look", "lang": "ta", "kind": "calendar_set", "q": "ஆறு பி எம் மணிக்கு மணிக்கு விமான நிலையத்தில் மார்க் எடுக்க நினைவூட்டு"}
+{"id": "8598", "half": "look", "lang": "ur", "kind": "calendar_set", "q": "چھ بجے ہوائی اڈہ سے مقررہ وقت پر شادی کی چیزیں اٹھانی یاد دیلانا وقت پر"}
+{"id": "4998", "half": "look", "lang": "en", "kind": "play_music", "q": "add this song for the next playing song"}
+{"id": "4998", "half": "look", "lang": "hi", "kind": "play_music", "q": "अगले बजने वाले गाने के लिए इस गाने को जोड़ें"}
+{"id": "4998", "half": "look", "lang": "bn", "kind": "play_music", "q": "এই গানটিকে পরের গানে যোগ কর"}
+{"id": "4998", "half": "look", "lang": "te", "kind": "play_music", "q": "తదుపరి ప్లే పాట కోసం ఈ పాటను జోడించండి"}
+{"id": "4998", "half": "look", "lang": "kn", "kind": "play_music", "q": "ಮುಂದಿನ ಪ್ಲೇಯಿಂಗ್ ಹಾಡಿಗೆ ಈ ಹಾಡನ್ನು ಸೇರಿಸಿ"}
+{"id": "4998", "half": "look", "lang": "ml", "kind": "play_music", "q": "ഈ പാട്ട് അടുത്ത പാട്ട് ആയി പ്ലേ ചെയ്യുക"}
+{"id": "4998", "half": "look", "lang": "ta", "kind": "play_music", "q": "அடுத்த பாடும் பாடலாக இந்த பாடலைச் சேர்க்கவும்"}
+{"id": "4998", "half": "look", "lang": "ur", "kind": "play_music", "q": "اگلے گانے میں اس گانے کو شامل کریں"}
+{"id": "2965", "half": "look", "lang": "en", "kind": "iot_hue_lightoff", "q": "turn office lights off"}
+{"id": "2965", "half": "look", "lang": "hi", "kind": "iot_hue_lightoff", "q": "कार्यालय की बत्तियाँ बंद करें"}
+{"id": "2965", "half": "look", "lang": "bn", "kind": "iot_hue_lightoff", "q": "অফিসের আলোগুলি বন্ধ করুন"}
+{"id": "2965", "half": "look", "lang": "te", "kind": "iot_hue_lightoff", "q": "ఆఫీస్ లైట్లు టర్న్ ఆఫ్ చేయి"}
+{"id": "2965", "half": "look", "lang": "kn", "kind": "iot_hue_lightoff", "q": "ಆಫೀಸ್ ಲೈಟ್ಸ್ ಟರ್ನ ಆಫ್ ಮಾಡಿ"}
+{"id": "2965", "half": "look", "lang": "ml", "kind": "iot_hue_lightoff", "q": "ഓഫീസ് ലൈറ്റുകൾ ഓഫ് ആക്കുക"}
+{"id": "2965", "half": "look", "lang": "ta", "kind": "iot_hue_lightoff", "q": "அலுவலக விளக்குகளை அணைக்கவும்"}
+{"id": "2965", "half": "look", "lang": "ur", "kind": "iot_hue_lightoff", "q": "دفتر کی روشنیاں بند کر دیں"}
+{"id": "4957", "half": "look", "lang": "en", "kind": "datetime_query", "q": "what day of the week is the twenty third of this month"}
+{"id": "4957", "half": "look", "lang": "hi", "kind": "datetime_query", "q": "सप्ताह का कौन सा दिन इस महीने का तेईसवां दिन है"}
+{"id": "4957", "half": "look", "lang": "bn", "kind": "datetime_query", "q": "এই মাসের তেইশ তারিখ সপ্তাহের কি বার"}
+{"id": "4957", "half": "look", "lang": "te", "kind": "datetime_query", "q": "ఈ నెల ఇరవై మూడు వారములో ఏ రోజు అవుతుంది"}
+{"id": "4957", "half": "look", "lang": "kn", "kind": "datetime_query", "q": "ಈ ತಿಂಗಳ ಇಪ್ಪತ್ತಮೂರನೇ ವಾರದ ಯಾವ ದಿನ"}
+{"id": "4957", "half": "look", "lang": "ml", "kind": "datetime_query", "q": "ആഴ്ചയിലെ ഏത് ദിവസമാണ് ഈ മാസം ഇരുപത്തിമൂന്നാം തീയതി"}
+{"id": "4957", "half": "look", "lang": "ta", "kind": "datetime_query", "q": "வாரத்தின் எந்த நாள் இந்த மாத இருபத்தி மூன்றாம் தேதி"}
+{"id": "4957", "half": "look", "lang": "ur", "kind": "datetime_query", "q": "اس مہینے کی تیئس کو ہفتے کا کون سا دن ہے"}
+{"id": "3205", "half": "look", "lang": "en", "kind": "play_music", "q": "play poker face by lady gaga"}
+{"id": "3205", "half": "look", "lang": "hi", "kind": "play_music", "q": "नेहा कक्कड़ का मिले हो तुम चालू करो"}
+{"id": "3205", "half": "look", "lang": "bn", "kind": "play_music", "q": "পোকার ফেস লেডি গাগা"}
+{"id": "3205", "half": "look", "lang": "te", "kind": "play_music", "q": "హరి ప్రియ ఇష్టం ప్లే చేయి"}
+{"id": "3205", "half": "look", "lang": "kn", "kind": "play_music", "q": "ಅರ್ಮಾನ್ ಮಲ್ಲಿಕ್ ಅವರಿಂದ ನೀನಾದೆ ನಾ ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "3205", "half": "look", "lang": "ml", "kind": "play_music", "q": "ജോസഫ് ഇലെ ഉയിരിന്‍ നാഥനെ പ്ലേ ചെയ്യുക"}
+{"id": "3205", "half": "look", "lang": "ta", "kind": "play_music", "q": "தள்ளி போகாதே ஏ ர் ரஹ்மான்"}
+{"id": "3205", "half": "look", "lang": "ur", "kind": "play_music", "q": "عاطف اسلم کا محبتیں چلائیں"}
+{"id": "16471", "half": "look", "lang": "en", "kind": "email_query", "q": "check emails from john"}
+{"id": "16471", "half": "look", "lang": "hi", "kind": "email_query", "q": "जॉन से ईमेल जांचें"}
+{"id": "16471", "half": "look", "lang": "bn", "kind": "email_query", "q": "জনির ইমেইল চেক করুন"}
+{"id": "16471", "half": "look", "lang": "te", "kind": "email_query", "q": "జానీ నుండి ఈమెయిల్స్ వెతుకు"}
+{"id": "16471", "half": "look", "lang": "kn", "kind": "email_query", "q": "ಸಾಯಿನಿಂದ ಇಮೇಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"}
+{"id": "16471", "half": "look", "lang": "ml", "kind": "email_query", "q": "ശശിയിൽ നിന്നുള്ള ഇമെയിലുകൾ പരിശോധിക്കുക"}
+{"id": "16471", "half": "look", "lang": "ta", "kind": "email_query", "q": "ஜானின் மின்னஞ்சல்களை சரிபார்க்கவும்"}
+{"id": "16471", "half": "look", "lang": "ur", "kind": "email_query", "q": "نعیم کی طرف سے الیکٹرانک میل چیک کریں"}
+{"id": "7224", "half": "look", "lang": "en", "kind": "calendar_query", "q": "where is the venue in which the marriage of tom is going to take place"}
+{"id": "7224", "half": "look", "lang": "hi", "kind": "calendar_query", "q": "वह जगह कहां है जहां टॉम की शादी होने वाली है"}
+{"id": "7224", "half": "look", "lang": "bn", "kind": "calendar_query", "q": "কোথায় যে ভেন্যুতে টমের বিয়ে হতে চলেছে"}
+{"id": "7224", "half": "look", "lang": "te", "kind": "calendar_query", "q": "టామ్ వివాహం జరిగే వేదిక ఎక్కడ ఉంది"}
+{"id": "7224", "half": "look", "lang": "kn", "kind": "calendar_query", "q": "ಟಾಮ್ ಮದುವೆ ನಡೆಯುವ ಸ್ಥಳ ಎಲ್ಲಿದೆ"}
+{"id": "7224", "half": "look", "lang": "ml", "kind": "calendar_query", "q": "ടോമിന്റെ വിവാഹം നടക്കുന്ന വേദി എവിടെയാണ്"}
+{"id": "7224", "half": "look", "lang": "ta", "kind": "calendar_query", "q": "டாமின் திருமணம் நடைபெறும் இடம் எங்கே"}
+{"id": "7224", "half": "look", "lang": "ur", "kind": "calendar_query", "q": "وہ مقام کہاں ہے جہاں طاہر کی شادی منعقد ہونے والی ہے"}
+{"id": "13927", "half": "look", "lang": "en", "kind": "qa_factoid", "q": "how much is lebron james worth"}
+{"id": "13927", "half": "look", "lang": "hi", "kind": "qa_factoid", "q": "लेब्रोन जेम्स की कीमत कितनी है"}
+{"id": "13927", "half": "look", "lang": "bn", "kind": "qa_factoid", "q": "আলী আজগরের মূল্য কত"}
+{"id": "13927", "half": "look", "lang": "te", "kind": "qa_factoid", "q": "లతా మంగేష్కర్ విలువ ఎంత"}
+{"id": "13927", "half": "look", "lang": "kn", "kind": "qa_factoid", "q": "ರಾಮು ಎಷ್ಟು ಮೌಲ್ಯಯುತವಾಗಿದೆ"}
+{"id": "13927", "half": "look", "lang": "ml", "kind": "qa_factoid", "q": "സച്ചിൻ ടെൻഡുൽക്കറിന്റെ വില എത്രയാണ്"}
+{"id": "13927", "half": "look", "lang": "ta", "kind": "qa_factoid", "q": "விஜய் மல்லையா"}
+{"id": "13927", "half": "look", "lang": "ur", "kind": "qa_factoid", "q": "شاہد آفریدی کی قیمت کتنی ہے"}
+{"id": "7569", "half": "look", "lang": "en", "kind": "calendar_query", "q": "plan for tomorrow"}
+{"id": "7569", "half": "look", "lang": "hi", "kind": "calendar_query", "q": "कल के लिए योजना"}
+{"id": "7569", "half": "look", "lang": "bn", "kind": "calendar_query", "q": "আগামীকালের জন্য পরিকল্পনা"}
+{"id": "7569", "half": "look", "lang": "te", "kind": "calendar_query", "q": "రేపటి కోసం ప్లాన్ చేయండి"}
+{"id": "7569", "half": "look", "lang": "kn", "kind": "calendar_query", "q": "ನಾಳೆಯ ಯೋಜನೆ"}
+{"id": "7569", "half": "look", "lang": "ml", "kind": "calendar_query", "q": "നാളത്തേക്കുള്ള പദ്ധതി"}
+{"id": "7569", "half": "look", "lang": "ta", "kind": "calendar_query", "q": "நாளை திட்டமிடுங்கள்"}
+{"id": "7569", "half": "look", "lang": "ur", "kind": "calendar_query", "q": "کل کے لئے منصوبہ بنائیں"}
+{"id": "428", "half": "look", "lang": "en", "kind": "iot_hue_lightoff", "q": "turn off the bathroom lights"}
+{"id": "428", "half": "look", "lang": "hi", "kind": "iot_hue_lightoff", "q": "स्नानघर की लाइट बंद करें"}
+{"id": "428", "half": "look", "lang": "bn", "kind": "iot_hue_lightoff", "q": "বেডরুমের আলো বন্ধ করুন"}
+{"id": "428", "half": "look", "lang": "te", "kind": "iot_hue_lightoff", "q": "బాత్రూమ్ లైట్లు ఆఫ్ చేయండి"}
+{"id": "428", "half": "look", "lang": "kn", "kind": "iot_hue_lightoff", "q": "ಬಾತ್ರೂಮ್ ದೀಪ ಗಳನ್ನು ಆಫ್ ಮಾಡಿ"}
+{"id": "428", "half": "look", "lang": "ml", "kind": "iot_hue_lightoff", "q": "കുളിമുറിയിലെ ലൈറ്റുകൾ ഓഫ് ആക്കുക"}
+{"id": "428", "half": "look", "lang": "ta", "kind": "iot_hue_lightoff", "q": "குளியலறையில் விளக்குகளை அணைக்கவும்"}
+{"id": "428", "half": "look", "lang": "ur", "kind": "iot_hue_lightoff", "q": "باتھ روم کی روشنی بند کرو"}
+{"id": "999", "half": "look", "lang": "en", "kind": "iot_hue_lightoff", "q": "could you turn the light off"}
+{"id": "999", "half": "look", "lang": "hi", "kind": "iot_hue_lightoff", "q": "क्या आप बत्तियाँ बंद कर सकते हैं"}
+{"id": "999", "half": "look", "lang": "bn", "kind": "iot_hue_lightoff", "q": "আপনি আলো বন্ধ করুন"}
+{"id": "999", "half": "look", "lang": "te", "kind": "iot_hue_lightoff", "q": "మీరు లైట్ ఆఫ్ చేయగలరా"}
+{"id": "999", "half": "look", "lang": "kn", "kind": "iot_hue_lightoff", "q": "ನೀವು ಬೆಳಕನ್ನು ಆಫ್ ಮಾಡಬಹುದೇ"}
+{"id": "999", "half": "look", "lang": "ml", "kind": "iot_hue_lightoff", "q": "വെളിച്ചം ഓഫ് ആക്കുക"}
+{"id": "999", "half": "look", "lang": "ta", "kind": "iot_hue_lightoff", "q": "விளக்கை அணைக்க முடியுமா"}
+{"id": "999", "half": "look", "lang": "ur", "kind": "iot_hue_lightoff", "q": "کیا آپ بتی بند کر سکتے ہیں"}
+{"id": "10756", "half": "look", "lang": "en", "kind": "lists_remove", "q": "clear out the shopping list"}
+{"id": "10756", "half": "look", "lang": "hi", "kind": "lists_remove", "q": "ख़रीदारी की सूची साफ़ करें"}
+{"id": "10756", "half": "look", "lang": "bn", "kind": "lists_remove", "q": "কেনাকাটার তালিকা পরিষ্কার করুন"}
+{"id": "10756", "half": "look", "lang": "te", "kind": "lists_remove", "q": "షాపింగ్ జాబితాను క్లియర్ చేయి"}
+{"id": "10756", "half": "look", "lang": "kn", "kind": "lists_remove", "q": "ಶಾಪಿಂಗ್ ಪಟ್ಟಿಯನ್ನು ತೆರವುಗೊಳಿಸಿ"}
+{"id": "10756", "half": "look", "lang": "ml", "kind": "lists_remove", "q": "ഷോപ്പിങ് പട്ടിക ഒഴിവാക്കുക"}
+{"id": "10756", "half": "look", "lang": "ta", "kind": "lists_remove", "q": "ஷாப்பிங் பட்டியலை அழிக்கவும்"}
+{"id": "10756", "half": "look", "lang": "ur", "kind": "lists_remove", "q": "خریداری کی فہرست کو صاف کریں"}
+{"id": "14382", "half": "look", "lang": "en", "kind": "qa_factoid", "q": "how big is the empire state building"}
+{"id": "14382", "half": "look", "lang": "hi", "kind": "qa_factoid", "q": "एम्पायर स्टेट बिल्डिंग कितनी बड़ी है"}
+{"id": "14382", "half": "look", "lang": "bn", "kind": "qa_factoid", "q": "এম্পায়ার স্টেট বিল্ডিং কত বড়"}
+{"id": "14382", "half": "look", "lang": "te", "kind": "qa_factoid", "q": "పలైస్ రాయల్ భవనం ఎంత పెద్దది"}
+{"id": "14382", "half": "look", "lang": "kn", "kind": "qa_factoid", "q": "ಎಂಪೈರ್ ಸ್ಟೇಟ್ ಕಟ್ಟಡ ಎಷ್ಟು ದೊಡ್ಡದಾಗಿದೆ"}
+{"id": "14382", "half": "look", "lang": "ml", "kind": "qa_factoid", "q": "എംപയർ സ്റ്റേറ്റ് കെട്ടിടം എത്ര വലുതാണ്"}
+{"id": "14382", "half": "look", "lang": "ta", "kind": "qa_factoid", "q": "பேரரசு கட்டிடம் எவ்வளவு பெரியது"}
+{"id": "14382", "half": "look", "lang": "ur", "kind": "qa_factoid", "q": "ایمپائر سٹیٹ بلڈنگ کتنی اونچی ہے"}
+{"id": "15862", "half": "look", "lang": "en", "kind": "email_query", "q": "check email for received from mom"}
+{"id": "15862", "half": "look", "lang": "hi", "kind": "email_query", "q": "माँ से प्राप्त हुए ईमेल को चेक करो"}
+{"id": "15862", "half": "look", "lang": "bn", "kind": "email_query", "q": "মায়ের কাছ থেকে প্রাপ্ত ইমেইল চেক করুন"}
+{"id": "15862", "half": "look", "lang": "te", "kind": "email_query", "q": "అమ్మ నుంచి వచ్చిన email కోసం చెక్ చెయ్యి"}
+{"id": "15862", "half": "look", "lang": "kn", "kind": "email_query", "q": "ತಾಯಿಯಿಂದ ಸ್ವೀಕರಿಸಿದ ಇಮೇಲ್ ಅನ್ನು ಪರಿಶೀಲಿಸಿ"}
+{"id": "15862", "half": "look", "lang": "ml", "kind": "email_query", "q": "അമ്മയിൽ നിന്ന് ലഭിച്ച ഇമെയിൽ പരിശോധിക്കുക"}
+{"id": "15862", "half": "look", "lang": "ta", "kind": "email_query", "q": "அம்மாவிடமிருந்து பெறப்பட்ட மின்னஞ்சலைச் சரிபார்க்கவும்"}
+{"id": "15862", "half": "look", "lang": "ur", "kind": "email_query", "q": "ماں کی طرف سے وصول الیکٹرانک میل دیکھو"}
+{"id": "14661", "half": "look", "lang": "en", "kind": "qa_factoid", "q": "what is the birth year of barack obama"}
+{"id": "14661", "half": "look", "lang": "hi", "kind": "qa_factoid", "q": "बराक ओबामा का जन्म वर्ष क्या है"}
+{"id": "14661", "half": "look", "lang": "bn", "kind": "qa_factoid", "q": "শেখ হাসিনা জন্ম সাল কত"}
+{"id": "14661", "half": "look", "lang": "te", "kind": "qa_factoid", "q": "బరాక్ ఒబామా పుట్టిన సంవత్సరం ఏమిటి"}
+{"id": "14661", "half": "look", "lang": "kn", "kind": "qa_factoid", "q": "ಬರಾಕ್ ಒಬಾಮಾ ಹುಟ್ಟಿದ ವರ್ಷ ಯಾವುದು"}
+{"id": "14661", "half": "look", "lang": "ml", "kind": "qa_factoid", "q": "നരേന്ദ്ര മോദി ജനിച്ച വർഷം ഏതാണ്"}
+{"id": "14661", "half": "look", "lang": "ta", "kind": "qa_factoid", "q": "நரேந்திரமோடி பிறந்த ஆண்டு என்ன"}
+{"id": "14661", "half": "look", "lang": "ur", "kind": "qa_factoid", "q": "نواز شریف کی پیدائش کا سال کیا ہے"}
+{"id": "4826", "half": "look", "lang": "en", "kind": "iot_hue_lightchange", "q": "make the lights pink"}
+{"id": "4826", "half": "look", "lang": "hi", "kind": "iot_hue_lightchange", "q": "लाइट्स को गुलाबी बनाओ"}
+{"id": "4826", "half": "look", "lang": "bn", "kind": "iot_hue_lightchange", "q": "আলো গোলাপিতে করে দাও"}
+{"id": "4826", "half": "look", "lang": "te", "kind": "iot_hue_lightchange", "q": "లైట్లు గులాబీ రంగు అయ్యేలా చెయ్యి"}
+{"id": "4826", "half": "look", "lang": "kn", "kind": "iot_hue_lightchange", "q": "ಲೈಟ್ಸ್ ಗಳನ್ನು ಗುಲಾಬಿ ಮಾಡಿ"}
+{"id": "4826", "half": "look", "lang": "ml", "kind": "iot_hue_lightchange", "q": "വിളക്കുകൾ പിങ്ക് ആക്കുക"}
+{"id": "4826", "half": "look", "lang": "ta", "kind": "iot_hue_lightchange", "q": "விளக்குகளை இளஞ்சிவப்பு ஆக்குங்கள்"}
+{"id": "4826", "half": "look", "lang": "ur", "kind": "iot_hue_lightchange", "q": "روشنی کو گلابی بنادو"}
+{"id": "10455", "half": "look", "lang": "en", "kind": "lists_query", "q": "what's on my to-do list"}
+{"id": "10455", "half": "look", "lang": "hi", "kind": "lists_query", "q": "मेरी काम करने की सूची में क्या है"}
+{"id": "10455", "half": "look", "lang": "bn", "kind": "lists_query", "q": "আমার করণীয় তালিকায় কি আছে"}
+{"id": "10455", "half": "look", "lang": "te", "kind": "lists_query", "q": "నా పనుల లిస్టు చెయ్యాల్సిన ఉన్నాయి"}
+{"id": "10455", "half": "look", "lang": "kn", "kind": "lists_query", "q": "ನನ್ನ ಮಾಡಬೇಕಾದ ಲಿಸ್ಟ್ ಏನಿದೆ"}
+{"id": "10455", "half": "look", "lang": "ml", "kind": "lists_query", "q": "എന്റെ ചെയ്യേണ്ടവയുടെ പട്ടികയിൽ എന്താണുള്ളത്"}
+{"id": "10455", "half": "look", "lang": "ta", "kind": "lists_query", "q": "நான் செய்ய வேண்டிய பட்டியலில் என்ன இருக்கிறது"}
+{"id": "10455", "half": "look", "lang": "ur", "kind": "lists_query", "q": "میری کرنے کی فہرست میں کیا ہے"}
+{"id": "10357", "half": "look", "lang": "en", "kind": "play_game", "q": "play game"}
+{"id": "10357", "half": "look", "lang": "hi", "kind": "play_game", "q": "खेल शुरू करो"}
+{"id": "10357", "half": "look", "lang": "bn", "kind": "play_game", "q": "খেলা করা"}
+{"id": "10357", "half": "look", "lang": "te", "kind": "play_game", "q": "ఆట ఆడు"}
+{"id": "10357", "half": "look", "lang": "kn", "kind": "play_game", "q": "ಆಟವಾಡು"}
+{"id": "10357", "half": "look", "lang": "ml", "kind": "play_game", "q": "ഗെയിം കളിക്കുക"}
+{"id": "10357", "half": "look", "lang": "ta", "kind": "play_game", "q": "விளையாட்டை விளையாடு"}
+{"id": "10357", "half": "look", "lang": "ur", "kind": "play_game", "q": "کھیل کھیلو"}
+{"id": "3080", "half": "look", "lang": "en", "kind": "takeaway_order", "q": "it's time for junk food"}
+{"id": "3080", "half": "look", "lang": "hi", "kind": "takeaway_order", "q": "जंक फूड का समय है"}
+{"id": "3080", "half": "look", "lang": "bn", "kind": "takeaway_order", "q": "এটা রাতের খাবার সময়"}
+{"id": "3080", "half": "look", "lang": "te", "kind": "takeaway_order", "q": "ఇది ఫాస్ట్ ఫుడ్ సమయము"}
+{"id": "3080", "half": "look", "lang": "kn", "kind": "takeaway_order", "q": "ಇದು ಸಮೋಸ ಸಮಯ"}
+{"id": "3080", "half": "look", "lang": "ml", "kind": "takeaway_order", "q": "ജങ്ക് ഫുഡിന്റെ സമയമാണിത്"}
+{"id": "3080", "half": "look", "lang": "ta", "kind": "takeaway_order", "q": "நொருக்கு தீனிக்கான நேரம் இது"}
+{"id": "3080", "half": "look", "lang": "ur", "kind": "takeaway_order", "q": "یہ جنک فوڈ کا وقت ہے"}
+{"id": "1474", "half": "look", "lang": "en", "kind": "news_query", "q": "what are today's sports news"}
+{"id": "1474", "half": "look", "lang": "hi", "kind": "news_query", "q": "आज के खेल समाचार क्या हैं"}
+{"id": "1474", "half": "look", "lang": "bn", "kind": "news_query", "q": "আজকের খেলাধুলার খবর কি"}
+{"id": "1474", "half": "look", "lang": "te", "kind": "news_query", "q": "నేటి క్రీడా వార్తలు ఏమిటి"}
+{"id": "1474", "half": "look", "lang": "kn", "kind": "news_query", "q": "ಇಂದಿನ ಸ್ಪೋರ್ಟ್ಸ್ ಸುದ್ದಿಗಳೇನು"}
+{"id": "1474", "half": "look", "lang": "ml", "kind": "news_query", "q": "ഇന്നത്തെ കായിക വാർത്തകൾ എന്തൊക്കെയാണ്"}
+{"id": "1474", "half": "look", "lang": "ta", "kind": "news_query", "q": "இன்றைய விளையாட்டு செய்திகள் என்ன"}
+{"id": "1474", "half": "look", "lang": "ur", "kind": "news_query", "q": "آج کی کھیلوں کی خبریں کیا ہیں"}
+{"id": "16356", "half": "look", "lang": "en", "kind": "email_query", "q": "did i email tom on the subject of gun control"}
+{"id": "16356", "half": "look", "lang": "hi", "kind": "email_query", "q": "क्या मैंने टॉम को बंदूक नियंत्रण के विषय पर ईमेल किया था"}
+{"id": "16356", "half": "look", "lang": "bn", "kind": "email_query", "q": "আমি কি বন্দুক নিয়ন্ত্রণের বিষয়ে টমকে ইমেল করেছি"}
+{"id": "16356", "half": "look", "lang": "te", "kind": "email_query", "q": "షుగర్ కంట్రోల్ విషయముపై అర్జున్ నుండి నాకు ఈమెయిల్ వచ్చిందా"}
+{"id": "16356", "half": "look", "lang": "kn", "kind": "email_query", "q": "ಬಂದೂಕು ನಿಯಂತ್ರಣದ ವಿಷಯದ ಕುರಿತು ನಾನು ದಾನಿಶ್ ಇಮೇಲ್ ಮಾಡಿದ್ದೇನೆ"}
+{"id": "16356", "half": "look", "lang": "ml", "kind": "email_query", "q": "തോക്ക് നിയന്ത്രണം എന്ന വിഷയത്തിൽ ഞാൻ അഭിക്ക് ഇമെയിൽ അയച്ചോ"}
+{"id": "16356", "half": "look", "lang": "ta", "kind": "email_query", "q": "துப்பாக்கி கட்டுப்பாடு விஷயத்தில் நான் டாம்க்கு மின்னஞ்சல் செய்தேன்"}
+{"id": "16356", "half": "look", "lang": "ur", "kind": "email_query", "q": "کیا میں نے گن کنٹرول کے موضوع پر اسلم کو ای میل کیا"}
+{"id": "11172", "half": "look", "lang": "en", "kind": "lists_query", "q": "give me all available lists"}
+{"id": "11172", "half": "look", "lang": "hi", "kind": "lists_query", "q": "सभी उपलब्ध सूची मुझे दो"}
+{"id": "11172", "half": "look", "lang": "bn", "kind": "lists_query", "q": "আমাকে সমস্ত উপলব্ধ তালিকা দিন"}
+{"id": "11172", "half": "look", "lang": "te", "kind": "lists_query", "q": "నాకు అన్ని లభ్యమైన లిస్టులు ఇవ్వు"}
+{"id": "11172", "half": "look", "lang": "kn", "kind": "lists_query", "q": "ಲಭ್ಯವಿರುವ ಎಲ್ಲಾ ಪಟ್ಟಿಗಳನ್ನು ನನಗೆ ನೀಡಿ"}
+{"id": "11172", "half": "look", "lang": "ml", "kind": "lists_query", "q": "ലഭ്യമായ എല്ലാ പട്ടികകളും എനിക്ക് തരൂ"}
+{"id": "11172", "half": "look", "lang": "ta", "kind": "lists_query", "q": "எனக்கு கிடைக்கும் அனைத்து பட்டியல்களையும் கொடுங்கள்"}
+{"id": "11172", "half": "look", "lang": "ur", "kind": "lists_query", "q": "مجھے تمام دستیاب فہرست دیں"}
+{"id": "9966", "half": "look", "lang": "en", "kind": "cooking_recipe", "q": "what's the easiest way to cook pasta"}
+{"id": "9966", "half": "look", "lang": "hi", "kind": "cooking_recipe", "q": "पास्ता बनाने का सबसे आसान तरीका क्या है"}
+{"id": "9966", "half": "look", "lang": "bn", "kind": "cooking_recipe", "q": "পাস্তা রান্না করার সবচেয়ে সহজ উপায় কি"}
+{"id": "9966", "half": "look", "lang": "te", "kind": "cooking_recipe", "q": "హర్యాలి టిక్కా చేయటానికి తేలికైన విధానము ఏమిటి"}
+{"id": "9966", "half": "look", "lang": "kn", "kind": "cooking_recipe", "q": "ಪಾಸ್ಟಾ ಬೇಯಿಸಲು ಸುಲಭವಾದ ಮಾರ್ಗ ಯಾವುದು"}
+{"id": "9966", "half": "look", "lang": "ml", "kind": "cooking_recipe", "q": "നൂഡിൽസ് പാകം ചെയ്യാനുള്ള എളുപ്പവഴി എന്താണ്"}
+{"id": "9966", "half": "look", "lang": "ta", "kind": "cooking_recipe", "q": "தோசை சமைப்பதற்கான எளிதான வழிமுறை என்ன"}
+{"id": "9966", "half": "look", "lang": "ur", "kind": "cooking_recipe", "q": "پاستا پکانے کا سب سے آسان طریقہ کیا ہے"}
+{"id": "11141", "half": "look", "lang": "en", "kind": "lists_createoradd", "q": "please find all name start with alphabetic of a and create a list"}
+{"id": "11141", "half": "look", "lang": "hi", "kind": "lists_createoradd", "q": "लेटर ए से शुरू होने वाले सारे नाम ढूँढो और एक सूची बनाओ"}
+{"id": "11141", "half": "look", "lang": "bn", "kind": "lists_createoradd", "q": "অনুগ্রহ করে a এর বর্ণমালা দিয়ে শুরু হওয়া সমস্ত নাম খুঁজুন এবং একটি তালিকা তৈরি করুন"}
+{"id": "11141", "half": "look", "lang": "te", "kind": "lists_createoradd", "q": "దయచేసి అన్ని పేర్లను అక్షరంతో ప్రారంభించి జాబితా ను సృష్టించండి"}
+{"id": "11141", "half": "look", "lang": "kn", "kind": "lists_createoradd", "q": "ದಯವಿಟ್ಟು ಎಲ್ಲಾ ಹೆಸರುಗಳು ಎ ನ ವರ್ಣಮಾಲೆಯಿಂದ ಪ್ರಾರಂಭವಾಗುವುದನ್ನು ಹುಡುಕಿ ಮತ್ತು ಲಿಸ್ಟ್ಅನ್ನು ರಚಿಸಿ"}
+{"id": "11141", "half": "look", "lang": "ml", "kind": "lists_createoradd", "q": "ദയവായി a എന്ന അക്ഷരത്തിൽ തുടങ്ങുന്ന എല്ലാ പേരുകളും കണ്ടെത്തി ഒരു പട്ടിക ഉണ്ടാക്കുക"}
+{"id": "11141", "half": "look", "lang": "ta", "kind": "lists_createoradd", "q": "எ அகரவரிசையில் தொடங்கும் அனைத்து பெயர்களையும் கண்டறிந்து ஒரு பட்டியலை உருவாக்கவும்"}
+{"id": "11141", "half": "look", "lang": "ur", "kind": "lists_createoradd", "q": "براہ کرم تمام نام تلاش کریں جو الف کے حروف تہجی سے شروع ہوتے ہیں اور ایک فہرست بنائیں"}
+{"id": "8079", "half": "look", "lang": "en", "kind": "calendar_set", "q": "set a reminder in one hour for my bread to bake"}
+{"id": "8079", "half": "look", "lang": "hi", "kind": "calendar_set", "q": "एक घंटा रोटी खाने के लिए ब्रेक सेट करें"}
+{"id": "8079", "half": "look", "lang": "bn", "kind": "calendar_set", "q": "আমার রুটি বেক করার জন্য এক ঘন্টার মধ্যে একটি অনুস্মারক সেট করুন"}
+{"id": "8079", "half": "look", "lang": "te", "kind": "calendar_set", "q": "నా రొట్టె కాల్చడానికి ఒక గంటలో రిమైండర్ సెట్ చేయండి"}
+{"id": "8079", "half": "look", "lang": "kn", "kind": "calendar_set", "q": "ನನ್ನ ಬ್ರೆಡ್ ತಯಾರಿಸಲು ಒಂದು ಗಂಟೆಯಲ್ಲಿ ಜ್ಞಾಪನೆಯನ್ನು ಹೊಂದಿಸಿ"}
+{"id": "8079", "half": "look", "lang": "ml", "kind": "calendar_set", "q": "എൻ്റെ ബ്രഡ് ബേക്ക് ആവാൻ ഒരു മണിക്കൂറിനുള്ളിൽ ഒരു ഓർമ്മപ്പെടുത്തൽ സജ്ജമാക്കുക"}
+{"id": "8079", "half": "look", "lang": "ta", "kind": "calendar_set", "q": "என் ரொட்டியைச் சுடுவதற்கு ஒரு மணி நேரத்திற்கு பிறகு ஒரு நினைவூட்டலை அமைக்கவும்"}
+{"id": "8079", "half": "look", "lang": "ur", "kind": "calendar_set", "q": "ایک گھنٹے میں میرے روٹی پکانے کے لیے ایک ریمائنڈر سیٹ کرو"}
+{"id": "12957", "half": "look", "lang": "en", "kind": "qa_definition", "q": "define elaborate"}
+{"id": "12957", "half": "look", "lang": "hi", "kind": "qa_definition", "q": "विस्तृत परिभाषित करें"}
+{"id": "12957", "half": "look", "lang": "bn", "kind": "qa_definition", "q": "বিস্তারিত সংজ্ঞায়িত করুন"}
+{"id": "12957", "half": "look", "lang": "te", "kind": "qa_definition", "q": "విస్తృతంగా నిర్వచించండి"}
+{"id": "12957", "half": "look", "lang": "kn", "kind": "qa_definition", "q": "ವಿಸ್ತಾರವಾಗಿ ವ್ಯಾಖ್ಯಾನಿಸಿ"}
+{"id": "12957", "half": "look", "lang": "ml", "kind": "qa_definition", "q": "വിശദമായി നിർവ്വചിക്കുക"}
+{"id": "12957", "half": "look", "lang": "ta", "kind": "qa_definition", "q": "விரிவாக வரையறுக்கவும்"}
+{"id": "12957", "half": "look", "lang": "ur", "kind": "qa_definition", "q": "تفصیلی وضاحت کریں"}
+{"id": "15181", "half": "look", "lang": "en", "kind": "social_query", "q": "do i have any new friend requests"}
+{"id": "15181", "half": "look", "lang": "hi", "kind": "social_query", "q": "क्या मेरे पास कोई नया मित्र अनुरोध है"}
+{"id": "15181", "half": "look", "lang": "bn", "kind": "social_query", "q": "আমার কি কোন নতুন বন্ধুর অনুরোধ আছে"}
+{"id": "15181", "half": "look", "lang": "te", "kind": "social_query", "q": "నాకు ఏదైనా కొత్త ఫ్రెండ్ రిక్వెస్ట్ లు న్నాయా"}
+{"id": "15181", "half": "look", "lang": "kn", "kind": "social_query", "q": "ನಾನು ಯಾವುದೇ ಹೊಸ ಸ್ನೇಹಿತರ ವಿನಂತಿಗಳನ್ನು ಹೊಂದಿದ್ದೇನೆಯೇ"}
+{"id": "15181", "half": "look", "lang": "ml", "kind": "social_query", "q": "എനിക്ക് പുതിയ ഫ്രണ്ട് റിക്വസ്റ്റുകൾ ഉണ്ടോ"}
+{"id": "15181", "half": "look", "lang": "ta", "kind": "social_query", "q": "எனக்கு ஏதேனும் புதிய நட்பு கோரிக்கைகள் உள்ளதா"}
+{"id": "15181", "half": "look", "lang": "ur", "kind": "social_query", "q": "کیا میرے پاس کوئی نئی فرینڈ ریکویسٹ ہے"}
+{"id": "11825", "half": "look", "lang": "en", "kind": "recommendation_locations", "q": "look for shopping mall in sacramento for women's clothes"}
+{"id": "11825", "half": "look", "lang": "hi", "kind": "recommendation_locations", "q": "महिलाओं के कपड़ों के लिए गोवा में शॉपिंग मॉल की तलाश करें"}
+{"id": "11825", "half": "look", "lang": "bn", "kind": "recommendation_locations", "q": "মহিলাদের পোষাক জন্য সিলেট শপিং মল সন্ধান করুন"}
+{"id": "11825", "half": "look", "lang": "te", "kind": "recommendation_locations", "q": "కోఠి లో మహిళల దుస్తులు కోసం షాపింగ్ మాల్ వెతుకు"}
+{"id": "11825", "half": "look", "lang": "kn", "kind": "recommendation_locations", "q": "ಮಹಿಳೆಯರ ಬಟ್ಟೆ ಗಾಗಿ ಬಾಗಲಕೋಟೆ ದಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಲ್ ಅನ್ನು ನೋಡಿ"}
+{"id": "11825", "half": "look", "lang": "ml", "kind": "recommendation_locations", "q": "സ്ത്രീകളുടെ വസ്ത്രങ്ങൾക്കായി നെയ്യാറ്റിൻകരയിലെ ഷോപ്പിംഗ് മാൾ നോക്കുക"}
+{"id": "11825", "half": "look", "lang": "ta", "kind": "recommendation_locations", "q": "பெண்கள் ஆடைகள் சாக்ரமெண்டோ ஷாப்பிங் மால் பார்க்க"}
+{"id": "11825", "half": "look", "lang": "ur", "kind": "recommendation_locations", "q": "عورتوں کے کپڑوں کے لیے صدر میں شاپنگ مال تلاش کریں"}
+{"id": "19", "half": "look", "lang": "en", "kind": "iot_hue_lightoff", "q": "olly turn the lights off in the bedroom"}
+{"id": "19", "half": "look", "lang": "hi", "kind": "iot_hue_lightoff", "q": "ओली शयनकक्ष में बत्तियाँ बंद कर दें"}
+{"id": "19", "half": "look", "lang": "bn", "kind": "iot_hue_lightoff", "q": "বেডরুমের আলো নিভিয়ে দাও"}
+{"id": "19", "half": "look", "lang": "te", "kind": "iot_hue_lightoff", "q": "ఓలీ బెడ్ రూమ్ లో లైట్లు ఆఫ్ చేయండి"}
+{"id": "19", "half": "look", "lang": "kn", "kind": "iot_hue_lightoff", "q": "olly ಬೆಡ್ರೂಮ್ ಲೈಟ್ಸ್ ಟರ್ನ್ ಆಫ್ ಮಾಡಿ"}
+{"id": "19", "half": "look", "lang": "ml", "kind": "iot_hue_lightoff", "q": "ഒല്ലി കിടപ്പുമുറിയിലെ ലൈറ്റുകൾ ഓഫ് ആക്കുക"}
+{"id": "19", "half": "look", "lang": "ta", "kind": "iot_hue_lightoff", "q": "ஓலி படுக்கையறையில் விளக்குகளை திரும்ப அணைக்கவும்"}
+{"id": "19", "half": "look", "lang": "ur", "kind": "iot_hue_lightoff", "q": "ماہی سونے کے باتھ روم کی روشنی بند کرو"}
+{"id": "8516", "half": "look", "lang": "en", "kind": "calendar_remove", "q": "delete calendar item"}
+{"id": "8516", "half": "look", "lang": "hi", "kind": "calendar_remove", "q": "कैलेंडर आइटम मिटाएँ"}
+{"id": "8516", "half": "look", "lang": "bn", "kind": "calendar_remove", "q": "ক্যালেন্ডার আইটেম ডিলিট কর"}
+{"id": "8516", "half": "look", "lang": "te", "kind": "calendar_remove", "q": "క్యాలెండర్ అంశాన్ని తొలగించండి"}
+{"id": "8516", "half": "look", "lang": "kn", "kind": "calendar_remove", "q": "ಕ್ಯಾಲೆಂಡರ್ ಐಟಂ ಅನ್ನು ಅಳಿಸಿ"}
+{"id": "8516", "half": "look", "lang": "ml", "kind": "calendar_remove", "q": "കലണ്ടർ ഇനം ഇല്ലാതാക്കുക"}
+{"id": "8516", "half": "look", "lang": "ta", "kind": "calendar_remove", "q": "காலண்டர் உருப்படியை நீக்கவும்"}
+{"id": "8516", "half": "look", "lang": "ur", "kind": "calendar_remove", "q": "کیلنڈر آئٹم ڈیلیٹ کر دو"}
+{"id": "14126", "half": "look", "lang": "en", "kind": "qa_factoid", "q": "show bio of rihana"}
+{"id": "14126", "half": "look", "lang": "hi", "kind": "qa_factoid", "q": "नेहा कक्कड़ का बायो दिखाओ"}
+{"id": "14126", "half": "look", "lang": "bn", "kind": "qa_factoid", "q": "জেমসের জীবনী দেখান"}
+{"id": "14126", "half": "look", "lang": "te", "kind": "qa_factoid", "q": "సునీత యొక్క బయోని చూపించు"}
+{"id": "14126", "half": "look", "lang": "kn", "kind": "qa_factoid", "q": "ರಿಹಾನ ಬಯೋ ತೋರಿಸು"}
+{"id": "14126", "half": "look", "lang": "ml", "kind": "qa_factoid", "q": "ചിത്രയുടെ ബയോ എങ്ങനെ"}
+{"id": "14126", "half": "look", "lang": "ta", "kind": "qa_factoid", "q": "ஹரிணியின் சுயசரிதையைக் காட்டு"}
+{"id": "14126", "half": "look", "lang": "ur", "kind": "qa_factoid", "q": "علی ظفر کا بائیو دکھائیں"}
+{"id": "6013", "half": "look", "lang": "en", "kind": "music_query", "q": "who is this on the radio"}
+{"id": "6013", "half": "look", "lang": "hi", "kind": "music_query", "q": "इस radio पर कौन है"}
+{"id": "6013", "half": "look", "lang": "bn", "kind": "music_query", "q": "রেডিওতে এই কে"}
+{"id": "6013", "half": "look", "lang": "te", "kind": "music_query", "q": "రేడియోలో ఇది ఎవరు"}
+{"id": "6013", "half": "look", "lang": "kn", "kind": "music_query", "q": "ರೇಡಿಯೊದಲ್ಲಿ ಇವರು ಯಾರು"}
+{"id": "6013", "half": "look", "lang": "ml", "kind": "music_query", "q": "ഇപ്പോള്‍ റേഡിയോയില്‍ ആരാണ്"}
+{"id": "6013", "half": "look", "lang": "ta", "kind": "music_query", "q": "வானொலியில் இவர் யார்"}
+{"id": "6013", "half": "look", "lang": "ur", "kind": "music_query", "q": "یہ ریڈیو میں کون ہے"}
+{"id": "508", "half": "look", "lang": "en", "kind": "alarm_query", "q": "what alarms are set"}
+{"id": "508", "half": "look", "lang": "hi", "kind": "alarm_query", "q": "क्या क्या अलार्म्स सेट हैं"}
+{"id": "508", "half": "look", "lang": "bn", "kind": "alarm_query", "q": "কি অ্যালার্ম সেট করা হয়"}
+{"id": "508", "half": "look", "lang": "te", "kind": "alarm_query", "q": "ఏమి అలారంలు పెట్టబడ్డాయి"}
+{"id": "508", "half": "look", "lang": "kn", "kind": "alarm_query", "q": "ಯಾವ ಅಲಾರಾಂಗಳು ಹೊಂದಿಸಲಾಗಿದೆ"}
+{"id": "508", "half": "look", "lang": "ml", "kind": "alarm_query", "q": "എന്തൊക്കെ അലാറങ്ങളാണ് സജ്ജീകരിച്ചിരിക്കുന്നത്"}
+{"id": "508", "half": "look", "lang": "ta", "kind": "alarm_query", "q": "என்ன அலாரங்கள் அமைக்கப்பட்டுள்ளன"}
+{"id": "508", "half": "look", "lang": "ur", "kind": "alarm_query", "q": "کیا الارمز لگائے گئے ہیں"}
+{"id": "4496", "half": "look", "lang": "en", "kind": "news_query", "q": "what did vogue post today"}
+{"id": "4496", "half": "look", "lang": "hi", "kind": "news_query", "q": "अमर उजाला ने आज क्या छापा था"}
+{"id": "4496", "half": "look", "lang": "bn", "kind": "news_query", "q": "আজ কি প্রথম আলো পোস্ট করেছেন"}
+{"id": "4496", "half": "look", "lang": "te", "kind": "news_query", "q": "ఈరోజు సాక్షి ఏమి పోస్ట్ చేసింది"}
+{"id": "4496", "half": "look", "lang": "kn", "kind": "news_query", "q": "ಇಂದು ವೋಗ್ ಏನು ಪೋಸ್ಟ್ ಮಾಡಿದೆ"}
+{"id": "4496", "half": "look", "lang": "ml", "kind": "news_query", "q": "വോഗ് ഇന്ന് എന്താണ് പോസ്റ്റ് ചെയ്തത്"}
+{"id": "4496", "half": "look", "lang": "ta", "kind": "news_query", "q": "இன்று இந்தியா டுடே என்ன இடுகையிட்டது"}
+{"id": "4496", "half": "look", "lang": "ur", "kind": "news_query", "q": "آج جنگ نے ​​کیا پوسٹ کیا"}
+{"id": "897", "half": "unseen", "lang": "en", "kind": "iot_hue_lightchange", "q": "make the house lights amber at six p. m."}
+{"id": "897", "half": "unseen", "lang": "hi", "kind": "iot_hue_lightchange", "q": "शाम छः बजे घर की बत्तियां हरी बनाओ"}
+{"id": "897", "half": "unseen", "lang": "bn", "kind": "iot_hue_lightchange", "q": "সন্ধ্যা ছ-টায় বাড়ির আলোগুলি হলুদ করুন"}
+{"id": "897", "half": "unseen", "lang": "te", "kind": "iot_hue_lightchange", "q": "ఆరు పి. ఎం. కు ఇంటి దీపాలను కాషాయం చేయండి"}
+{"id": "897", "half": "unseen", "lang": "kn", "kind": "iot_hue_lightchange", "q": "ಆರು ಗಂಟೆಗೆ ಮನೆಯ ದೀಪ ಗಳನ್ನು ಅಂಬರ್ ಮಾಡಿ ಮೀ"}
+{"id": "897", "half": "unseen", "lang": "ml", "kind": "iot_hue_lightchange", "q": "വൈകുന്നേരം ആറ് മണിക്ക് വീട്ടിലെ ലൈറ്റുകൾ അംബർ നിറം ആക്കുക"}
+{"id": "897", "half": "unseen", "lang": "ta", "kind": "iot_hue_lightchange", "q": "பிற்பகல் ஆறு மணிக்கு வீட்டில் ஆம்பர் நிறத்தில் விளக்குகளை செய்யவும்"}
+{"id": "897", "half": "unseen", "lang": "ur", "kind": "iot_hue_lightchange", "q": "گھر کی روشنی کو چھ بجے امبر بنائیں"}
+{"id": "16523", "half": "unseen", "lang": "en", "kind": "email_querycontact", "q": "can you tell me the contact information of jo"}
+{"id": "16523", "half": "unseen", "lang": "hi", "kind": "email_querycontact", "q": "क्या आप मुझे राम की संपर्क जानकारी बता सकते हैं"}
+{"id": "16523", "half": "unseen", "lang": "bn", "kind": "email_querycontact", "q": "আপনি আমাকে ইমরান এর যোগাযোগের তথ্য বলতে পারেন"}
+{"id": "16523", "half": "unseen", "lang": "te", "kind": "email_querycontact", "q": "మీరు జో యొక్క సంప్రదింపు సమాచారాన్ని నాకు తెలియజేయగలరా"}
+{"id": "16523", "half": "unseen", "lang": "kn", "kind": "email_querycontact", "q": "ಜೋ ಅವರ ಸಂಪರ್ಕ ಮಾಹಿತಿಯನ್ನು ನೀವು ನನಗೆ ಹೇಳಬಹುದೇ"}
+{"id": "16523", "half": "unseen", "lang": "ml", "kind": "email_querycontact", "q": "അർജുനെ ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ എന്നോട് പറയാമോ"}
+{"id": "16523", "half": "unseen", "lang": "ta", "kind": "email_querycontact", "q": "ஜோவின் தொடர்புத் தகவலைச் சொல்ல முடியுமா"}
+{"id": "16523", "half": "unseen", "lang": "ur", "kind": "email_querycontact", "q": "کیا آپ مجھے جاوید کے رابطے کی معلومات بتا سکتے ہیں"}
+{"id": "13592", "half": "unseen", "lang": "en", "kind": "qa_factoid", "q": "where is new zealand located on a map"}
+{"id": "13592", "half": "unseen", "lang": "hi", "kind": "qa_factoid", "q": "भारत मानचित्र पर कहाँ स्थित है"}
+{"id": "13592", "half": "unseen", "lang": "bn", "kind": "qa_factoid", "q": "মানচিত্রে বাংলাদেশ কোথায় অবস্থিত"}
+{"id": "13592", "half": "unseen", "lang": "te", "kind": "qa_factoid", "q": "మ్యాప్‌లో న్యూజిలాండ్ ఎక్కడ ఉంది"}
+{"id": "13592", "half": "unseen", "lang": "kn", "kind": "qa_factoid", "q": "ನಕ್ಷೆಯಲ್ಲಿ ಇಂಡಿಯಾ ಎಲ್ಲಿದೆ"}
+{"id": "13592", "half": "unseen", "lang": "ml", "kind": "qa_factoid", "q": "ഒരു ഭൂപടത്തിൽ ഇന്ത്യ എവിടെയാണ് സ്ഥിതി ചെയ്യുന്നത്"}
+{"id": "13592", "half": "unseen", "lang": "ta", "kind": "qa_factoid", "q": "வரைபடத்தில் சென்னை எங்குள்ளது"}
+{"id": "13592", "half": "unseen", "lang": "ur", "kind": "qa_factoid", "q": "پاکستان نقشہ پر کہاں واقع ہے"}
+{"id": "15113", "half": "unseen", "lang": "en", "kind": "general_quirky", "q": "what is the geology of this location"}
+{"id": "15113", "half": "unseen", "lang": "hi", "kind": "general_quirky", "q": "इस स्थान का भूविज्ञान क्या है"}
+{"id": "15113", "half": "unseen", "lang": "bn", "kind": "general_quirky", "q": "এই অবস্থানের ভূতত্ত্ব কি"}
+{"id": "15113", "half": "unseen", "lang": "te", "kind": "general_quirky", "q": "ఈ ప్రదేశం యొక్క భూగర్భ శాస్త్రం ఏమిటి"}
+{"id": "15113", "half": "unseen", "lang": "kn", "kind": "general_quirky", "q": "ಈ ಸ್ಥಳದ ಭೂವಿಜ್ಞಾನ ಏನು"}
+{"id": "15113", "half": "unseen", "lang": "ml", "kind": "general_quirky", "q": "ഈ പ്രദേശത്തിന്‍റെ ഭൂമിശാസ്ത്രം എങ്ങനെയാണ്"}
+{"id": "15113", "half": "unseen", "lang": "ta", "kind": "general_quirky", "q": "இந்த இடத்தின் புவியியல் என்ன"}
+{"id": "15113", "half": "unseen", "lang": "ur", "kind": "general_quirky", "q": "اس مقام کی ارضیات کیا ہے"}
+{"id": "2288", "half": "unseen", "lang": "en", "kind": "iot_coffee", "q": "start coffee at six am"}
+{"id": "2288", "half": "unseen", "lang": "hi", "kind": "iot_coffee", "q": "सुबह छह बजे कॉफी शुरू करें"}
+{"id": "2288", "half": "unseen", "lang": "bn", "kind": "iot_coffee", "q": "সকাল ছয়টায় কফি শুরু করুন"}
+{"id": "2288", "half": "unseen", "lang": "te", "kind": "iot_coffee", "q": "ఉదయం ఆరు ఏ. ఎం. కు కాఫీ ప్రారంభించండి"}
+{"id": "2288", "half": "unseen", "lang": "kn", "kind": "iot_coffee", "q": "ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ಕಾಫಿ ಪ್ರಾರಂಭಿಸಿ"}
+{"id": "2288", "half": "unseen", "lang": "ml", "kind": "iot_coffee", "q": "രാവിലെ ആറ് മണിക്ക് കാപ്പി തുടങ്ങും"}
+{"id": "2288", "half": "unseen", "lang": "ta", "kind": "iot_coffee", "q": "காலை ஆறு மணிக்கு காபி ஆரம்பம்"}
+{"id": "2288", "half": "unseen", "lang": "ur", "kind": "iot_coffee", "q": "صبح چھ بجے کافی شروع کریں"}
+{"id": "590", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "what is the current weather"}
+{"id": "590", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "वर्तमान मौसम क्या है"}
+{"id": "590", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "বর্তমান আবহাওয়া কি"}
+{"id": "590", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "ప్రస్తుత వాతావరణం ఏమిటి"}
+{"id": "590", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ಪ್ರಸ್ತುತ ಹವಾಮಾನ ಏನು"}
+{"id": "590", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "നിലവിലെ കാലാവസ്ഥ എന്താണ്"}
+{"id": "590", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "தற்போதைய வானிலை என்ன"}
+{"id": "590", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "موجودہ موسم کیسا ہے"}
+{"id": "10981", "half": "unseen", "lang": "en", "kind": "lists_query", "q": "let me know the list"}
+{"id": "10981", "half": "unseen", "lang": "hi", "kind": "lists_query", "q": "मुझे सूची के बारे बताओ"}
+{"id": "10981", "half": "unseen", "lang": "bn", "kind": "lists_query", "q": "আমাকে তালিকা জানতে দিন"}
+{"id": "10981", "half": "unseen", "lang": "te", "kind": "lists_query", "q": "జాబితా ను నాకు తెలియజేయండి"}
+{"id": "10981", "half": "unseen", "lang": "kn", "kind": "lists_query", "q": "ಪಟ್ಟಿಯನ್ನು ನನಗೆ ತಿಳಿಸಿ"}
+{"id": "10981", "half": "unseen", "lang": "ml", "kind": "lists_query", "q": "പട്ടിക എന്നെ അറിയിക്കുക"}
+{"id": "10981", "half": "unseen", "lang": "ta", "kind": "lists_query", "q": "பட்டியலை எனக்குத் தெரியப்படுத்துங்கள்"}
+{"id": "10981", "half": "unseen", "lang": "ur", "kind": "lists_query", "q": "مجھے فہرست بتائیں"}
+{"id": "14453", "half": "unseen", "lang": "en", "kind": "qa_currency", "q": "exchange rate of euro with dollar"}
+{"id": "14453", "half": "unseen", "lang": "hi", "kind": "qa_currency", "q": "डॉलर के साथ यूरो की विनिमय दर"}
+{"id": "14453", "half": "unseen", "lang": "bn", "kind": "qa_currency", "q": "ডলারের সাথে ইউরোর বিনিময় হার"}
+{"id": "14453", "half": "unseen", "lang": "te", "kind": "qa_currency", "q": "రూపాయితో యూరో మార్పిడి రేటు"}
+{"id": "14453", "half": "unseen", "lang": "kn", "kind": "qa_currency", "q": "ರುಪೀಸ್ ನೊಂದಿಗೆ ಯೂರೋ ವಿನಿಮಯ ದರ"}
+{"id": "14453", "half": "unseen", "lang": "ml", "kind": "qa_currency", "q": "ഡോളറുമായുള്ള രൂപയുടെ വിനിമയ നിരക്ക്"}
+{"id": "14453", "half": "unseen", "lang": "ta", "kind": "qa_currency", "q": "டாலருடன் யூரோவின் மாற்று விகிதம்"}
+{"id": "14453", "half": "unseen", "lang": "ur", "kind": "qa_currency", "q": "روپیہ کے ساتھ ریال کی شرح تبادلہ"}
+{"id": "6798", "half": "unseen", "lang": "en", "kind": "calendar_remove", "q": "remove my next event"}
+{"id": "6798", "half": "unseen", "lang": "hi", "kind": "calendar_remove", "q": "मेरी अगली घटना हटाओ"}
+{"id": "6798", "half": "unseen", "lang": "bn", "kind": "calendar_remove", "q": "আমার পরবর্তী ইভেন্ট সরান"}
+{"id": "6798", "half": "unseen", "lang": "te", "kind": "calendar_remove", "q": "నా తదుపరి ఈవెంట్‌ని తీసివేయండి"}
+{"id": "6798", "half": "unseen", "lang": "kn", "kind": "calendar_remove", "q": "ನನ್ನ ಮುಂದಿನ ಈವೆಂಟ್ ಅನ್ನು ತೆಗೆದುಹಾಕಿ"}
+{"id": "6798", "half": "unseen", "lang": "ml", "kind": "calendar_remove", "q": "എൻ്റെ അടുത്ത ഇവൻ്റ് നീക്കം ചെയ്യുക"}
+{"id": "6798", "half": "unseen", "lang": "ta", "kind": "calendar_remove", "q": "எனது அடுத்த நிகழ்வை அகற்று"}
+{"id": "6798", "half": "unseen", "lang": "ur", "kind": "calendar_remove", "q": "میری اگلی تقریب ہٹا دیں"}
+{"id": "4088", "half": "unseen", "lang": "en", "kind": "iot_hue_lightoff", "q": "turn off overhead light"}
+{"id": "4088", "half": "unseen", "lang": "hi", "kind": "iot_hue_lightoff", "q": "ऊपर की लाइट को बंद कर दो"}
+{"id": "4088", "half": "unseen", "lang": "bn", "kind": "iot_hue_lightoff", "q": "ওভারহেড লাইট বন্ধ করুন"}
+{"id": "4088", "half": "unseen", "lang": "te", "kind": "iot_hue_lightoff", "q": "ఓవర్ హెడ్ లైట్ ఆఫ్ చేయండి"}
+{"id": "4088", "half": "unseen", "lang": "kn", "kind": "iot_hue_lightoff", "q": "ಓವರ್ಹೆಡ್ ಲೈಟ್ ಆಫ್ ಮಾಡಿ"}
+{"id": "4088", "half": "unseen", "lang": "ml", "kind": "iot_hue_lightoff", "q": "തലയ്ക്ക് മുകളിലുള്ള ലൈറ്റ് അണയ്ക്കുക"}
+{"id": "4088", "half": "unseen", "lang": "ta", "kind": "iot_hue_lightoff", "q": "மேல்நிலை விளக்கை அணைக்கவும்"}
+{"id": "4088", "half": "unseen", "lang": "ur", "kind": "iot_hue_lightoff", "q": "اوور ہیڈ روشنی بند کرو"}
+{"id": "10150", "half": "unseen", "lang": "en", "kind": "cooking_recipe", "q": "how to make taco"}
+{"id": "10150", "half": "unseen", "lang": "hi", "kind": "cooking_recipe", "q": "समोसा कैसे बनाते हैं"}
+{"id": "10150", "half": "unseen", "lang": "bn", "kind": "cooking_recipe", "q": "কিভাবে রুটি বানাবেন"}
+{"id": "10150", "half": "unseen", "lang": "te", "kind": "cooking_recipe", "q": "ఫ్రెంచ్ క్రెప్స్ ఎలా చేయాలి"}
+{"id": "10150", "half": "unseen", "lang": "kn", "kind": "cooking_recipe", "q": "ಸಮೋಸ ಮಾಡುವುದು ಹೇಗೆ"}
+{"id": "10150", "half": "unseen", "lang": "ml", "kind": "cooking_recipe", "q": "എങ്ങനെ പിസ്സ ഉണ്ടാക്കാം"}
+{"id": "10150", "half": "unseen", "lang": "ta", "kind": "cooking_recipe", "q": "ஸ்பிரிங்ரோல் எப்படிசெய்வது"}
+{"id": "10150", "half": "unseen", "lang": "ur", "kind": "cooking_recipe", "q": "شوارما بنانے کا طریقہ"}
+{"id": "10790", "half": "unseen", "lang": "en", "kind": "lists_remove", "q": "delete item from list"}
+{"id": "10790", "half": "unseen", "lang": "hi", "kind": "lists_remove", "q": "item को list से हटाओ"}
+{"id": "10790", "half": "unseen", "lang": "bn", "kind": "lists_remove", "q": "তালিকা থেকে আইটেম মুছুন"}
+{"id": "10790", "half": "unseen", "lang": "te", "kind": "lists_remove", "q": "జాబితా నుండి అంశాన్ని తొలగించు"}
+{"id": "10790", "half": "unseen", "lang": "kn", "kind": "lists_remove", "q": "ಪಟ್ಟಿ ಯಿಂದ ಐಟಂ ಅನ್ನು ಅಳಿಸಿ"}
+{"id": "10790", "half": "unseen", "lang": "ml", "kind": "lists_remove", "q": "പട്ടികയിൽ നിന്ന് ഇനം നീക്കം ചെയ്യുക"}
+{"id": "10790", "half": "unseen", "lang": "ta", "kind": "lists_remove", "q": "பட்டியலில் இருந்து உருப்படியை நீக்கவும்"}
+{"id": "10790", "half": "unseen", "lang": "ur", "kind": "lists_remove", "q": "ختم کرو آئٹم فہرست سے"}
+{"id": "6836", "half": "unseen", "lang": "en", "kind": "calendar_set", "q": "remind me about the meeting tomorrow at six"}
+{"id": "6836", "half": "unseen", "lang": "hi", "kind": "calendar_set", "q": "मुझे कल छह बजे बैठक के बारे में याद दिलाएं"}
+{"id": "6836", "half": "unseen", "lang": "bn", "kind": "calendar_set", "q": "আগামীকাল ছয়টায় মিটিং সম্পর্কে আমাকে মনে করিয়ে দিন"}
+{"id": "6836", "half": "unseen", "lang": "te", "kind": "calendar_set", "q": "రేపు ఆరు గంటలకు మీటింగ్ గురించి నాకు గుర్తు చేయండి"}
+{"id": "6836", "half": "unseen", "lang": "kn", "kind": "calendar_set", "q": "ನಾಳೆ ಆರು ಗಂಟೆಗೆ ಸಭೆಯ ಬಗ್ಗೆ ನನಗೆ ನೆನಪಿಸಿ"}
+{"id": "6836", "half": "unseen", "lang": "ml", "kind": "calendar_set", "q": "നാളെ ആറിന് യോഗത്തെ കുറിച്ച് എന്നെ ഓർമ്മിപ്പിക്കുക"}
+{"id": "6836", "half": "unseen", "lang": "ta", "kind": "calendar_set", "q": "நாளை ஆறு மணிக்கு சந்திப்பை எனக்கு நினைவூட்டு"}
+{"id": "6836", "half": "unseen", "lang": "ur", "kind": "calendar_set", "q": "مجھے کل چھ بجے ملاقات کے بارے میں یاد دلائیں"}
+{"id": "319", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "tell me the weather in barcelona in two days from now"}
+{"id": "319", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "मुझे अब से दो दिनों में बार्सिलोना में मौसम बताओ"}
+{"id": "319", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "এখন থেকে দুই দিনের মধ্যে নাগপুর আবহাওয়া আমাকে বলুন"}
+{"id": "319", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "ఇప్పటి నుంచి రెండు రోజులలో టెక్సాస్ లో వాతావరణము గురించి నాకు చెప్పుము"}
+{"id": "319", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ಈಗಿನಿಂದ ಎರಡು ದಿನಗಳಲ್ಲಿ ಇಂಡಿಯಾ ಹವಾಮಾನವನ್ನು ನನಗೆ ತಿಳಿಸಿ"}
+{"id": "319", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "ഇനി രണ്ടു ദിവസത്തിനുള്ളിൽ തിരുവനന്തപുരത്തെ കാലാവസ്ഥ പറയൂ"}
+{"id": "319", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "ஜெய்ப்பூரின் வானிலையை இன்னும் இரண்டு நாட்களுக்கு சொல்லுங்கள்"}
+{"id": "319", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "مجھے فیصل آباد ميں آج سے دو دن کا موسم بتاؤ"}
+{"id": "10855", "half": "unseen", "lang": "en", "kind": "lists_query", "q": "need to check my list"}
+{"id": "10855", "half": "unseen", "lang": "hi", "kind": "lists_query", "q": "मेरी सूची चेक करने की जरूरत है"}
+{"id": "10855", "half": "unseen", "lang": "bn", "kind": "lists_query", "q": "আমার তালিকা চেক করতে হবে"}
+{"id": "10855", "half": "unseen", "lang": "te", "kind": "lists_query", "q": "నా జాబితా ను తనిఖీ చేయాలి"}
+{"id": "10855", "half": "unseen", "lang": "kn", "kind": "lists_query", "q": "ನನ್ನ ಲಿಸ್ಟ್ಅನ್ನು ಪರಿಶೀಲಿಸಬೇಕಾಗಿದೆ"}
+{"id": "10855", "half": "unseen", "lang": "ml", "kind": "lists_query", "q": "എന്റെ പട്ടിക പരിശോധിക്കണം"}
+{"id": "10855", "half": "unseen", "lang": "ta", "kind": "lists_query", "q": "எனது பட்டியலை சரிபார்க்க வேண்டும்"}
+{"id": "10855", "half": "unseen", "lang": "ur", "kind": "lists_query", "q": "میری فہرست چیک کرنے کی ضرورت ہے"}
+{"id": "13761", "half": "unseen", "lang": "en", "kind": "qa_factoid", "q": "what's a parsec"}
+{"id": "13761", "half": "unseen", "lang": "hi", "kind": "qa_factoid", "q": "पारसेक क्या है"}
+{"id": "13761", "half": "unseen", "lang": "bn", "kind": "qa_factoid", "q": "একটি পার্সেক কি"}
+{"id": "13761", "half": "unseen", "lang": "te", "kind": "qa_factoid", "q": "గాలి విక్షేపం యూనిట్ అంటే ఏమిటి"}
+{"id": "13761", "half": "unseen", "lang": "kn", "kind": "qa_factoid", "q": "ಪಾರ್ಸೆಕ್ ಎಂದರೇನು"}
+{"id": "13761", "half": "unseen", "lang": "ml", "kind": "qa_factoid", "q": "എന്താണ് ഒരു പാർസെക്"}
+{"id": "13761", "half": "unseen", "lang": "ta", "kind": "qa_factoid", "q": "பார்செக் என்றால் என்ன"}
+{"id": "13761", "half": "unseen", "lang": "ur", "kind": "qa_factoid", "q": "پارسیک کیا ہے"}
+{"id": "14530", "half": "unseen", "lang": "en", "kind": "qa_currency", "q": "notify me when g. b. p. to u. s. d. rate as i expected"}
+{"id": "14530", "half": "unseen", "lang": "hi", "kind": "qa_currency", "q": "मुझे सूचित करें जब भारतीय रुपया से यू एस डी दर जैसा कि मुझे उम्मीद थी"}
+{"id": "14530", "half": "unseen", "lang": "bn", "kind": "qa_currency", "q": "যখন আমার প্রত্যাশা অনুযায়ী জিবিপি থেকে ইউএসডি রেট হবে তখন আমাকে অবহিত করুন"}
+{"id": "14530", "half": "unseen", "lang": "te", "kind": "qa_currency", "q": "జి.బి.పి. నుండి యూ.ఎస్.డి. కి నేను ఊహించిన విధంగా రేటు ఉన్నప్పుడు నాకు తెలియజేయి"}
+{"id": "14530", "half": "unseen", "lang": "kn", "kind": "qa_currency", "q": "ಜಿ ಯಾವಾಗ ನನಗೆ ತಿಳಿಸಿ ಜಿ ಪಿ ಸಿ ನಿಮಗೆ ರೂಪಾಯಿ ನಾನು ನಿರೀಕ್ಷಿಸಿದ ದರ"}
+{"id": "14530", "half": "unseen", "lang": "ml", "kind": "qa_currency", "q": "ഇന്ത്യൻ രൂപ ഡോളർ നിരക്ക് ഞാൻ പ്രതീക്ഷിക്കുമ്പോലെ വരുകയാണെങ്കിൽ എന്നെ അറിയിക്കുക"}
+{"id": "14530", "half": "unseen", "lang": "ta", "kind": "qa_currency", "q": "பவுண்டும் அமெரிக்க டாலரும் நான் எதிர்பாக்குற ரேட் வந்தோன்னே சொல்லு"}
+{"id": "14530", "half": "unseen", "lang": "ur", "kind": "qa_currency", "q": "جب پاکستانی روپیہ اور سعودی ریال کی شرح وہ ہو جو میں نے امید کی ہے تو مجھے آگاہ کرنا"}
+{"id": "4809", "half": "unseen", "lang": "en", "kind": "music_likeness", "q": "remember how i fell about this song"}
+{"id": "4809", "half": "unseen", "lang": "hi", "kind": "music_likeness", "q": "याद रखें कि मैं इस गीत के बारे में कैसे गिर गया"}
+{"id": "4809", "half": "unseen", "lang": "bn", "kind": "music_likeness", "q": "এই গানটা আমার কেমন লাগছে তা মনে রাখুন"}
+{"id": "4809", "half": "unseen", "lang": "te", "kind": "music_likeness", "q": "ఈ పాట గురించి నేను ఎలా పడిపోయానో గుర్తు చేసుకోండి"}
+{"id": "4809", "half": "unseen", "lang": "kn", "kind": "music_likeness", "q": "ಈ ಹಾಡಿಗೆ ನಾನು ಹೇಗೆ ಬಿದ್ದೆ ಎಂಬುದನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ"}
+{"id": "4809", "half": "unseen", "lang": "ml", "kind": "music_likeness", "q": "ഈ പാട്ടിനെക്കുറിച്ച് എനിക്ക് എന്ത് തോന്നുന്നുവെന്ന് ഓർത്ത് വെക്കുക"}
+{"id": "4809", "half": "unseen", "lang": "ta", "kind": "music_likeness", "q": "இந்த பாடலில் நான் எப்படி விழுந்தேன் என்பதை நினைவில் கொள்க"}
+{"id": "4809", "half": "unseen", "lang": "ur", "kind": "music_likeness", "q": "یاد کرو میں نے اس گانے کے بارے میں کیسے محسوس کیا"}
+{"id": "2365", "half": "unseen", "lang": "en", "kind": "music_query", "q": "what song is on the radio"}
+{"id": "2365", "half": "unseen", "lang": "hi", "kind": "music_query", "q": "रेडियो पर कौन सा गाना है"}
+{"id": "2365", "half": "unseen", "lang": "bn", "kind": "music_query", "q": "রেডিওতে কি গান আছে"}
+{"id": "2365", "half": "unseen", "lang": "te", "kind": "music_query", "q": "రేడియోలో ఏ పాట ఉంది"}
+{"id": "2365", "half": "unseen", "lang": "kn", "kind": "music_query", "q": "ರೇಡಿಯೊದಲ್ಲಿ ಯಾವ ಹಾಡು ಇದೆ"}
+{"id": "2365", "half": "unseen", "lang": "ml", "kind": "music_query", "q": "റേഡിയോയില്‍ ഏത് പാട്ടാണ്"}
+{"id": "2365", "half": "unseen", "lang": "ta", "kind": "music_query", "q": "ரேடியோ வில் என்ன பாடல் ஓடுகிறது"}
+{"id": "2365", "half": "unseen", "lang": "ur", "kind": "music_query", "q": "ریڈیو پر کون سا گانا چل رہا ہے"}
+{"id": "16583", "half": "unseen", "lang": "en", "kind": "email_querycontact", "q": "does my company worker have a home phone number"}
+{"id": "16583", "half": "unseen", "lang": "hi", "kind": "email_querycontact", "q": "क्या मेरी कंपनी के कर्मचारी के पास घर का फोन नंबर है"}
+{"id": "16583", "half": "unseen", "lang": "bn", "kind": "email_querycontact", "q": "আমার কোম্পানির কর্মীর কি বাড়ির ফোন নাম্বার আছে"}
+{"id": "16583", "half": "unseen", "lang": "te", "kind": "email_querycontact", "q": "నా కంపెనీ ఉద్యోగి ఇంటి ఫోన్ నెంబర్ కలిగి ఉన్నాడా"}
+{"id": "16583", "half": "unseen", "lang": "kn", "kind": "email_querycontact", "q": "ನನ್ನ ಕಂಪನಿಯ ಕೆಲಸಗಾರನು ಮನೆಯ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಹೊಂದಿದ್ದಾನೆಯೇ"}
+{"id": "16583", "half": "unseen", "lang": "ml", "kind": "email_querycontact", "q": "എന്റെ കമ്പനി ജീവനക്കാരന് വീട്ടിലെ ഫോണ്‍ നമ്പര്‍ ഉണ്ടോ"}
+{"id": "16583", "half": "unseen", "lang": "ta", "kind": "email_querycontact", "q": "எனது நிறுவன ஊழியரின் வீட்டு தொலைபேசி எண் உள்ளதா"}
+{"id": "16583", "half": "unseen", "lang": "ur", "kind": "email_querycontact", "q": "کیا میری کمپنی کے کارکن کے پاس گھر کا فون نمبر ہے"}
+{"id": "6159", "half": "unseen", "lang": "en", "kind": "iot_cleaning", "q": "clean the floor"}
+{"id": "6159", "half": "unseen", "lang": "hi", "kind": "iot_cleaning", "q": "फर्श साफ करें"}
+{"id": "6159", "half": "unseen", "lang": "bn", "kind": "iot_cleaning", "q": "মেঝে পরিষ্কার"}
+{"id": "6159", "half": "unseen", "lang": "te", "kind": "iot_cleaning", "q": "నేల శుభ్రపరుచుము"}
+{"id": "6159", "half": "unseen", "lang": "kn", "kind": "iot_cleaning", "q": "ನೆಲವನ್ನು ಸ್ವಚ್ಛಗೊಳಿಸು"}
+{"id": "6159", "half": "unseen", "lang": "ml", "kind": "iot_cleaning", "q": "തറ വൃത്തിയാക്കുക"}
+{"id": "6159", "half": "unseen", "lang": "ta", "kind": "iot_cleaning", "q": "தரையை சுத்தம் செய்யவும்"}
+{"id": "6159", "half": "unseen", "lang": "ur", "kind": "iot_cleaning", "q": "فرش صاف کرو"}
+{"id": "1579", "half": "unseen", "lang": "en", "kind": "general_joke", "q": "find me a joke related to baseball"}
+{"id": "1579", "half": "unseen", "lang": "hi", "kind": "general_joke", "q": "मेरे लिए बेसबॉल से सम्बंधित एक चुटकुला खोजो"}
+{"id": "1579", "half": "unseen", "lang": "bn", "kind": "general_joke", "q": "আমাকে ভলিবল সম্পর্কিত একটি কৌতুক খুঁজুন"}
+{"id": "1579", "half": "unseen", "lang": "te", "kind": "general_joke", "q": "నాకు బేస్‌బాల్‌కు సంబంధించిన జోక్‌ని కనుగొనండి"}
+{"id": "1579", "half": "unseen", "lang": "kn", "kind": "general_joke", "q": "ಬೇಸ್ಬಾಲ ಸಂಬಂಧಿಸಿದ ತಮಾಷೆಯನ್ನು ನನಗೆ ಹುಡುಕಿ"}
+{"id": "1579", "half": "unseen", "lang": "ml", "kind": "general_joke", "q": "ബേസ്ബോളുമായി ബന്ധപ്പെട്ട ഒരു തമാശ പറയൂ"}
+{"id": "1579", "half": "unseen", "lang": "ta", "kind": "general_joke", "q": "எனக்கு பேஸ்பால் தொடர்பான நகைச்சுவையைக் கண்டுபிடிக்கவும்"}
+{"id": "1579", "half": "unseen", "lang": "ur", "kind": "general_joke", "q": "میرے لیے بیس بال سے متعلق ایک لطیفہ تلاش کریں"}
+{"id": "6213", "half": "unseen", "lang": "en", "kind": "general_quirky", "q": "hey tell me more about my meetings today"}
+{"id": "6213", "half": "unseen", "lang": "hi", "kind": "general_quirky", "q": "मुझे मेरी आज की बैठकों के बारे में और बताओ"}
+{"id": "6213", "half": "unseen", "lang": "bn", "kind": "general_quirky", "q": "আরে আমার আজকের মিটিং সম্পর্কে আমাকে আরও বলুন"}
+{"id": "6213", "half": "unseen", "lang": "te", "kind": "general_quirky", "q": "హే ఈరోజు నా సమావేశాల గురించి మరింత చెప్పు"}
+{"id": "6213", "half": "unseen", "lang": "kn", "kind": "general_quirky", "q": "ಹಾಯ್ ಇಂದು ನನ್ನ ಸಭೆಗಳು ಬಗ್ಗೆ ಇನ್ನಷ್ಟು ಹೇಳಿ"}
+{"id": "6213", "half": "unseen", "lang": "ml", "kind": "general_quirky", "q": "ഹേയ് ഇന്നത്തെ എന്‍റെ യോഗത്തേകുറിച്ച് എന്നോട് കൂടുതൽ പറയൂ"}
+{"id": "6213", "half": "unseen", "lang": "ta", "kind": "general_quirky", "q": "ஹேய் இன்று என் சந்திப்புகள் பற்றி மேலும் சொல்லுங்கள்"}
+{"id": "6213", "half": "unseen", "lang": "ur", "kind": "general_quirky", "q": "ارے مجھے آج کی ملاقاتوں کے بارے میں مزید بتائیں"}
+{"id": "12844", "half": "unseen", "lang": "en", "kind": "transport_taxi", "q": "book a cab to office for me"}
+{"id": "12844", "half": "unseen", "lang": "hi", "kind": "transport_taxi", "q": "मेरे लिए कार्यालय जाने के लिए कैब बुक करो"}
+{"id": "12844", "half": "unseen", "lang": "bn", "kind": "transport_taxi", "q": "আমার জন্য অফিসে যাওয়ার জন্য একটি ক্যাব বুক করুন"}
+{"id": "12844", "half": "unseen", "lang": "te", "kind": "transport_taxi", "q": "నా కోసం ఆఫీసుకి క్యాబ్ బుక్ చేయండి"}
+{"id": "12844", "half": "unseen", "lang": "kn", "kind": "transport_taxi", "q": "ನನಗೆ ಆಫೀಸ್ ಗೆ ಕ್ಯಾಬ್ ಬುಕ್ ಮಾಡಿ"}
+{"id": "12844", "half": "unseen", "lang": "ml", "kind": "transport_taxi", "q": "എനിക്ക് ഓഫീസിലേക്ക് ഒരു ടാക്സി വിളിച്ചുതരൂ"}
+{"id": "12844", "half": "unseen", "lang": "ta", "kind": "transport_taxi", "q": "எனக்காக அலுவலகத்திற்கு வண்டியை முன்பதிவு செய்யுங்கள்"}
+{"id": "12844", "half": "unseen", "lang": "ur", "kind": "transport_taxi", "q": "میرے لیے دفتر کے لیے ایک ٹیکسی بک کرو"}
+{"id": "12310", "half": "unseen", "lang": "en", "kind": "transport_query", "q": "give me the list of available train tickets from edinburgh to leeds"}
+{"id": "12310", "half": "unseen", "lang": "hi", "kind": "transport_query", "q": "मुझे अयोध्या से अमृतसर के लिए उपलब्ध रेलगाड़ी टिकटों की सूची दें"}
+{"id": "12310", "half": "unseen", "lang": "bn", "kind": "transport_query", "q": "আমাকে রাঙ্গামাটি থেকে কুমিল্লা পর্যন্ত উপলব্ধ ট্রেন টিকিটের তালিকা দিন"}
+{"id": "12310", "half": "unseen", "lang": "te", "kind": "transport_query", "q": "హైదరాబాద్ నుండి విజయవాడ కు అందుబాటులో ఉన్న రైలు టికెట్ల జాబితా నాకు ఇవ్వు"}
+{"id": "12310", "half": "unseen", "lang": "kn", "kind": "transport_query", "q": "ಇಂಡಿಯಾನಿಂದ ಬೆಂಗಳೂರು ಗೆ ಲಭ್ಯವಿರುವ ರೈಲು ಟಿಕೆಟ್‌ಗಳ ಪಟ್ಟಿಯನ್ನು ನನಗೆ ನೀಡಿ"}
+{"id": "12310", "half": "unseen", "lang": "ml", "kind": "transport_query", "q": "ഡൽഹിയിൽ നിന്ന് യാങ്കോണിലേക്ക് ലഭ്യമായ തീവണ്ടി ടിക്കറ്റുകളുടെ ലിസ്റ്റ് എനിക്ക് തരൂ"}
+{"id": "12310", "half": "unseen", "lang": "ta", "kind": "transport_query", "q": "சென்னையிலிருந்து மதுரைக்கு கிடைக்கும் ரயில் டிக்கெட்டுகளின் பட்டியலை என்னிடம் கொடு"}
+{"id": "12310", "half": "unseen", "lang": "ur", "kind": "transport_query", "q": "مجھے کراچی سے ملتان کے لئے دستیاب ریل ٹکیٹس کی فہرست دو"}
+{"id": "5615", "half": "unseen", "lang": "en", "kind": "music_query", "q": "what's the name of the piece you are playing"}
+{"id": "5615", "half": "unseen", "lang": "hi", "kind": "music_query", "q": "उस टुकड़े का नाम क्या है जो आप खेल रहे हैं"}
+{"id": "5615", "half": "unseen", "lang": "bn", "kind": "music_query", "q": "আপনি যে জিনিসটি খেলছেন তার নাম কি"}
+{"id": "5615", "half": "unseen", "lang": "te", "kind": "music_query", "q": "నువ్వు ఆడుతున్న ముక్క పేరు ఏంటి"}
+{"id": "5615", "half": "unseen", "lang": "kn", "kind": "music_query", "q": "ನೀವು ಆಡುತ್ತಿರುವ ತುಣುಕಿನ ಹೆಸರೇನು"}
+{"id": "5615", "half": "unseen", "lang": "ml", "kind": "music_query", "q": "നിങ്ങൾ കളിക്കുന്ന ഭാഗത്തിന്റെ പേരെന്താണ്"}
+{"id": "5615", "half": "unseen", "lang": "ta", "kind": "music_query", "q": "நீங்கள் விளையாடும் துண்டுகளின் பெயர் என்ன"}
+{"id": "5615", "half": "unseen", "lang": "ur", "kind": "music_query", "q": "اس ٹکڑے کا نام کیا ہے جو آپ کھیل رہے ہیں"}
+{"id": "8856", "half": "unseen", "lang": "en", "kind": "calendar_remove", "q": "delete all events in calendar"}
+{"id": "8856", "half": "unseen", "lang": "hi", "kind": "calendar_remove", "q": "कैलेंडर में सभी ईवेंट हटाएं"}
+{"id": "8856", "half": "unseen", "lang": "bn", "kind": "calendar_remove", "q": "ক্যালেন্ডারের সমস্ত ইভেন্ট মুছুন"}
+{"id": "8856", "half": "unseen", "lang": "te", "kind": "calendar_remove", "q": "క్యాలెండర్‌లోని అన్ని ఈవెంట్‌లను తొలగించండి"}
+{"id": "8856", "half": "unseen", "lang": "kn", "kind": "calendar_remove", "q": "ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿರುವ ಎಲ್ಲಾ ಈವೆಂಟ್‌ಗಳನ್ನು ಅಳಿಸಿ"}
+{"id": "8856", "half": "unseen", "lang": "ml", "kind": "calendar_remove", "q": "കലണ്ടറിലെ എല്ലാ ഇവൻ്റുകളും ഇല്ലാതാക്കുക"}
+{"id": "8856", "half": "unseen", "lang": "ta", "kind": "calendar_remove", "q": "காலண்டரில் உள்ள அனைத்து நிகழ்வுகளையும் நீக்கவும்"}
+{"id": "8856", "half": "unseen", "lang": "ur", "kind": "calendar_remove", "q": "کیلنڈر کی تمام تقریبات ڈیلیٹ کر دو"}
+{"id": "13934", "half": "unseen", "lang": "en", "kind": "qa_stock", "q": "how is the stock going in general"}
+{"id": "13934", "half": "unseen", "lang": "hi", "kind": "qa_stock", "q": "स्टॉक सामान्य रूप से कैसा चल रहा है"}
+{"id": "13934", "half": "unseen", "lang": "bn", "kind": "qa_stock", "q": "সাধারণভাবে স্টক কেমন চলছে"}
+{"id": "13934", "half": "unseen", "lang": "te", "kind": "qa_stock", "q": "సాధారణంగా స్టాక్ ఎలా ఉంది"}
+{"id": "13934", "half": "unseen", "lang": "kn", "kind": "qa_stock", "q": "ಸ್ಟಾಕ್ ಸಾಮಾನ್ಯವಾಗಿ ಹೇಗೆ ನಡೆಯುತ್ತಿದೆ"}
+{"id": "13934", "half": "unseen", "lang": "ml", "kind": "qa_stock", "q": "സാധാരണയായി ഓഹരി എങ്ങനെ പോകുന്നു"}
+{"id": "13934", "half": "unseen", "lang": "ta", "kind": "qa_stock", "q": "பொதுவாக இந்தப் பங்கு எப்படி போகுது"}
+{"id": "13934", "half": "unseen", "lang": "ur", "kind": "qa_stock", "q": "عام طور پر اسٹاک کیسا چل رہا ہے"}
+{"id": "3784", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "give me a weather report for las vegas"}
+{"id": "3784", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "पीताम्बरपुर के लिए मुझे मौसम की जानकारी दो"}
+{"id": "3784", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "আমাকে ধানমন্ডির আবহাওয়া সংক্রান্ত একটি প্রতিবেদন দিন"}
+{"id": "3784", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "నాకు కేరళ వాతావరణ నివేదిక ఇవ్వు"}
+{"id": "3784", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ದೆಹಲಿ ವೇಗಾಸ್‌ನ ಹವಾಮಾನ ವರದಿಯನ್ನು ನನಗೆ ನೀಡಿ"}
+{"id": "3784", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "തിരുവനന്തപുരത്തെ കാലാവസ്ഥാ റിപ്പോർട്ട് തരൂ"}
+{"id": "3784", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "கோயம்புத்தூரின் வானிலை அறிக்கையை என்னிடம் கொடு"}
+{"id": "3784", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "مجھے لاہور کے لئے موسم کی ایک رپورٹ دو"}
+{"id": "3213", "half": "unseen", "lang": "en", "kind": "alarm_set", "q": "set a new alarm for that time"}
+{"id": "3213", "half": "unseen", "lang": "hi", "kind": "alarm_set", "q": "उस समय के लिए एक नया अलार्म सेट करें"}
+{"id": "3213", "half": "unseen", "lang": "bn", "kind": "alarm_set", "q": "সেই সময়ের জন্য একটি নতুন অ্যালার্ম সেট করুন"}
+{"id": "3213", "half": "unseen", "lang": "te", "kind": "alarm_set", "q": "ఆ సమయానికి కొత్త అలారం సెట్ చేయండి"}
+{"id": "3213", "half": "unseen", "lang": "kn", "kind": "alarm_set", "q": "ಆ ಸಮಯಕ್ಕೆ ಹೊಸ ಎಚ್ಚರಿಕೆಯನ್ನು ಹೊಂದಿಸಿ"}
+{"id": "3213", "half": "unseen", "lang": "ml", "kind": "alarm_set", "q": "ആ സമയത്തേക്ക് ഒരു പുതിയ അലാറം സജ്ജമാക്കുക"}
+{"id": "3213", "half": "unseen", "lang": "ta", "kind": "alarm_set", "q": "அந்த நேரத்தில் ஒரு புதிய அலாரத்தை அமைக்கவும்"}
+{"id": "3213", "half": "unseen", "lang": "ur", "kind": "alarm_set", "q": "اس وقت کے لیے ایک نیا الارم سیٹ کریں"}
+{"id": "15249", "half": "unseen", "lang": "en", "kind": "social_query", "q": "did anyone like my photo i just posted"}
+{"id": "15249", "half": "unseen", "lang": "hi", "kind": "social_query", "q": "क्या किसी को मेरी तस्वीर पसंद आई जिसे मैंने अभी पोस्ट किया है"}
+{"id": "15249", "half": "unseen", "lang": "bn", "kind": "social_query", "q": "আমি আমার যে ছবিটি এক্ষুনি post করেছি কেউ কি তাতে like করেছে"}
+{"id": "15249", "half": "unseen", "lang": "te", "kind": "social_query", "q": "నేను పోస్ట్ చేసిన నా చిత్రం ఎవరికైనా నచ్చిందా"}
+{"id": "15249", "half": "unseen", "lang": "kn", "kind": "social_query", "q": "ನಾನು ಪೋಸ್ಟ್ ಮಾಡಿದ ನನ್ನ ಫೋಟೋ ಯಾರಾದರೂ ಇಷ್ಟಪಟ್ಟಿದ್ದಾರೆಯೇ"}
+{"id": "15249", "half": "unseen", "lang": "ml", "kind": "social_query", "q": "ഞാന്‍ പോസ്റ്റ് ചെയ്ത എന്‍റെ ഫോട്ടോ ആർക്കെങ്കിലും ഇഷ്ടപ്പെട്ടോ"}
+{"id": "15249", "half": "unseen", "lang": "ta", "kind": "social_query", "q": "நான் பதிவிட்ட எனது புகைப்படத்தை யாராவது விரும்பினீர்களா"}
+{"id": "15249", "half": "unseen", "lang": "ur", "kind": "social_query", "q": "کیا میری تصویر کسی کو پسند آئی جو میں نے ابھی پوسٹ کی ہے"}
+{"id": "5911", "half": "unseen", "lang": "en", "kind": "music_settings", "q": "replay the musics"}
+{"id": "5911", "half": "unseen", "lang": "hi", "kind": "music_settings", "q": "संगीत फिर से चलाओ"}
+{"id": "5911", "half": "unseen", "lang": "bn", "kind": "music_settings", "q": "মিউজিক রিপ্লে করুন"}
+{"id": "5911", "half": "unseen", "lang": "te", "kind": "music_settings", "q": "సంగీతాలను మళ్లీ ప్లే చేయండి"}
+{"id": "5911", "half": "unseen", "lang": "kn", "kind": "music_settings", "q": "ಸಂಗೀತವನ್ನು ಮತ್ತೆ ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "5911", "half": "unseen", "lang": "ml", "kind": "music_settings", "q": "പാട്ടുകള്‍ വീണ്ടും വയ്ക്കുക"}
+{"id": "5911", "half": "unseen", "lang": "ta", "kind": "music_settings", "q": "இசையை ரிப்பிலே செய்யவும்"}
+{"id": "5911", "half": "unseen", "lang": "ur", "kind": "music_settings", "q": "موسیقی دوبارہ چلائیں"}
+{"id": "4463", "half": "unseen", "lang": "en", "kind": "datetime_query", "q": "how many saturdays are in march"}
+{"id": "4463", "half": "unseen", "lang": "hi", "kind": "datetime_query", "q": "मार्च में कितने शनिवार होते हैं"}
+{"id": "4463", "half": "unseen", "lang": "bn", "kind": "datetime_query", "q": "মার্চে কত শনিবার আছে"}
+{"id": "4463", "half": "unseen", "lang": "te", "kind": "datetime_query", "q": "మార్చిలో శనివారములు ఎన్ని ఉన్నాయి"}
+{"id": "4463", "half": "unseen", "lang": "kn", "kind": "datetime_query", "q": "ಮಾರ್ಚ್‌ನಲ್ಲಿ ಎಷ್ಟು ಶನಿವಾರಗಳಿವೆ"}
+{"id": "4463", "half": "unseen", "lang": "ml", "kind": "datetime_query", "q": "മാർച്ചിൽ എത്ര ശനിയാഴ്ചകളുണ്ട്"}
+{"id": "4463", "half": "unseen", "lang": "ta", "kind": "datetime_query", "q": "மார்ச்சில் உள்ள சனிக்கிழமைகள் எத்தனை"}
+{"id": "4463", "half": "unseen", "lang": "ur", "kind": "datetime_query", "q": "مارچ میں کتنے ہفتے ہیں"}
+{"id": "10072", "half": "unseen", "lang": "en", "kind": "cooking_recipe", "q": "baking times for chicken in the oven"}
+{"id": "10072", "half": "unseen", "lang": "hi", "kind": "cooking_recipe", "q": "ओवन में चिकन बनाने के लिए टाइम बताओ"}
+{"id": "10072", "half": "unseen", "lang": "bn", "kind": "cooking_recipe", "q": "চুলা chicken সিদ্ধ করে"}
+{"id": "10072", "half": "unseen", "lang": "te", "kind": "cooking_recipe", "q": "ఓవెన్ లో కార్న్ బ్రెడ్ టాకో బేకింగ్ సమయము ఎంత"}
+{"id": "10072", "half": "unseen", "lang": "kn", "kind": "cooking_recipe", "q": "ಓವೆನ್ ಚಿಕನ್ ಬೇಯಿಸುವ ಸಮಯ"}
+{"id": "10072", "half": "unseen", "lang": "ml", "kind": "cooking_recipe", "q": "അടുപ്പത്തുവെച്ചു കോഴി ബേക്കിംഗ് സമയം"}
+{"id": "10072", "half": "unseen", "lang": "ta", "kind": "cooking_recipe", "q": "ஓவன்ல் சிக்கன் பேக்கிங் நேரம்"}
+{"id": "10072", "half": "unseen", "lang": "ur", "kind": "cooking_recipe", "q": "تندور میں مرغ کے پکانے کے اوقات"}
+{"id": "11947", "half": "unseen", "lang": "en", "kind": "recommendation_locations", "q": "what are some restaurants near me"}
+{"id": "11947", "half": "unseen", "lang": "hi", "kind": "recommendation_locations", "q": "मेरे आस-पास कुछ रेस्टोरेंट कौन से हैं"}
+{"id": "11947", "half": "unseen", "lang": "bn", "kind": "recommendation_locations", "q": "আমার কাছাকাছি কিছু রেস্তোরা কি কি"}
+{"id": "11947", "half": "unseen", "lang": "te", "kind": "recommendation_locations", "q": "నాకు సమీపంలోని కొన్ని రెస్టారెంట్‌లు ఏమిటి"}
+{"id": "11947", "half": "unseen", "lang": "kn", "kind": "recommendation_locations", "q": "ನನ್ನ ಹತ್ತಿರವಿರುವ ಕೆಲವು ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು ಯಾವುವು"}
+{"id": "11947", "half": "unseen", "lang": "ml", "kind": "recommendation_locations", "q": "എന്‍റെഅടുത്തുള്ള ചില ഭക്ഷണശാല ഏതൊക്കെയാണ്"}
+{"id": "11947", "half": "unseen", "lang": "ta", "kind": "recommendation_locations", "q": "எனக்கு அருகிலுள்ள சில உணவகங்கள் என்ன"}
+{"id": "11947", "half": "unseen", "lang": "ur", "kind": "recommendation_locations", "q": "میرے قریب کچھ ہوٹل کون سے ہیں"}
+{"id": "9236", "half": "unseen", "lang": "en", "kind": "play_radio", "q": "go to channel one hundred and six point nine"}
+{"id": "9236", "half": "unseen", "lang": "hi", "kind": "play_radio", "q": "चैनल पर जाएं आल इंडिया रेडियो"}
+{"id": "9236", "half": "unseen", "lang": "bn", "kind": "play_radio", "q": "একশো ছয় দশমিক নয় চ্যানেলে যান"}
+{"id": "9236", "half": "unseen", "lang": "te", "kind": "play_radio", "q": "నూట ఆరు పాయింట్ తొమ్మిది ఛానెల్‌కి వెళ్లండి"}
+{"id": "9236", "half": "unseen", "lang": "kn", "kind": "play_radio", "q": "ನೂರಾ ಆರು ಪಾಯಿಂಟ್ ಒಂಬತ್ತು ಚಾನಲ್‌ಗೆ ಹೋಗಿ"}
+{"id": "9236", "half": "unseen", "lang": "ml", "kind": "play_radio", "q": "തൊണ്ണൂറ്റി ഒമ്പത് ദശാംശം മൂന്ന് എന്ന ചാനലിലേക്ക് പോകുക"}
+{"id": "9236", "half": "unseen", "lang": "ta", "kind": "play_radio", "q": "நூற்றி ஆறு புள்ளி ஒன்பது சேனல் -க்கு செல்லவும்"}
+{"id": "9236", "half": "unseen", "lang": "ur", "kind": "play_radio", "q": "چینل ایک سو چھ اعشاریہ نو پر جاؤ"}
+{"id": "588", "half": "unseen", "lang": "en", "kind": "news_query", "q": "what is new news for today"}
+{"id": "588", "half": "unseen", "lang": "hi", "kind": "news_query", "q": "आज के लिए नई खबर क्या है"}
+{"id": "588", "half": "unseen", "lang": "bn", "kind": "news_query", "q": "আজকের জন্য নতুন খবর কি"}
+{"id": "588", "half": "unseen", "lang": "te", "kind": "news_query", "q": "ఈరోజు కొత్త న్యూస్ ఏమిటి"}
+{"id": "588", "half": "unseen", "lang": "kn", "kind": "news_query", "q": "ಇಂದಿನ ಹೊಸ ಸುದ್ದಿ ಏನು"}
+{"id": "588", "half": "unseen", "lang": "ml", "kind": "news_query", "q": "ഇന്നത്തെ പുതിയ വാർത്ത എന്താണ്"}
+{"id": "588", "half": "unseen", "lang": "ta", "kind": "news_query", "q": "இன்றைய புதிய செய்தி என்ன"}
+{"id": "588", "half": "unseen", "lang": "ur", "kind": "news_query", "q": "آج کی نئی خبر کیا ہے"}
+{"id": "15197", "half": "unseen", "lang": "en", "kind": "social_post", "q": "post in twitter my visit to japan"}
+{"id": "15197", "half": "unseen", "lang": "hi", "kind": "social_post", "q": "मेरी भारत यात्रा ट्विटर पर पोस्ट करें"}
+{"id": "15197", "half": "unseen", "lang": "bn", "kind": "social_post", "q": "অনিকেত বাংলাদেশ প্রান্তর টুইটারে পোস্ট করুন"}
+{"id": "15197", "half": "unseen", "lang": "te", "kind": "social_post", "q": "నా జపాన్ పర్యటనను ట్విట్టర్‌లో పోస్ట్ చేయండి"}
+{"id": "15197", "half": "unseen", "lang": "kn", "kind": "social_post", "q": "ನನ್ನ ಭೇಟಿ ಮುಂಬಯಿ ಭೇಟಿಯನ್ನು twitter ನಲ್ಲಿ ಪೋಸ್ಟ್ ಮಾಡಿ"}
+{"id": "15197", "half": "unseen", "lang": "ml", "kind": "social_post", "q": "എൻ്റെ ജപ്പാൻ സന്ദർശനം ട്വിറ്ററിൽ പോസ്റ്റ് ചെയ്യുക"}
+{"id": "15197", "half": "unseen", "lang": "ta", "kind": "social_post", "q": "எனது ஜப்பான் வருகையை ட்விட்டர் ரில் பதிவிடுகிறேன்"}
+{"id": "15197", "half": "unseen", "lang": "ur", "kind": "social_post", "q": "میرے پاکستان کے دورے کا twitter پر پوسٹ کریں"}
+{"id": "2174", "half": "unseen", "lang": "en", "kind": "music_query", "q": "who is the singer of hotel california"}
+{"id": "2174", "half": "unseen", "lang": "hi", "kind": "music_query", "q": "दिल लौटा दो का गायक कौन है"}
+{"id": "2174", "half": "unseen", "lang": "bn", "kind": "music_query", "q": "যিনি হোটেল বেঙ্গল ইন গায়ক"}
+{"id": "2174", "half": "unseen", "lang": "te", "kind": "music_query", "q": "ఇస్మార్ట్ టైటిల్ సాంగ్ గాయకుడు"}
+{"id": "2174", "half": "unseen", "lang": "kn", "kind": "music_query", "q": "ಹೋಟೆಲ್ ಬೋಂಬೆ ಹೇಳು ತೈತೆ ಗಾಯಕ"}
+{"id": "2174", "half": "unseen", "lang": "ml", "kind": "music_query", "q": "അരികില്‍ പതിയെ പാടിയത് ആരാണ്"}
+{"id": "2174", "half": "unseen", "lang": "ta", "kind": "music_query", "q": "பூக்கள் பூக்கும் தருணம் பாடலின் பாடகர்"}
+{"id": "2174", "half": "unseen", "lang": "ur", "kind": "music_query", "q": "دل دل پاکستان کا سنگر کون ہے"}
+{"id": "13411", "half": "unseen", "lang": "en", "kind": "qa_maths", "q": "show me the answer for this problem two hundred and forty six plus six hundred and fifty four"}
+{"id": "13411", "half": "unseen", "lang": "hi", "kind": "qa_maths", "q": "मुझे इस समस्या का उत्तर दो सौ छियालीस जमा छह सौ चौवन दिखाओ"}
+{"id": "13411", "half": "unseen", "lang": "bn", "kind": "qa_maths", "q": "আমাকে এই সমস্যার উত্তর দেখান দুইশত ছেচল্লিশ প্লাস ছয়শত চুয়ান্ন"}
+{"id": "13411", "half": "unseen", "lang": "te", "kind": "qa_maths", "q": "ఈ సమస్యకు రెండు వందల నలభై ఆరు ప్లస్ ఆరు వందల యాభై నాలుగు సమాధానాన్ని నాకు చూపించు"}
+{"id": "13411", "half": "unseen", "lang": "kn", "kind": "qa_maths", "q": "ಈ ಸಮಸ್ಯೆಗೆ ಇನ್ನೂರ ನಲವತ್ತಾರು ಜೊತೆಗೆ ಆರು ನೂರ ಐವತ್ತನಾಲ್ಕು ಉತ್ತರವನ್ನು ನನಗೆ ತೋರಿಸಿ"}
+{"id": "13411", "half": "unseen", "lang": "ml", "kind": "qa_maths", "q": "ഈ പ്രശ്നത്തിനുള്ള ഉത്തരം ഇരുനൂറ്റി നാൽപ്പത്തിയാറും അറുനൂറ്റി അൻപത്തിനാലും എന്നെ കാണിക്കൂ"}
+{"id": "13411", "half": "unseen", "lang": "ta", "kind": "qa_maths", "q": "இந்த பிரச்சனைக்கான பதிலை இருநூற்று நாற்பத்தி ஆறு கூட்டல் அறுநூற்று ஐம்பத்து நான்கு என்று எனக்குக் காட்டு"}
+{"id": "13411", "half": "unseen", "lang": "ur", "kind": "qa_maths", "q": "مجھے اس مسئلہ کا جواب دکھائیں دو سو چھیالیس جمع چھ سو چار"}
+{"id": "14354", "half": "unseen", "lang": "en", "kind": "qa_factoid", "q": "what's the answer to the universe"}
+{"id": "14354", "half": "unseen", "lang": "hi", "kind": "qa_factoid", "q": "ब्रह्मांड का उत्तर क्या है"}
+{"id": "14354", "half": "unseen", "lang": "bn", "kind": "qa_factoid", "q": "মহাবিশ্বের উত্তর কি"}
+{"id": "14354", "half": "unseen", "lang": "te", "kind": "qa_factoid", "q": "విశ్వానికి సమాధానం ఏమిటి"}
+{"id": "14354", "half": "unseen", "lang": "kn", "kind": "qa_factoid", "q": "ವಿಶ್ವಕ್ಕೆ ಉತ್ತರವೇನು"}
+{"id": "14354", "half": "unseen", "lang": "ml", "kind": "qa_factoid", "q": "പ്രപഞ്ചത്തിനുള്ള ഉത്തരം എന്താണ്"}
+{"id": "14354", "half": "unseen", "lang": "ta", "kind": "qa_factoid", "q": "பிரபஞ்சத்திற்கு பதில் என்ன"}
+{"id": "14354", "half": "unseen", "lang": "ur", "kind": "qa_factoid", "q": "کائنات کیلیے کیا جواب ہے"}
+{"id": "15777", "half": "unseen", "lang": "en", "kind": "email_query", "q": "tell me if i have new emails"}
+{"id": "15777", "half": "unseen", "lang": "hi", "kind": "email_query", "q": "मुझे बताओ कि क्या मेरे पास नए ईमेल हैं"}
+{"id": "15777", "half": "unseen", "lang": "bn", "kind": "email_query", "q": "আমার কাছে নতুন ইমেইল থাকলে বলুন"}
+{"id": "15777", "half": "unseen", "lang": "te", "kind": "email_query", "q": "నాకు కొత్త ఈమెయిల్స్ ఉంటే చెప్పు"}
+{"id": "15777", "half": "unseen", "lang": "kn", "kind": "email_query", "q": "ನಾನು ಹೊಸ ಇಮೇಲ್‌ಗಳನ್ನು ಹೊಂದಿದ್ದರೆ ಹೇಳಿ"}
+{"id": "15777", "half": "unseen", "lang": "ml", "kind": "email_query", "q": "എനിക്ക് പുതിയ ഇമെയിലുകൾ ഉണ്ടെങ്കിൽ പറയൂ"}
+{"id": "15777", "half": "unseen", "lang": "ta", "kind": "email_query", "q": "என்னிடம் புதிய மின்னஞ்சல்கள் இருந்தால் சொல்லுங்கள்"}
+{"id": "15777", "half": "unseen", "lang": "ur", "kind": "email_query", "q": "مجھے بتاؤ اگر مجھے نئی ای میلز آئی ہیں"}
+{"id": "7000", "half": "unseen", "lang": "en", "kind": "calendar_set", "q": "new event"}
+{"id": "7000", "half": "unseen", "lang": "hi", "kind": "calendar_set", "q": "नया आयोजन बताओ"}
+{"id": "7000", "half": "unseen", "lang": "bn", "kind": "calendar_set", "q": "নতুন ইভেন্ট"}
+{"id": "7000", "half": "unseen", "lang": "te", "kind": "calendar_set", "q": "కొత్త ఈవెంట్"}
+{"id": "7000", "half": "unseen", "lang": "kn", "kind": "calendar_set", "q": "ಹೊಸ ಘಟನೆ"}
+{"id": "7000", "half": "unseen", "lang": "ml", "kind": "calendar_set", "q": "പുതിയ സംഭവം"}
+{"id": "7000", "half": "unseen", "lang": "ta", "kind": "calendar_set", "q": "புதிய நிகழ்வு"}
+{"id": "7000", "half": "unseen", "lang": "ur", "kind": "calendar_set", "q": "نئی تقریب"}
+{"id": "4377", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "what's the current weather"}
+{"id": "4377", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "वर्तमान मौसम कैसा है"}
+{"id": "4377", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "বর্তমান আবহাওয়া কি"}
+{"id": "4377", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "ఇప్పటి వాతావరణం ఎలా ఉంది"}
+{"id": "4377", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ಪ್ರಸ್ತುತ ಹವಾಮಾನ ಏನು"}
+{"id": "4377", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "നിലവിലെ കാലാവസ്ഥ എന്താണ്"}
+{"id": "4377", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "தற்போதைய வானிலை என்ன"}
+{"id": "4377", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "موجودہ موسم کیا ہے"}
+{"id": "506", "half": "unseen", "lang": "en", "kind": "play_music", "q": "open songs from major lazer"}
+{"id": "506", "half": "unseen", "lang": "hi", "kind": "play_music", "q": "ए. आर. रहमान के गाने खोले"}
+{"id": "506", "half": "unseen", "lang": "bn", "kind": "play_music", "q": "নেমেসিসের গানগুলো চালাও"}
+{"id": "506", "half": "unseen", "lang": "te", "kind": "play_music", "q": "మ్రిగ్య మ్యూజిక్ బ్యాండ్ నుండి పాటలు తెరవండి"}
+{"id": "506", "half": "unseen", "lang": "kn", "kind": "play_music", "q": "ಪ್ರಮುಖ ಲೇಜರ್‌ನಿಂದ ಹಾಡುಗಳನ್ನು ತೆರೆಯಿರಿ"}
+{"id": "506", "half": "unseen", "lang": "ml", "kind": "play_music", "q": "വെൻ ചായ് മെറ്റ് ടോസ്റ്റ് പാട്ടുകൾ തുറക്കുക"}
+{"id": "506", "half": "unseen", "lang": "ta", "kind": "play_music", "q": "ஏ. ஆர். ரஹ்மான் பாடல்கள் பற்றி கூறு"}
+{"id": "506", "half": "unseen", "lang": "ur", "kind": "play_music", "q": "خودغرذ کے گانے کھولیں"}
+{"id": "6789", "half": "unseen", "lang": "en", "kind": "calendar_set", "q": "set meeting with joanna on saturday four p. m."}
+{"id": "6789", "half": "unseen", "lang": "hi", "kind": "calendar_set", "q": "किरण के साथ शनिवार शाम चार बजे बैठक set करें"}
+{"id": "6789", "half": "unseen", "lang": "bn", "kind": "calendar_set", "q": "শনিবার বিকেল চারটায় কাদেরের সঙ্গে দেখা করার কথা"}
+{"id": "6789", "half": "unseen", "lang": "te", "kind": "calendar_set", "q": "శనివారం నాలుగు పి. ఎం. చైతన్య తో సమావేశం సెట్"}
+{"id": "6789", "half": "unseen", "lang": "kn", "kind": "calendar_set", "q": "ಶನಿವಾರ ನಾಲ್ಕ ರಂದು ಜೋನ್ನಾ ಜೊತೆ ಸಭೆಯನ್ನು ಹೊಂದಿಸಿ"}
+{"id": "6789", "half": "unseen", "lang": "ml", "kind": "calendar_set", "q": "ശനിയാഴ്ച വൈകീട്ട് നാലിന് ആര്യയുമായി കൂടികാഴ്ച വയ്ക്കുക"}
+{"id": "6789", "half": "unseen", "lang": "ta", "kind": "calendar_set", "q": "சனிக்கிழமை மாலை நான்கு மணிக்கு லிதிஷாவுடன் சந்திப்பு"}
+{"id": "6789", "half": "unseen", "lang": "ur", "kind": "calendar_set", "q": "ہفتہ کو شام چار بجے جمیلا کے ساتھ ملاقات طے کریں"}
+{"id": "2890", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "current weather"}
+{"id": "2890", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "वर्तमान का मौसम बताओ"}
+{"id": "2890", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "বর্তমান আবহাওয়া কি"}
+{"id": "2890", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "ప్రస్తుత వాతావరణం"}
+{"id": "2890", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ಪ್ರಸ್ತುತ ಹವಾಮಾನ"}
+{"id": "2890", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "നിലവിലെ കാലാവസ്ഥ"}
+{"id": "2890", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "தற்போதைய வானிலை"}
+{"id": "2890", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "موجودہ موسم"}
+{"id": "17015", "half": "unseen", "lang": "en", "kind": "email_sendemail", "q": "start reply"}
+{"id": "17015", "half": "unseen", "lang": "hi", "kind": "email_sendemail", "q": "जवाब शुरू करें"}
+{"id": "17015", "half": "unseen", "lang": "bn", "kind": "email_sendemail", "q": "উত্তর শুরু করুন"}
+{"id": "17015", "half": "unseen", "lang": "te", "kind": "email_sendemail", "q": "reply మొదల పెట్టు"}
+{"id": "17015", "half": "unseen", "lang": "kn", "kind": "email_sendemail", "q": "ಉತ್ತರವನ್ನು ಪ್ರಾರಂಭಿಸಿ"}
+{"id": "17015", "half": "unseen", "lang": "ml", "kind": "email_sendemail", "q": "മറുപടി ആരംഭിക്കുക"}
+{"id": "17015", "half": "unseen", "lang": "ta", "kind": "email_sendemail", "q": "பதிலளிக்கத் தொடங்குங்கள்"}
+{"id": "17015", "half": "unseen", "lang": "ur", "kind": "email_sendemail", "q": "جواب شروع کرو"}
+{"id": "9194", "half": "unseen", "lang": "en", "kind": "calendar_remove", "q": "please remove this event from my calendar"}
+{"id": "9194", "half": "unseen", "lang": "hi", "kind": "calendar_remove", "q": "कृपया इस घटना को मेरे कैलेंडर से हटा दें"}
+{"id": "9194", "half": "unseen", "lang": "bn", "kind": "calendar_remove", "q": "অনুগ্রহ করে আমার ক্যালেন্ডার থেকে এই ইভেন্টটি সরান"}
+{"id": "9194", "half": "unseen", "lang": "te", "kind": "calendar_remove", "q": "దయచేసి ఈ ఈవెంట్‌ని నా క్యాలెండర్ నుండి తీసివేయి"}
+{"id": "9194", "half": "unseen", "lang": "kn", "kind": "calendar_remove", "q": "ದಯವಿಟ್ಟು ಈ ಈವೆಂಟ್ ಅನ್ನು ನನ್ನ ಕ್ಯಾಲೆಂಡರ್‌ನಿಂದ ತೆಗೆದುಹಾಕಿ"}
+{"id": "9194", "half": "unseen", "lang": "ml", "kind": "calendar_remove", "q": "ദയവായി ഈ ഇവൻ്റ് എൻ്റെ കലണ്ടറിൽ നിന്ന് നീക്കം ചെയ്യുക"}
+{"id": "9194", "half": "unseen", "lang": "ta", "kind": "calendar_remove", "q": "தயவுசெய்து இந்த நிகழ்வை எனது காலண்டரிலிருந்து அகற்றவும்"}
+{"id": "9194", "half": "unseen", "lang": "ur", "kind": "calendar_remove", "q": "براہ کرم اس تقریب کو میرے کیلنڈر سے ہٹا دیں"}
+{"id": "2531", "half": "unseen", "lang": "en", "kind": "play_music", "q": "alexa play a mi song of rap and rock one after the other"}
+{"id": "2531", "half": "unseen", "lang": "hi", "kind": "play_music", "q": "एलेक्सा एक के बाद एक रैप और रॉक का एक मील का गाना बजाती है"}
+{"id": "2531", "half": "unseen", "lang": "bn", "kind": "play_music", "q": "অ্যালেক্সা rap আর rock একটার পর একটা বাজাও"}
+{"id": "2531", "half": "unseen", "lang": "te", "kind": "play_music", "q": "alexa ఒకదాని తర్వాత ఒకటి రాప్ మరియు రాక్ పాటను ప్లే చేయి"}
+{"id": "2531", "half": "unseen", "lang": "kn", "kind": "play_music", "q": "ಅಲೆಕ್ಸಾ ರಾಪ್ ಮತ್ತು ರಾಕ್‌ನ ಮೈ ಹಾಡನ್ನು ಒಂದರ ನಂತರ ಒಂದರಂತೆ ನುಡಿಸುತ್ತಾಳೆ"}
+{"id": "2531", "half": "unseen", "lang": "ml", "kind": "play_music", "q": "അലെക്സാ rap rock പാട്ടുകള്‍ ഒന്നിടവിട്ട് പ്ലേ ചെയ്യുക"}
+{"id": "2531", "half": "unseen", "lang": "ta", "kind": "play_music", "q": "அலெக்ஸா ராஜ குமாரி இன் ராப் மற்றும் ராக் பாடலை ஒன்றன் பின் ஒன்றாக பிளே பண்ணு"}
+{"id": "2531", "half": "unseen", "lang": "ur", "kind": "play_music", "q": "ایمازون ایکو ڈاٹ میرے لئے ایک کے بعد ایک راپ اور راک والا گانا چلاؤ"}
+{"id": "9233", "half": "unseen", "lang": "en", "kind": "play_radio", "q": "open pandora"}
+{"id": "9233", "half": "unseen", "lang": "hi", "kind": "play_radio", "q": "खुला pandora"}
+{"id": "9233", "half": "unseen", "lang": "bn", "kind": "play_radio", "q": "pandora খোলো"}
+{"id": "9233", "half": "unseen", "lang": "te", "kind": "play_radio", "q": "ఓపెన్ pandora"}
+{"id": "9233", "half": "unseen", "lang": "kn", "kind": "play_radio", "q": "ತೆರೆದ pandora"}
+{"id": "9233", "half": "unseen", "lang": "ml", "kind": "play_radio", "q": "pandora തുറക്കുക"}
+{"id": "9233", "half": "unseen", "lang": "ta", "kind": "play_radio", "q": "திறந்த pandora"}
+{"id": "9233", "half": "unseen", "lang": "ur", "kind": "play_radio", "q": "pandora کھولو"}
+{"id": "2960", "half": "unseen", "lang": "en", "kind": "iot_cleaning", "q": "start the vacuum"}
+{"id": "2960", "half": "unseen", "lang": "hi", "kind": "iot_cleaning", "q": "वैक्यूम शुरू करो"}
+{"id": "2960", "half": "unseen", "lang": "bn", "kind": "iot_cleaning", "q": "ভ্যাকুয়াম শুরু করুন"}
+{"id": "2960", "half": "unseen", "lang": "te", "kind": "iot_cleaning", "q": "వాక్యూమ్‌ను ప్రారంభించండి"}
+{"id": "2960", "half": "unseen", "lang": "kn", "kind": "iot_cleaning", "q": "ವ್ಯಾಕ್ಯುಮ್ ಪ್ರಾರಂಭಿಸಿ"}
+{"id": "2960", "half": "unseen", "lang": "ml", "kind": "iot_cleaning", "q": "വാക്വം ആരംഭിക്കുക"}
+{"id": "2960", "half": "unseen", "lang": "ta", "kind": "iot_cleaning", "q": "வெற்றிடத்தைத் தொடங்கு"}
+{"id": "2960", "half": "unseen", "lang": "ur", "kind": "iot_cleaning", "q": "ویکیوم شروع کریں"}
+{"id": "189", "half": "unseen", "lang": "en", "kind": "audio_volume_mute", "q": "mute volume"}
+{"id": "189", "half": "unseen", "lang": "hi", "kind": "audio_volume_mute", "q": "वॉल्यूम म्यूट करो"}
+{"id": "189", "half": "unseen", "lang": "bn", "kind": "audio_volume_mute", "q": "নিঃশব্দ ভলিউম"}
+{"id": "189", "half": "unseen", "lang": "te", "kind": "audio_volume_mute", "q": "వాల్యూమ్ మ్యూట్"}
+{"id": "189", "half": "unseen", "lang": "kn", "kind": "audio_volume_mute", "q": "ಮ್ಯೂಟ್ ವಾಲ್ಯೂಮ್"}
+{"id": "189", "half": "unseen", "lang": "ml", "kind": "audio_volume_mute", "q": "ഒച്ച നിശ്ശബ്ദമാക്കുക"}
+{"id": "189", "half": "unseen", "lang": "ta", "kind": "audio_volume_mute", "q": "ஒலியை முடக்கு"}
+{"id": "189", "half": "unseen", "lang": "ur", "kind": "audio_volume_mute", "q": "والیوم کو خاموش کردیں"}
+{"id": "4132", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "tell me the percentage of the chance of rain in seattle washington for today"}
+{"id": "4132", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "मुझे आज के लिए लखनऊ वाशिंगटन में बारिश की संभावना का प्रतिशत बताएं"}
+{"id": "4132", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "আজকের জন্য বিশাখাপত্তনম বৃষ্টির সম্ভাবনা কত শতাংশ আমাকে বলুন"}
+{"id": "4132", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "ఈరోజు ఉత్తర తెలంగాణ లో వర్షం పడే అవకాశం శాతాన్ని చెప్పండి"}
+{"id": "4132", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ಇಂದಿನ ವಾಷಿಂಗ್ಟನ್ ಸಿಯಾಟಲ್‌ನಲ್ಲಿ ಮಳೆಯ ಸಾಧ್ಯತೆಯ ಶೇಕಡಾವಾರು ಪ್ರಮಾಣವನ್ನು ನನಗೆ ತಿಳಿಸಿ"}
+{"id": "4132", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "കോഴിക്കോട് ഇന്ന് മഴ പെയ്യാനുള്ള സാധ്യതയുടെ ശതമാനം പറയൂ"}
+{"id": "4132", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "இன்று சென்னை தமிழ்நாட்டில் மழைக்கான வாய்ப்பின் சதவீதத்தை சொல்லு"}
+{"id": "4132", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "بتائو مجھے کتنے فيصد موقع ہے بارش کا لاہور پنجاب میں آج"}
+{"id": "2962", "half": "unseen", "lang": "en", "kind": "play_music", "q": "please play a song by bruno mars"}
+{"id": "2962", "half": "unseen", "lang": "hi", "kind": "play_music", "q": "कृपया ब्रूनो मार्स का कोई गाना बजाएं"}
+{"id": "2962", "half": "unseen", "lang": "bn", "kind": "play_music", "q": "দয়া করে তাহসান একটি গান বাজান"}
+{"id": "2962", "half": "unseen", "lang": "te", "kind": "play_music", "q": "దయచేసి ఉడిత్ నారాయణ్ పాట ప్లే చేయి"}
+{"id": "2962", "half": "unseen", "lang": "kn", "kind": "play_music", "q": "ದಯವಿಟ್ಟು ಬ್ರೂನೋ ಮಾರ್ಸ್ ಅವರ ಹಾಡನ್ನು ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "2962", "half": "unseen", "lang": "ml", "kind": "play_music", "q": "ഉയിരില്‍ തൊടും പാട്ട് പ്ലേ ചെയ്യുക"}
+{"id": "2962", "half": "unseen", "lang": "ta", "kind": "play_music", "q": "ப்ருனோ மார்ஸ் பற்றிய பாடல்"}
+{"id": "2962", "half": "unseen", "lang": "ur", "kind": "play_music", "q": "علی ظفر کا گانا چلاؤ پلیز"}
+{"id": "10996", "half": "unseen", "lang": "en", "kind": "lists_createoradd", "q": "add bob to my list of contacts"}
+{"id": "10996", "half": "unseen", "lang": "hi", "kind": "lists_createoradd", "q": "बॉब को मेरी कॉन्टेक्ट्स की सूची में ऐड करो"}
+{"id": "10996", "half": "unseen", "lang": "bn", "kind": "lists_createoradd", "q": "আমার পরিচিতির তালিকায় রাহুল যোগ করুন"}
+{"id": "10996", "half": "unseen", "lang": "te", "kind": "lists_createoradd", "q": "నా పరిచయాల జాబితాకు హర్షని జోడించండి"}
+{"id": "10996", "half": "unseen", "lang": "kn", "kind": "lists_createoradd", "q": "ನನ್ನ ಸಂಪರ್ಕಗಳ ಲಿಸ್ಟಗೆ ರಾಜು ಸೇರಿಸಿ"}
+{"id": "10996", "half": "unseen", "lang": "ml", "kind": "lists_createoradd", "q": "എൻ്റെ കോൺടാക്ടുകളുടെ പട്ടികയിലേക്ക് ബാബുവിനെ ചേർക്കുക"}
+{"id": "10996", "half": "unseen", "lang": "ta", "kind": "lists_createoradd", "q": "எனது தொடர்புகளின் பட்டியலில் ராஜுவைச் சேர்க்கவும்"}
+{"id": "10996", "half": "unseen", "lang": "ur", "kind": "lists_createoradd", "q": "عالیہ ميرے رابطے کی فہرست ڈالو"}
+{"id": "4680", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "should i wear sandals or shoes with socks"}
+{"id": "4680", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "क्या मुझे मोज़े के साथ सैंडल या जूते पहनने चाहिए"}
+{"id": "4680", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "আমার কি স্যান্ডেল নাকি মোজা সহ জুতো পরা উচিত"}
+{"id": "4680", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "నేను సాక్స్‌తో చెప్పులు లేదా బూట్లు ధరించాలా"}
+{"id": "4680", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ನಾನು ಸಾಕ್ಸ್‌ನೊಂದಿಗೆ ಸ್ಯಾಂಡಲ್ ಅಥವಾ ಬೂಟುಗಳನ್ನು ಧರಿಸಬೇಕೇ"}
+{"id": "4680", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "ഞാൻ ചെരിപ്പോ അതോ ഷൂസും സോക്സുമോ ധരിക്കണോ"}
+{"id": "4680", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "நான் செருப்புகள் அணிய வேண்டுமா அல்லது காலுறைகளுடன் கூடிய காலணிகளை அணிய வேண்டுமா"}
+{"id": "4680", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "کيا ميں پہنوں چپلیں اور جوتے بنا موزوں کے"}
+{"id": "14461", "half": "unseen", "lang": "en", "kind": "general_quirky", "q": "features of google pixel"}
+{"id": "14461", "half": "unseen", "lang": "hi", "kind": "general_quirky", "q": "गूगल पिक्सेल की विशेषताएं"}
+{"id": "14461", "half": "unseen", "lang": "bn", "kind": "general_quirky", "q": "গুগল পিক্সেল এর বৈশিষ্ট্যগুলো"}
+{"id": "14461", "half": "unseen", "lang": "te", "kind": "general_quirky", "q": "గూగుల్ పిక్సెల్ యొక్క లక్షణాలు"}
+{"id": "14461", "half": "unseen", "lang": "kn", "kind": "general_quirky", "q": "ಗೂಗಲ್ ಪಿಕ್ಸೆಲ್ ವೈಶಿಷ್ಟ್ಯಗಳು"}
+{"id": "14461", "half": "unseen", "lang": "ml", "kind": "general_quirky", "q": "ഗൂഗിൾ പിക്സലിന്റെ സവിശേഷതകൾ"}
+{"id": "14461", "half": "unseen", "lang": "ta", "kind": "general_quirky", "q": "கூகுள் பிக்சலின் அம்சங்கள்"}
+{"id": "14461", "half": "unseen", "lang": "ur", "kind": "general_quirky", "q": "گوگل پکسل کی خصوصیات"}
+{"id": "13929", "half": "unseen", "lang": "en", "kind": "general_quirky", "q": "tell me a place that has snow now"}
+{"id": "13929", "half": "unseen", "lang": "hi", "kind": "general_quirky", "q": "मुझे कोई ऐसी जगह बताओ जहां अभी बर्फ हो"}
+{"id": "13929", "half": "unseen", "lang": "bn", "kind": "general_quirky", "q": "আমাকে এখন বরফ পড়ে এমন একটি জায়গা বলুন"}
+{"id": "13929", "half": "unseen", "lang": "te", "kind": "general_quirky", "q": "ఇప్పుడు మంచు ఉన్న ప్రదేశం చెప్పు"}
+{"id": "13929", "half": "unseen", "lang": "kn", "kind": "general_quirky", "q": "ಈಗ ಹಿಮವಿರುವ ಸ್ಥಳವನ್ನು ಹೇಳಿ"}
+{"id": "13929", "half": "unseen", "lang": "ml", "kind": "general_quirky", "q": "ഇപ്പോൾ മഞ്ഞുവീഴ്ചയുള്ള ഒരു സ്ഥലം എന്നോട് പറയൂ"}
+{"id": "13929", "half": "unseen", "lang": "ta", "kind": "general_quirky", "q": "இப்போது பனி இருக்கும் ஒரு இடத்தை என்னிடம் சொல்லுங்கள்"}
+{"id": "13929", "half": "unseen", "lang": "ur", "kind": "general_quirky", "q": "مجھے کوئی ایسی جگہ بتائیں جہاں اب برف پڑی ہو"}
+{"id": "13074", "half": "unseen", "lang": "en", "kind": "qa_factoid", "q": "why isn't adam sandler funny"}
+{"id": "13074", "half": "unseen", "lang": "hi", "kind": "qa_factoid", "q": "कादर ख़ान मजाकिया क्यों नहीं है"}
+{"id": "13074", "half": "unseen", "lang": "bn", "kind": "qa_factoid", "q": "কেন সুমন আহমেদ মজার না"}
+{"id": "13074", "half": "unseen", "lang": "te", "kind": "qa_factoid", "q": "ఆడమ్ శాండ్లర్ ఎందుకు ఫన్నీ కాదు"}
+{"id": "13074", "half": "unseen", "lang": "kn", "kind": "qa_factoid", "q": "ಸವಿತಾ ಏಕೆ ತಮಾಷೆಯಾಗಿಲ್ಲ"}
+{"id": "13074", "half": "unseen", "lang": "ml", "kind": "qa_factoid", "q": "എന്തുകൊണ്ട് ഹരിശ്രീ അശോകന്‍ തമാശയല്ല"}
+{"id": "13074", "half": "unseen", "lang": "ta", "kind": "qa_factoid", "q": "சிவகார்த்திகேயன் ஏன் வேடிக்கையாக இல்லை"}
+{"id": "13074", "half": "unseen", "lang": "ur", "kind": "qa_factoid", "q": "علی حیدر مضحکہ خیز کیوں نہیں ہے"}
+{"id": "9124", "half": "unseen", "lang": "en", "kind": "calendar_set", "q": "show me the events in my work calendar for next week"}
+{"id": "9124", "half": "unseen", "lang": "hi", "kind": "calendar_set", "q": "मुझे अगले सप्ताह के लिए मेरे कार्य कैलेंडर में ईवेंट दिखाएं"}
+{"id": "9124", "half": "unseen", "lang": "bn", "kind": "calendar_set", "q": "পরের সপ্তাহের জন্য আমার কাজের ক্যালেন্ডারে আমাকে ইভেন্ট দেখান"}
+{"id": "9124", "half": "unseen", "lang": "te", "kind": "calendar_set", "q": "వచ్చే వారం నా వర్క్ క్యాలెండర్‌లోని ఈవెంట్‌లను నాకు చూపించు"}
+{"id": "9124", "half": "unseen", "lang": "kn", "kind": "calendar_set", "q": "ಮುಂದಿನ ವಾರದ ನನ್ನ ಕೆಲಸದ ಕ್ಯಾಲೆಂಡರ್‌ ನಲ್ಲಿನ ಈವೆಂಟ್‌ ಗಳನ್ನು ನನಗೆ ತೋರಿಸಿ"}
+{"id": "9124", "half": "unseen", "lang": "ml", "kind": "calendar_set", "q": "അടുത്ത ആഴ്‌ചയിലെ എൻ്റെ ജോലി കലണ്ടറിലെ ഇവൻ്റുകൾ കാണിക്കൂ"}
+{"id": "9124", "half": "unseen", "lang": "ta", "kind": "calendar_set", "q": "அடுத்த வாரத்திற்கான எனது பணி நிகழ்வுகளைக் காலண்டரில் காட்டுங்கள்"}
+{"id": "9124", "half": "unseen", "lang": "ur", "kind": "calendar_set", "q": "مجھے اگلے ہفتے کے لیے میرے کام کے کیلنڈر کی تقریبات دکھاؤ"}
+{"id": "6162", "half": "unseen", "lang": "en", "kind": "alarm_remove", "q": "delete alarm"}
+{"id": "6162", "half": "unseen", "lang": "hi", "kind": "alarm_remove", "q": "अलार्म हटाएं"}
+{"id": "6162", "half": "unseen", "lang": "bn", "kind": "alarm_remove", "q": "অ্যালার্ম মুছে ফেলুন"}
+{"id": "6162", "half": "unseen", "lang": "te", "kind": "alarm_remove", "q": "అలారం తొలగించండి"}
+{"id": "6162", "half": "unseen", "lang": "kn", "kind": "alarm_remove", "q": "ಎಚ್ಚರಿಕೆಯನ್ನು ಅಳಿಸಿ"}
+{"id": "6162", "half": "unseen", "lang": "ml", "kind": "alarm_remove", "q": "അലാറം നീക്കം ചെയ്യുക"}
+{"id": "6162", "half": "unseen", "lang": "ta", "kind": "alarm_remove", "q": "அலாரத்தை நீக்கு"}
+{"id": "6162", "half": "unseen", "lang": "ur", "kind": "alarm_remove", "q": "الارم کو حذف کریں"}
+{"id": "15457", "half": "unseen", "lang": "en", "kind": "social_post", "q": "i had a problem with my burger can you tweet bk"}
+{"id": "15457", "half": "unseen", "lang": "hi", "kind": "social_post", "q": "मुझे अपने बर्गर से समस्या थी क्या आप बर्गर किंग को ट्वीट कर सकते हैं"}
+{"id": "15457", "half": "unseen", "lang": "bn", "kind": "social_post", "q": "আমার দারাজের নিয়ে আমার সমস্যা ছিল আপনি কি টুইট করতে পারেন"}
+{"id": "15457", "half": "unseen", "lang": "te", "kind": "social_post", "q": "నా బర్గర్‌తో నాకు సమస్య ఉంది మీరు ట్వీట్ చేయగలరా బి కె"}
+{"id": "15457", "half": "unseen", "lang": "kn", "kind": "social_post", "q": "ನನ್ನ ಬರ್ಗರ್‌ನಲ್ಲಿ ನನಗೆ ಸಮಸ್ಯೆ ಇದೆ ನೀವು tweet ಮಾಡಬಹುದು ಪೂಜಾ ಎಂಟರ್ಪ್ರೈಸಸ್ ಗೆ"}
+{"id": "15457", "half": "unseen", "lang": "ml", "kind": "social_post", "q": "എൻ്റെ ബർഗറിൽ എനിക്ക് ഒരു പ്രശ്നമുണ്ടായിരുന്നു നിങ്ങൾക്ക് മക്ഡൊണാൾഡ്സ് ട്വീറ്റ് ചെയ്യാമോ"}
+{"id": "15457", "half": "unseen", "lang": "ta", "kind": "social_post", "q": "எனது பர்கரில் எனக்கு பிரச்சனை இருந்தது மெக்டொனால்ட்ஸ் க்கு நீங்கள் ட்வீட் செய்ய முடியுமா"}
+{"id": "15457", "half": "unseen", "lang": "ur", "kind": "social_post", "q": "مجھے اپنے برگر کے ساتھ مسئلہ تھا کیا آپ bk ٹویٹ کر سکتے ہیں"}
+{"id": "8559", "half": "unseen", "lang": "en", "kind": "calendar_query", "q": "do i have anything scheduled for today"}
+{"id": "8559", "half": "unseen", "lang": "hi", "kind": "calendar_query", "q": "क्या मेरे पास आज के लिए कुछ निर्धारित है"}
+{"id": "8559", "half": "unseen", "lang": "bn", "kind": "calendar_query", "q": "আমার কি আজকের জন্য নির্ধারিত কিছু আছে"}
+{"id": "8559", "half": "unseen", "lang": "te", "kind": "calendar_query", "q": "నేను ఈరోజు ఏదైనా షెడ్యూల్ చేశానా"}
+{"id": "8559", "half": "unseen", "lang": "kn", "kind": "calendar_query", "q": "ನಾನು ಇಂದು ಏನನ್ನಾದರೂ ನಿಗದಿಪಡಿಸಿದೆಯೇ"}
+{"id": "8559", "half": "unseen", "lang": "ml", "kind": "calendar_query", "q": "എനിക്ക് ഇന്ന് എന്തെങ്കിലും ഷെഡ്യൂൾ ചെയ്തിട്ടുണ്ടോ"}
+{"id": "8559", "half": "unseen", "lang": "ta", "kind": "calendar_query", "q": "இன்று எனக்கு ஏதாவது திட்டமிடப்பட்டுள்ளதா"}
+{"id": "8559", "half": "unseen", "lang": "ur", "kind": "calendar_query", "q": "کیا میں نے آج کسی چیز کا زیڈول بنایا ہے"}
+{"id": "11634", "half": "unseen", "lang": "en", "kind": "recommendation_movies", "q": "what movie should i watch today"}
+{"id": "11634", "half": "unseen", "lang": "hi", "kind": "recommendation_movies", "q": "मुझे आज कौन सी फिल्म देखनी चाहिए"}
+{"id": "11634", "half": "unseen", "lang": "bn", "kind": "recommendation_movies", "q": "আমার আজ কি সিনেমা দেখা দরকার"}
+{"id": "11634", "half": "unseen", "lang": "te", "kind": "recommendation_movies", "q": "నేను ఈరోజు ఏమి సినిమా చూడాలి"}
+{"id": "11634", "half": "unseen", "lang": "kn", "kind": "recommendation_movies", "q": "ನಾನು ಇಂದು ಯಾವ ಚಲನಚಿತ್ರವನ್ನು ನೋಡಬೇಕು"}
+{"id": "11634", "half": "unseen", "lang": "ml", "kind": "recommendation_movies", "q": "ഇന്ന് ഞാൻ എന്ത് ചലച്ചിത്രം കാണണം"}
+{"id": "11634", "half": "unseen", "lang": "ta", "kind": "recommendation_movies", "q": "இன்று நான் என்ன படம் பார்க்க வேண்டும்"}
+{"id": "11634", "half": "unseen", "lang": "ur", "kind": "recommendation_movies", "q": "آج میں کون سی فلم دیکھوں"}
+{"id": "5955", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "how safe is the city regarding law and order"}
+{"id": "5955", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "कानून व्यवस्था को लेकर कितना सुरक्षित है शहर"}
+{"id": "5955", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "আইনশৃঙ্খলার দিক থেকে শহর কতটা নিরাপদ"}
+{"id": "5955", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "శాంతిభద్రతలకు సంబంధించి నగరం ఎంత సురక్షితంగా ఉంది"}
+{"id": "5955", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ಕಾನೂನು ಮತ್ತು ಸುವ್ಯವಸ್ಥೆಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ನಗರವು ಎಷ್ಟು ಸುರಕ್ಷಿತವಾಗಿದೆ"}
+{"id": "5955", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "ക്രമസമാധാനത്തിൽ നഗരം എത്രത്തോളം സുരക്ഷിതമാണ്"}
+{"id": "5955", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "சட்டம் ஒழுங்கு தொடர்பாக நகரம் எவ்வளவு பாதுகாப்பானது"}
+{"id": "5955", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "شہر امن و امان کے حوالے سے کتنا محفوظ ہے"}
+{"id": "8990", "half": "unseen", "lang": "en", "kind": "calendar_set", "q": "make event"}
+{"id": "8990", "half": "unseen", "lang": "hi", "kind": "calendar_set", "q": "आयोजन बनाओ"}
+{"id": "8990", "half": "unseen", "lang": "bn", "kind": "calendar_set", "q": "ইভেন্ট করুন"}
+{"id": "8990", "half": "unseen", "lang": "te", "kind": "calendar_set", "q": "ఈవెంట్ చేయి"}
+{"id": "8990", "half": "unseen", "lang": "kn", "kind": "calendar_set", "q": "ಈವೆಂಟ್ ಮಾಡಿ"}
+{"id": "8990", "half": "unseen", "lang": "ml", "kind": "calendar_set", "q": "പരിപാടി ഉണ്ടാക്കുക"}
+{"id": "8990", "half": "unseen", "lang": "ta", "kind": "calendar_set", "q": "நிகழ்வை உருவாக்கு"}
+{"id": "8990", "half": "unseen", "lang": "ur", "kind": "calendar_set", "q": "تقریب بناؤ"}
+{"id": "366", "half": "unseen", "lang": "en", "kind": "news_query", "q": "please tell me the latest news"}
+{"id": "366", "half": "unseen", "lang": "hi", "kind": "news_query", "q": "कृपया मुझे ताजा खबर बताओ"}
+{"id": "366", "half": "unseen", "lang": "bn", "kind": "news_query", "q": "আমাকে সর্বশেষ খবর বলুন"}
+{"id": "366", "half": "unseen", "lang": "te", "kind": "news_query", "q": "దయచేసి నాకు తాజా వార్తలు చెప్పండి"}
+{"id": "366", "half": "unseen", "lang": "kn", "kind": "news_query", "q": "ದಯವಿಟ್ಟು ಇತ್ತೀಚಿನ ಸುದ್ದಿಯನ್ನು ನನಗೆ ತಿಳಿಸಿ"}
+{"id": "366", "half": "unseen", "lang": "ml", "kind": "news_query", "q": "ദയവായി ഏറ്റവും പുതിയ വാർത്തകൾ എന്നോട് പറയൂ"}
+{"id": "366", "half": "unseen", "lang": "ta", "kind": "news_query", "q": "சமீபத்திய செய்திகளை என்னிடம் கூறுங்கள்"}
+{"id": "366", "half": "unseen", "lang": "ur", "kind": "news_query", "q": "براہ کرم مجھے تازہ ترین خبریں بتانا"}
+{"id": "6388", "half": "unseen", "lang": "en", "kind": "general_quirky", "q": "my day was great"}
+{"id": "6388", "half": "unseen", "lang": "hi", "kind": "general_quirky", "q": "मेरा दिन महान था"}
+{"id": "6388", "half": "unseen", "lang": "bn", "kind": "general_quirky", "q": "আমার দিন মহান ছিল"}
+{"id": "6388", "half": "unseen", "lang": "te", "kind": "general_quirky", "q": "నా రోజు చాలా బాగుంది"}
+{"id": "6388", "half": "unseen", "lang": "kn", "kind": "general_quirky", "q": "ನನ್ನ ದಿನ ಅದ್ಭುತವಾಗಿತ್ತು"}
+{"id": "6388", "half": "unseen", "lang": "ml", "kind": "general_quirky", "q": "എന്റെ ദിവസം മികച്ചതായിരുന്നു"}
+{"id": "6388", "half": "unseen", "lang": "ta", "kind": "general_quirky", "q": "என் நாள் நன்றாக இருந்தது"}
+{"id": "6388", "half": "unseen", "lang": "ur", "kind": "general_quirky", "q": "میرا دن بہت اچھا تھا"}
+{"id": "10843", "half": "unseen", "lang": "en", "kind": "lists_remove", "q": "remove milk from my grocery list"}
+{"id": "10843", "half": "unseen", "lang": "hi", "kind": "lists_remove", "q": "मेरी किराने की सूची से दूध हटाओ"}
+{"id": "10843", "half": "unseen", "lang": "bn", "kind": "lists_remove", "q": "আমার মুদির তালিকা থেকে দুধ সরান"}
+{"id": "10843", "half": "unseen", "lang": "te", "kind": "lists_remove", "q": "నా కిరాణా జాబితా నుండి పాలను తీసివేయి"}
+{"id": "10843", "half": "unseen", "lang": "kn", "kind": "lists_remove", "q": "ನನ್ನ ಗ್ರೋಸರಿ ಲಿಸ್ಟನಿಂದ ಹಾಲನ್ನು ತೆಗೆದುಹಾಕಿ"}
+{"id": "10843", "half": "unseen", "lang": "ml", "kind": "lists_remove", "q": "എന്റെ പലചരക്ക് പട്ടികയിൽ നിന്ന് പാൽ നീക്കം ചെയ്യുക"}
+{"id": "10843", "half": "unseen", "lang": "ta", "kind": "lists_remove", "q": "எனது மளிகை பட்டியலில் இருந்து பாலை அகற்று"}
+{"id": "10843", "half": "unseen", "lang": "ur", "kind": "lists_remove", "q": "میری گروسری فہرست سے دودھ نکال دیں"}
+{"id": "16273", "half": "unseen", "lang": "en", "kind": "email_querycontact", "q": "how do i reach sarah"}
+{"id": "16273", "half": "unseen", "lang": "hi", "kind": "email_querycontact", "q": "मैं रोहिणी कैसे पहुँचूँ"}
+{"id": "16273", "half": "unseen", "lang": "bn", "kind": "email_querycontact", "q": "আমি কিভাবে রাকিবার কাছে পৌঁছাব"}
+{"id": "16273", "half": "unseen", "lang": "te", "kind": "email_querycontact", "q": "నేను సారాను ఎలా చేరుకోవాలి"}
+{"id": "16273", "half": "unseen", "lang": "kn", "kind": "email_querycontact", "q": "ನಾನು ದ್ವಾರಕೀಶ್ ತಲುಪುವುದು ಹೇಗೆ"}
+{"id": "16273", "half": "unseen", "lang": "ml", "kind": "email_querycontact", "q": "ഞാൻ എങ്ങനെ സാറയുമായി ബന്ധപ്പെടും"}
+{"id": "16273", "half": "unseen", "lang": "ta", "kind": "email_querycontact", "q": "சாராவை எப்படி தொடர்பு கொள்வது"}
+{"id": "16273", "half": "unseen", "lang": "ur", "kind": "email_querycontact", "q": "میں مریم تک کیسے پہنچوں"}
+{"id": "3486", "half": "unseen", "lang": "en", "kind": "audio_volume_down", "q": "speak softer please"}
+{"id": "3486", "half": "unseen", "lang": "hi", "kind": "audio_volume_down", "q": "कृपया आवाज़ कम करें"}
+{"id": "3486", "half": "unseen", "lang": "bn", "kind": "audio_volume_down", "q": "দয়া করে আস্তে কথা বলুন"}
+{"id": "3486", "half": "unseen", "lang": "te", "kind": "audio_volume_down", "q": "దయచేసి మృదువుగా మాట్లాడండి"}
+{"id": "3486", "half": "unseen", "lang": "kn", "kind": "audio_volume_down", "q": "ದಯವಿಟ್ಟು ಮೃದುವಾಗಿ ಮಾತನಾಡಿ"}
+{"id": "3486", "half": "unseen", "lang": "ml", "kind": "audio_volume_down", "q": "ദയവായി പതുക്കെ സംസാരിക്കുക"}
+{"id": "3486", "half": "unseen", "lang": "ta", "kind": "audio_volume_down", "q": "தயவுசெய்து மென்மையாக பேசுங்கள்"}
+{"id": "3486", "half": "unseen", "lang": "ur", "kind": "audio_volume_down", "q": "براہ کرم نرمی سے بولیں"}
+{"id": "16891", "half": "unseen", "lang": "en", "kind": "email_sendemail", "q": "send john smith and email"}
+{"id": "16891", "half": "unseen", "lang": "hi", "kind": "email_sendemail", "q": "राम सिंह को एक ईमेल भेजें"}
+{"id": "16891", "half": "unseen", "lang": "bn", "kind": "email_sendemail", "q": "জীবন সরকারকে পাঠান এবং ইমেইল করুন"}
+{"id": "16891", "half": "unseen", "lang": "te", "kind": "email_sendemail", "q": "పవన్ కళ్యాణ్ కు ఈమెయిల్ పంపు"}
+{"id": "16891", "half": "unseen", "lang": "kn", "kind": "email_sendemail", "q": "ಅನುರಾಜ ಮತ್ತು ಇಮೇಲ್ ಕಳುಹಿಸಿ"}
+{"id": "16891", "half": "unseen", "lang": "ml", "kind": "email_sendemail", "q": "സെബിന് ഒരു ഈമെയില്‍ അയയ്ക്കുക"}
+{"id": "16891", "half": "unseen", "lang": "ta", "kind": "email_sendemail", "q": "ஜான் ஸ்மித் மற்றும் மின்னஞ்சல் அனுப்பவும்"}
+{"id": "16891", "half": "unseen", "lang": "ur", "kind": "email_sendemail", "q": "امین خان کو ای میل بھیجیں"}
+{"id": "6432", "half": "unseen", "lang": "en", "kind": "general_quirky", "q": "today the following happened to me i had a meeting with george"}
+{"id": "6432", "half": "unseen", "lang": "hi", "kind": "general_quirky", "q": "आज मेरे साथ निम्नलिखित हुआ मेरी रमेश से बैठक हुई"}
+{"id": "6432", "half": "unseen", "lang": "bn", "kind": "general_quirky", "q": "আজ আমার সাথে নিম্নলিখিতটি ঘটেছে আমি রুবেলের সাথে একটি সভা করেছি"}
+{"id": "6432", "half": "unseen", "lang": "te", "kind": "general_quirky", "q": "ఈ రోజు నేను రాము తో సమావేశం అయ్యాను"}
+{"id": "6432", "half": "unseen", "lang": "kn", "kind": "general_quirky", "q": "ಇಂದು ನಾನು ಜಾರ್ಜ್ ಅವರನ್ನು ಭೇಟಿಯಾಗಿದ್ದೆವು ಸಭೆಯಲ್ಲಿ"}
+{"id": "6432", "half": "unseen", "lang": "ml", "kind": "general_quirky", "q": "ഇന്ന് ഞാൻ ജോർജുമായി ഒരു കൂടിക്കാഴ്ച നടത്തി"}
+{"id": "6432", "half": "unseen", "lang": "ta", "kind": "general_quirky", "q": "இன்று எனக்கு பின்வருவன நடந்தது நான் பாலாவை சந்தித்தேன்"}
+{"id": "6432", "half": "unseen", "lang": "ur", "kind": "general_quirky", "q": "آج میرے ساتھ مندرجہ ذیل ہوا میری کریم سے ملاقات ہوئی"}
+{"id": "1059", "half": "unseen", "lang": "en", "kind": "iot_cleaning", "q": "turn on the robot vacuum cleaner"}
+{"id": "1059", "half": "unseen", "lang": "hi", "kind": "iot_cleaning", "q": "रोबोट वैक्यूम क्लीनर को शुरू करो"}
+{"id": "1059", "half": "unseen", "lang": "bn", "kind": "iot_cleaning", "q": "রোবট ভ্যাকুয়াম ক্লিনার চালু করুন"}
+{"id": "1059", "half": "unseen", "lang": "te", "kind": "iot_cleaning", "q": "రోబోట్ వాక్యూం క్లీనర్ ఆన్ చేయండి"}
+{"id": "1059", "half": "unseen", "lang": "kn", "kind": "iot_cleaning", "q": "ರೋಬೋಟ್ ವ್ಯಾಕ್ಯೂಮ್ ಕ್ಲೀನರ್ ಅನ್ನು ಆನ್ ಮಾಡಿ"}
+{"id": "1059", "half": "unseen", "lang": "ml", "kind": "iot_cleaning", "q": "റോബോട്ട് വാക്വം ക്ലീനർ ഓണാക്കുക"}
+{"id": "1059", "half": "unseen", "lang": "ta", "kind": "iot_cleaning", "q": "ரோபோ வெற்றிட கிளீனரை இயக்கவும்"}
+{"id": "1059", "half": "unseen", "lang": "ur", "kind": "iot_cleaning", "q": "روبوٹ ویکیوم کلینر کو آن کریں"}
+{"id": "11345", "half": "unseen", "lang": "en", "kind": "play_podcasts", "q": "play next episode of podcast"}
+{"id": "11345", "half": "unseen", "lang": "hi", "kind": "play_podcasts", "q": "पॉडकास्ट का next episode चलाएं"}
+{"id": "11345", "half": "unseen", "lang": "bn", "kind": "play_podcasts", "q": "পডক্যাস্টের পরের পর্বটি বাজাও"}
+{"id": "11345", "half": "unseen", "lang": "te", "kind": "play_podcasts", "q": "పోడ్‌కాస్ట్ తరువాత ఎపిసోడ్ ప్లే చేయి"}
+{"id": "11345", "half": "unseen", "lang": "kn", "kind": "play_podcasts", "q": "ಪಾಡ್‌ಕ್ಯಾಸ್ಟ್‌ನ ನೆಕ್ಸ್ಟ್ ಎಪಿಸೋಡ್ ಪ್ಲೇ ಮಾಡಿ"}
+{"id": "11345", "half": "unseen", "lang": "ml", "kind": "play_podcasts", "q": "അടുത്ത അദ്ധ്യായം പോഡ് കാസ്റ്റ് പ്ലേ ചെയ്യുക"}
+{"id": "11345", "half": "unseen", "lang": "ta", "kind": "play_podcasts", "q": "போட்காஸ்டின் அடுத்த பாகம் ஒளிபரப்பவும்"}
+{"id": "11345", "half": "unseen", "lang": "ur", "kind": "play_podcasts", "q": "پوڈ کاسٹ کی اگلی قسط چلائیں"}
+{"id": "4174", "half": "unseen", "lang": "en", "kind": "iot_hue_lightchange", "q": "hey olly chance the current light settings"}
+{"id": "4174", "half": "unseen", "lang": "hi", "kind": "iot_hue_lightchange", "q": "olly लाइट की वर्तमान सेटिंग को बदल दो"}
+{"id": "4174", "half": "unseen", "lang": "bn", "kind": "iot_hue_lightchange", "q": "olly আলোর বর্তমান সেটিংস পরিবর্তন করুন"}
+{"id": "4174", "half": "unseen", "lang": "te", "kind": "iot_hue_lightchange", "q": "హే ఒల్లీ ప్రస్తుత లైట్ సెట్టింగ్‌లకు అవకాశం ఉంది"}
+{"id": "4174", "half": "unseen", "lang": "kn", "kind": "iot_hue_lightchange", "q": "ಹೇ olly ಚಾನ್ಸ್ ಪ್ರಸ್ತುತ ಬೆಳಕಿನ ಸೆಟ್ಟಿಂಗ್‌ಗಳು"}
+{"id": "4174", "half": "unseen", "lang": "ml", "kind": "iot_hue_lightchange", "q": "ഹേയ് ഓളി ചാൻസ് നിലവിലെ ലൈറ്റ് ക്രമീകരണം"}
+{"id": "4174", "half": "unseen", "lang": "ta", "kind": "iot_hue_lightchange", "q": "விளக்கு அமைக்க இது தான் சரியான சமய்ம்"}
+{"id": "4174", "half": "unseen", "lang": "ur", "kind": "iot_hue_lightchange", "q": "ارے اولی چانس موجودہ روشنی کی ترتیبات"}
+{"id": "10061", "half": "unseen", "lang": "en", "kind": "cooking_recipe", "q": "what should i make for dinner"}
+{"id": "10061", "half": "unseen", "lang": "hi", "kind": "cooking_recipe", "q": "मुझे रात के खाने के लिए क्या बनाना चाहिए"}
+{"id": "10061", "half": "unseen", "lang": "bn", "kind": "cooking_recipe", "q": "রাতের খাবারের জন্য আমার কি করা উচিত"}
+{"id": "10061", "half": "unseen", "lang": "te", "kind": "cooking_recipe", "q": "రాత్రి వంట కి ఏమి చేయాలి"}
+{"id": "10061", "half": "unseen", "lang": "kn", "kind": "cooking_recipe", "q": "ನಾನು ಊಟಕ್ಕೆ ಏನು ಮಾಡಬೇಕು"}
+{"id": "10061", "half": "unseen", "lang": "ml", "kind": "cooking_recipe", "q": "അത്താഴത്തിന് ഞാൻ എന്ത് ഉണ്ടാക്കണം"}
+{"id": "10061", "half": "unseen", "lang": "ta", "kind": "cooking_recipe", "q": "இரவு உணவிற்கு நான் என்ன செய்ய வேண்டும்"}
+{"id": "10061", "half": "unseen", "lang": "ur", "kind": "cooking_recipe", "q": "مجھے رات کے کھانے کے لیے کیا بنانا چاہیے"}
+{"id": "14879", "half": "unseen", "lang": "en", "kind": "qa_definition", "q": "meaning of"}
+{"id": "14879", "half": "unseen", "lang": "hi", "kind": "qa_definition", "q": "का अर्थ"}
+{"id": "14879", "half": "unseen", "lang": "bn", "kind": "qa_definition", "q": "এর অর্থ"}
+{"id": "14879", "half": "unseen", "lang": "te", "kind": "qa_definition", "q": "యొక్క అర్ధము"}
+{"id": "14879", "half": "unseen", "lang": "kn", "kind": "qa_definition", "q": "ಅರ್ಥ"}
+{"id": "14879", "half": "unseen", "lang": "ml", "kind": "qa_definition", "q": "എന്നതിന്റെ അർത്ഥം"}
+{"id": "14879", "half": "unseen", "lang": "ta", "kind": "qa_definition", "q": "அர்த்தம்"}
+{"id": "14879", "half": "unseen", "lang": "ur", "kind": "qa_definition", "q": "کا مطلب"}
+{"id": "15231", "half": "unseen", "lang": "en", "kind": "social_post", "q": "my trip to goa photo post it on instagram"}
+{"id": "15231", "half": "unseen", "lang": "hi", "kind": "social_post", "q": "मेरी गोवा यात्रा की तस्वीर इसे इंस्टाग्राम पर पोस्ट करें"}
+{"id": "15231", "half": "unseen", "lang": "bn", "kind": "social_post", "q": "আমার গোয়া ভ্রমণের ছবি ইনস্টাগ্রামে পোস্ট করুন"}
+{"id": "15231", "half": "unseen", "lang": "te", "kind": "social_post", "q": "నా గోవా పర్యటన ఫోటోను ఇన్‌స్టాగ్రామ్‌లో పోస్ట్ చేయండి"}
+{"id": "15231", "half": "unseen", "lang": "kn", "kind": "social_post", "q": "ನನ್ನ ಗೋವಾ ಪ್ರವಾಸದ ಫೋಟೋವನ್ನು instagram ನಲ್ಲಿ ಪೋಸ್ಟ್ ಮಾಡಿ"}
+{"id": "15231", "half": "unseen", "lang": "ml", "kind": "social_post", "q": "എൻ്റെ ഗോവ യാത്രയുടെ ചിത്രം ഇൻസ്റ്റഗ്രാമിൽ പോസ്റ്റ് ചെയ്യുക"}
+{"id": "15231", "half": "unseen", "lang": "ta", "kind": "social_post", "q": "எனது கோவா பயணம் புகைப்படத்தை இன்ஸ்டகிராம் யில் பதிவிடுங்கள்"}
+{"id": "15231", "half": "unseen", "lang": "ur", "kind": "social_post", "q": "میری گوا کے سفر کی تصویر اسے instagram پر پوسٹ کرتا ہوں"}
+{"id": "4258", "half": "unseen", "lang": "en", "kind": "news_query", "q": "what's the latest news"}
+{"id": "4258", "half": "unseen", "lang": "hi", "kind": "news_query", "q": "ताजा खबर क्या है"}
+{"id": "4258", "half": "unseen", "lang": "bn", "kind": "news_query", "q": "সর্বশেষ খবর কি"}
+{"id": "4258", "half": "unseen", "lang": "te", "kind": "news_query", "q": "తాజా వార్తలు ఏమిటి"}
+{"id": "4258", "half": "unseen", "lang": "kn", "kind": "news_query", "q": "ಇತ್ತೀಚಿನ ಸುದ್ದಿ ಏನು"}
+{"id": "4258", "half": "unseen", "lang": "ml", "kind": "news_query", "q": "എന്താണ് ഏറ്റവും പുതിയ വാർത്ത"}
+{"id": "4258", "half": "unseen", "lang": "ta", "kind": "news_query", "q": "சமீபத்திய செய்தி என்ன"}
+{"id": "4258", "half": "unseen", "lang": "ur", "kind": "news_query", "q": "تازہ ترین خبر کیا ہے"}
+{"id": "12159", "half": "unseen", "lang": "en", "kind": "transport_taxi", "q": "can you book an uber for me"}
+{"id": "12159", "half": "unseen", "lang": "hi", "kind": "transport_taxi", "q": "क्या तुम मेरे लिए एक उबर book कर सकते हो"}
+{"id": "12159", "half": "unseen", "lang": "bn", "kind": "transport_taxi", "q": "আপনি কি আমার জন্য একটি উবার বুক করতে পারেন"}
+{"id": "12159", "half": "unseen", "lang": "te", "kind": "transport_taxi", "q": "నువ్వు నా కోసం uber బుక్ చేయగలవా"}
+{"id": "12159", "half": "unseen", "lang": "kn", "kind": "transport_taxi", "q": "ನೀವು ನನಗಾಗಿ ಉಬರ್ ಅನ್ನು ಬುಕ್ ಮಾಡಬಹುದೇ"}
+{"id": "12159", "half": "unseen", "lang": "ml", "kind": "transport_taxi", "q": "എനിക്കായി ഒരു യൂബർ ബുക്ക് ചെയ്യാമോ"}
+{"id": "12159", "half": "unseen", "lang": "ta", "kind": "transport_taxi", "q": "நீங்கள் எனக்காக ஒரு ஊபரைப் பதிவு செய்ய முடியுமா"}
+{"id": "12159", "half": "unseen", "lang": "ur", "kind": "transport_taxi", "q": "کیا تم میرے لئے ایک uber بوک کرا سکتے ہو"}
+{"id": "6015", "half": "unseen", "lang": "en", "kind": "iot_hue_lightdim", "q": "decrease brightness of lights"}
+{"id": "6015", "half": "unseen", "lang": "hi", "kind": "iot_hue_lightdim", "q": "रोशनी की चमक कम करें"}
+{"id": "6015", "half": "unseen", "lang": "bn", "kind": "iot_hue_lightdim", "q": "লাইটের উজ্জ্বলতা কমান"}
+{"id": "6015", "half": "unseen", "lang": "te", "kind": "iot_hue_lightdim", "q": "లైట్ల ప్రకాశాన్ని తగ్గిస్తుంది"}
+{"id": "6015", "half": "unseen", "lang": "kn", "kind": "iot_hue_lightdim", "q": "ಲೈಟ್ಸ್ ಹೊಳಪನ್ನು ಕಡಿಮೆ ಮಾಡಿ"}
+{"id": "6015", "half": "unseen", "lang": "ml", "kind": "iot_hue_lightdim", "q": "വിളക്കുകളുടെ പ്രകാശ തീവ്രത കുറക്കുക"}
+{"id": "6015", "half": "unseen", "lang": "ta", "kind": "iot_hue_lightdim", "q": "விளக்குகளின் பிரகாசத்தை குறைக்கவும்"}
+{"id": "6015", "half": "unseen", "lang": "ur", "kind": "iot_hue_lightdim", "q": "روشنی کی چمک کو کم کریں"}
+{"id": "10563", "half": "unseen", "lang": "en", "kind": "lists_createoradd", "q": "can you create a list for me"}
+{"id": "10563", "half": "unseen", "lang": "hi", "kind": "lists_createoradd", "q": "क्या आप मेरे लिए एक list बना सकते हैं"}
+{"id": "10563", "half": "unseen", "lang": "bn", "kind": "lists_createoradd", "q": "আপনি আমার জন্য একটি তালিকা তৈরি করতে পারেন"}
+{"id": "10563", "half": "unseen", "lang": "te", "kind": "lists_createoradd", "q": "మీరు నా కోసం ఒక జాబితా ను సృష్టించగలరా"}
+{"id": "10563", "half": "unseen", "lang": "kn", "kind": "lists_createoradd", "q": "ನೀವು ನನಗಾಗಿ ಪಟ್ಟಿಯನ್ನು ರಚಿಸಬಹುದೇ"}
+{"id": "10563", "half": "unseen", "lang": "ml", "kind": "lists_createoradd", "q": "എനിക്കായി ഒരു പട്ടിക ഉണ്ടാക്കാമോ"}
+{"id": "10563", "half": "unseen", "lang": "ta", "kind": "lists_createoradd", "q": "எனக்காக ஒரு பட்டியல் உருவாக்க முடியுமா"}
+{"id": "10563", "half": "unseen", "lang": "ur", "kind": "lists_createoradd", "q": "کیا آپ میرے لیے ایک فہرست بنا سکتے ہیں"}
+{"id": "4244", "half": "unseen", "lang": "en", "kind": "iot_coffee", "q": "olly turn on the coffee machine to make me some coffee"}
+{"id": "4244", "half": "unseen", "lang": "hi", "kind": "iot_coffee", "q": "olly मेरे लिए कुछ कॉफी बनाने के लिए कॉफी मशीन चालू करें"}
+{"id": "4244", "half": "unseen", "lang": "bn", "kind": "iot_coffee", "q": "অলি আমাকে কফি বানানোর জন্য কফি মেশিন চালু কর"}
+{"id": "4244", "half": "unseen", "lang": "te", "kind": "iot_coffee", "q": "ఓలీ నాకు కాఫీ చేయడానికి కాఫీ మెషీన్‌ని ఆన్ చేయి"}
+{"id": "4244", "half": "unseen", "lang": "kn", "kind": "iot_coffee", "q": "olly ನನಗೆ ಕಾಫಿ ಮಾಡಲು ಕಾಫಿ ಯಂತ್ರವನ್ನು ಆನ್ ಮಾಡಿ"}
+{"id": "4244", "half": "unseen", "lang": "ml", "kind": "iot_coffee", "q": "ഓളി എനിക്ക് കാപ്പി ഉണ്ടാക്കാൻ കാപ്പി യന്ത്രം ഓണാക്കുക"}
+{"id": "4244", "half": "unseen", "lang": "ta", "kind": "iot_coffee", "q": "ஒல்லி எனக்கு காபி போட காபி மெஷினை ஆன் செய்"}
+{"id": "4244", "half": "unseen", "lang": "ur", "kind": "iot_coffee", "q": "ماہی مجھے کافی بنانے کے لیے کافی مشین آن کریں"}
+{"id": "1180", "half": "unseen", "lang": "en", "kind": "news_query", "q": "find today's wapo articles about trump"}
+{"id": "1180", "half": "unseen", "lang": "hi", "kind": "news_query", "q": "मोदी के बारे में आज का वेपो सामग्री खोजें"}
+{"id": "1180", "half": "unseen", "lang": "bn", "kind": "news_query", "q": "হাসিনা সম্পর্কে আজকের প্রথম আলো নিবন্ধগুলি খুঁজুন"}
+{"id": "1180", "half": "unseen", "lang": "te", "kind": "news_query", "q": "జగన్ గురించి ఆ రోజు సాక్షి కథనాలు వెతుకు"}
+{"id": "1180", "half": "unseen", "lang": "kn", "kind": "news_query", "q": "ನರೇಂದ್ರ್ ಮೋದಿ ಅವರ ಬಗ್ಗೆ ಇಂದಿನ ವಾಪೋ ಆರ್ಟಿಕಲ್ಸ್ ಹುಡುಕಿ"}
+{"id": "1180", "half": "unseen", "lang": "ml", "kind": "news_query", "q": "ട്രംപിനെക്കുറിച്ചുള്ള ഇന്നത്തെ വാപോ ലേഖനങ്ങൾ കണ്ടെത്തുക"}
+{"id": "1180", "half": "unseen", "lang": "ta", "kind": "news_query", "q": "டிரம்பை பற்றிய இன்றைய வாபோ கட்டுரைகளைக் கண்டறியவும்"}
+{"id": "1180", "half": "unseen", "lang": "ur", "kind": "news_query", "q": "عمران خان کے بارے میں آج کے جنگ مضامین تلاش کریں"}
+{"id": "1796", "half": "unseen", "lang": "en", "kind": "datetime_query", "q": "date today"}
+{"id": "1796", "half": "unseen", "lang": "hi", "kind": "datetime_query", "q": "आज की तिथि"}
+{"id": "1796", "half": "unseen", "lang": "bn", "kind": "datetime_query", "q": "আজকের তারিখ"}
+{"id": "1796", "half": "unseen", "lang": "te", "kind": "datetime_query", "q": "ఈ రోజు తేదీ"}
+{"id": "1796", "half": "unseen", "lang": "kn", "kind": "datetime_query", "q": "ಇಂದು ದಿನಾಂಕ"}
+{"id": "1796", "half": "unseen", "lang": "ml", "kind": "datetime_query", "q": "ഇന്ന് തീയതി"}
+{"id": "1796", "half": "unseen", "lang": "ta", "kind": "datetime_query", "q": "இன்று தேதி"}
+{"id": "1796", "half": "unseen", "lang": "ur", "kind": "datetime_query", "q": "آج کی تاریخ"}
+{"id": "14283", "half": "unseen", "lang": "en", "kind": "qa_factoid", "q": "tell me about jaipur"}
+{"id": "14283", "half": "unseen", "lang": "hi", "kind": "qa_factoid", "q": "जयपुर के बारे में बताओ"}
+{"id": "14283", "half": "unseen", "lang": "bn", "kind": "qa_factoid", "q": "ঢাকা সম্পর্কে বলুন"}
+{"id": "14283", "half": "unseen", "lang": "te", "kind": "qa_factoid", "q": "జైపూర్ గురించి చెప్పు"}
+{"id": "14283", "half": "unseen", "lang": "kn", "kind": "qa_factoid", "q": "ಜೈಪುರದ ಬಗ್ಗೆ ಹೇಳಿ"}
+{"id": "14283", "half": "unseen", "lang": "ml", "kind": "qa_factoid", "q": "തിരുവനന്തപുരത്തെ കുറിച്ച് പറയൂ"}
+{"id": "14283", "half": "unseen", "lang": "ta", "kind": "qa_factoid", "q": "ஜெய்ப்பூரை பற்றி சொல்லுங்கள்"}
+{"id": "14283", "half": "unseen", "lang": "ur", "kind": "qa_factoid", "q": "مجھے لاہور کے بارے بتاؤ"}
+{"id": "16297", "half": "unseen", "lang": "en", "kind": "email_sendemail", "q": "send an email to jake to tell him thank you"}
+{"id": "16297", "half": "unseen", "lang": "hi", "kind": "email_sendemail", "q": "धन्यवाद के लिए जगदीश को एक ईमेल भेजें"}
+{"id": "16297", "half": "unseen", "lang": "bn", "kind": "email_sendemail", "q": "তাকে ধন্যবাদ জানাতে জহিরকে একটি ইমেল পাঠান"}
+{"id": "16297", "half": "unseen", "lang": "te", "kind": "email_sendemail", "q": "అతనికి ధన్యవాదాలు చెప్పడానికి అర్జున్ కి ఇమెయిల్ పంపండి"}
+{"id": "16297", "half": "unseen", "lang": "kn", "kind": "email_sendemail", "q": "ಸಿದ್ಧಾರ್ಥ್ ಧನ್ಯವಾದ ಹೇಳಲು ಇಮೇಲ್ ಕಳುಹಿಸಿ"}
+{"id": "16297", "half": "unseen", "lang": "ml", "kind": "email_sendemail", "q": "നന്ദി പറയാൻ ജയന് ഒരു ഇമെയിൽ അയയ്ക്കുക"}
+{"id": "16297", "half": "unseen", "lang": "ta", "kind": "email_sendemail", "q": "நன்றி சொல்ல ராஜா மின்னஞ்சல் அனுப்பவும்"}
+{"id": "16297", "half": "unseen", "lang": "ur", "kind": "email_sendemail", "q": "عائزہ کو ای میل کرو اور کہو تمہارا شکریہ"}
+{"id": "3582", "half": "unseen", "lang": "en", "kind": "audio_volume_mute", "q": "mute please"}
+{"id": "3582", "half": "unseen", "lang": "hi", "kind": "audio_volume_mute", "q": "कृपया म्यूट करें"}
+{"id": "3582", "half": "unseen", "lang": "bn", "kind": "audio_volume_mute", "q": "দয়া করে নিঃশব্দ"}
+{"id": "3582", "half": "unseen", "lang": "te", "kind": "audio_volume_mute", "q": "దయచేసి మ్యూట్ చేయండి"}
+{"id": "3582", "half": "unseen", "lang": "kn", "kind": "audio_volume_mute", "q": "ದಯವಿಟ್ಟು ಮ್ಯೂಟ್ ಮಾಡಿ"}
+{"id": "3582", "half": "unseen", "lang": "ml", "kind": "audio_volume_mute", "q": "ദയവായി നിശബ്ദമാക്കുക"}
+{"id": "3582", "half": "unseen", "lang": "ta", "kind": "audio_volume_mute", "q": "தயவு செய்து முடக்கு"}
+{"id": "3582", "half": "unseen", "lang": "ur", "kind": "audio_volume_mute", "q": "خاموش کرو"}
+{"id": "2917", "half": "unseen", "lang": "en", "kind": "weather_query", "q": "weekly weather report"}
+{"id": "2917", "half": "unseen", "lang": "hi", "kind": "weather_query", "q": "मौसम का साप्ताहिक विवरण"}
+{"id": "2917", "half": "unseen", "lang": "bn", "kind": "weather_query", "q": "সাপ্তাহিক আবহাওয়া প্রতিবেদন"}
+{"id": "2917", "half": "unseen", "lang": "te", "kind": "weather_query", "q": "వారపు వాతావరణ నివేదిక"}
+{"id": "2917", "half": "unseen", "lang": "kn", "kind": "weather_query", "q": "ವಾರದ ಹವಾಮಾನ ವರದಿ"}
+{"id": "2917", "half": "unseen", "lang": "ml", "kind": "weather_query", "q": "പ്രതിവാര കാലാവസ്ഥ റിപ്പോർട്ട്"}
+{"id": "2917", "half": "unseen", "lang": "ta", "kind": "weather_query", "q": "வாராந்திர வானிலை அறிக்கை"}
+{"id": "2917", "half": "unseen", "lang": "ur", "kind": "weather_query", "q": "موسم کی ہفتہ وار رپورٹ"}
+{"id": "7152", "half": "unseen", "lang": "en", "kind": "calendar_set", "q": "set lunch every day at twelve thirty"}
+{"id": "7152", "half": "unseen", "lang": "hi", "kind": "calendar_set", "q": "दोपहर का भोजन हर दिन साढ़े बारह बजे सेट करें"}
+{"id": "7152", "half": "unseen", "lang": "bn", "kind": "calendar_set", "q": "প্রতিদিন সাড়ে বারোটায় লাঞ্চ সেট করুন"}
+{"id": "7152", "half": "unseen", "lang": "te", "kind": "calendar_set", "q": "ప్రతిరోజూ పన్నెండు ముప్పైకి భోజనం పెట్టండి"}
+{"id": "7152", "half": "unseen", "lang": "kn", "kind": "calendar_set", "q": "ಪ್ರತಿ ದಿನ ಹನ್ನೆರಡು ಮೂವತ್ತು ಗಂಟೆಗೆ ಊಟವನ್ನು ಹೊಂದಿಸಿ"}
+{"id": "7152", "half": "unseen", "lang": "ml", "kind": "calendar_set", "q": "എല്ലാ ദിവസവും പന്ത്രണ്ട് മുപ്പതിന് ഉച്ചഭക്ഷണം എന്ന് സജ്ജീകരിക്കുക"}
+{"id": "7152", "half": "unseen", "lang": "ta", "kind": "calendar_set", "q": "தினமும் பன்னிரண்டு முப்பது மணிக்கு மதிய உணவை அமைக்கவும்"}
+{"id": "7152", "half": "unseen", "lang": "ur", "kind": "calendar_set", "q": "ہر روز بارہ تیس پر ظہرانہ سیٹ کرو"}
+{"id": "5707", "half": "unseen", "lang": "en", "kind": "play_music", "q": "listen to my favorites"}
+{"id": "5707", "half": "unseen", "lang": "hi", "kind": "play_music", "q": "मेरे पसंदीदा सुनो"}
+{"id": "5707", "half": "unseen", "lang": "bn", "kind": "play_music", "q": "আমার পছন্দের শুনুন"}
+{"id": "5707", "half": "unseen", "lang": "te", "kind": "play_music", "q": "నాకు ఇష్టమైనవి వినండి"}
+{"id": "5707", "half": "unseen", "lang": "kn", "kind": "play_music", "q": "ನನ್ನ ಮೆಚ್ಚಿನವುಗಳನ್ನು ಆಲಿಸಿ"}
+{"id": "5707", "half": "unseen", "lang": "ml", "kind": "play_music", "q": "എൻ്റെ പ്രിയപ്പെട്ടവ കേൾക്കൂ"}
+{"id": "5707", "half": "unseen", "lang": "ta", "kind": "play_music", "q": "எனக்கு பிடித்ததை கேளுங்கள்"}
+{"id": "5707", "half": "unseen", "lang": "ur", "kind": "play_music", "q": "میرے پسندیدہ سنو"}
+{"id": "7820", "half": "unseen", "lang": "en", "kind": "calendar_remove", "q": "erase all the events in the calendar"}
+{"id": "7820", "half": "unseen", "lang": "hi", "kind": "calendar_remove", "q": "कैलेंडर में सभी घटनाओं को मिटा दें"}
+{"id": "7820", "half": "unseen", "lang": "bn", "kind": "calendar_remove", "q": "ক্যালেন্ডারের সমস্ত ইভেন্ট মুছে ফেলুন"}
+{"id": "7820", "half": "unseen", "lang": "te", "kind": "calendar_remove", "q": "క్యాలెండర్‌లోని అన్ని ఈవెంట్‌లు తొలగించు"}
+{"id": "7820", "half": "unseen", "lang": "kn", "kind": "calendar_remove", "q": "ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿರುವ ಎಲ್ಲಾ ಈವೆಂಟ್‌ಗಳನ್ನು ಅಳಿಸಿ"}
+{"id": "7820", "half": "unseen", "lang": "ml", "kind": "calendar_remove", "q": "കലണ്ടറിലെ പരിപാടികളും മായ്‌ക്കുക"}
+{"id": "7820", "half": "unseen", "lang": "ta", "kind": "calendar_remove", "q": "காலெண்டரில் உள்ள அனைத்து நிகழ்வுகளையும் அழிக்கவும்"}
+{"id": "7820", "half": "unseen", "lang": "ur", "kind": "calendar_remove", "q": "کیلنڈر میں تمام تقریبات کو مٹا دیں"}
+{"id": "7289", "half": "unseen", "lang": "en", "kind": "calendar_remove", "q": "get rid of all events with jeff"}
+{"id": "7289", "half": "unseen", "lang": "hi", "kind": "calendar_remove", "q": "सोनू के साथ सभी आयोजन से छुटकारा पाएं"}
+{"id": "7289", "half": "unseen", "lang": "bn", "kind": "calendar_remove", "q": "রায়হানের সাথে সব ইভেন্টগুলি মুছে ফেলুন"}
+{"id": "7289", "half": "unseen", "lang": "te", "kind": "calendar_remove", "q": "విశాల్ తో అన్ని ఈవెంట్‌లను వదిలించుకోండి"}
+{"id": "7289", "half": "unseen", "lang": "kn", "kind": "calendar_remove", "q": "ಸಂದೀಪ್ ಎಲ್ಲಾ ಘಟನೆಗಳನ್ನು ತೊಡೆದುಹಾಕಲು"}
+{"id": "7289", "half": "unseen", "lang": "ml", "kind": "calendar_remove", "q": "സജിനുമായിട്ടുള്ള എല്ലാ പരിപാടികളും ഒഴിവാക്കുക"}
+{"id": "7289", "half": "unseen", "lang": "ta", "kind": "calendar_remove", "q": "ராஜாவுடனான அனைத்து நிகழ்வுகளிலிருந்து விடுபடவும்"}
+{"id": "7289", "half": "unseen", "lang": "ur", "kind": "calendar_remove", "q": "جعفر کے ساتھ تمام تقریبات سے چھٹکارہ پالو"}
+{"id": "10792", "half": "unseen", "lang": "en", "kind": "lists_createoradd", "q": "i need to make a list"}
+{"id": "10792", "half": "unseen", "lang": "hi", "kind": "lists_createoradd", "q": "मुझे एक सूची बनाने की जरूरत है"}
+{"id": "10792", "half": "unseen", "lang": "bn", "kind": "lists_createoradd", "q": "আমাকে একটি তালিকা করতে হবে"}
+{"id": "10792", "half": "unseen", "lang": "te", "kind": "lists_createoradd", "q": "నేను జాబితా తయారు చేయాలి"}
+{"id": "10792", "half": "unseen", "lang": "kn", "kind": "lists_createoradd", "q": "ನಾನು ಪಟ್ಟಿಯನ್ನು ಮಾಡಬೇಕಾಗಿದೆ"}
+{"id": "10792", "half": "unseen", "lang": "ml", "kind": "lists_createoradd", "q": "എനിക്ക് ഒരു പട്ടിക ഉണ്ടാക്കണം"}
+{"id": "10792", "half": "unseen", "lang": "ta", "kind": "lists_createoradd", "q": "நான் ஒரு பட்டியல் தயாரிக்க வேண்டும்"}
+{"id": "10792", "half": "unseen", "lang": "ur", "kind": "lists_createoradd", "q": "مجھے ایک فہرست بنانے کی ضرورت ہے"}
+{"id": "4580", "half": "unseen", "lang": "en", "kind": "datetime_query", "q": "what is the time in chicago"}
+{"id": "4580", "half": "unseen", "lang": "hi", "kind": "datetime_query", "q": "आगरा में समय क्या है"}
+{"id": "4580", "half": "unseen", "lang": "bn", "kind": "datetime_query", "q": "ঢাকার সময় কত"}
+{"id": "4580", "half": "unseen", "lang": "te", "kind": "datetime_query", "q": "కూనూర్లో సమయం ఎంత"}
+{"id": "4580", "half": "unseen", "lang": "kn", "kind": "datetime_query", "q": "ಇಂಡಿಯಾ ಸಮಯ ಏನು"}
+{"id": "4580", "half": "unseen", "lang": "ml", "kind": "datetime_query", "q": "ചെന്നൈയിൽ സമയം എത്രയാണ്"}
+{"id": "4580", "half": "unseen", "lang": "ta", "kind": "datetime_query", "q": "சிகாகோவின் நேரம் என்ன"}
+{"id": "4580", "half": "unseen", "lang": "ur", "kind": "datetime_query", "q": "بہا ول پور میں کیا وقت ہے"}
+{"id": "8791", "half": "unseen", "lang": "en", "kind": "calendar_query", "q": "more information on this event"}
+{"id": "8791", "half": "unseen", "lang": "hi", "kind": "calendar_query", "q": "इस घटना के बारे में अधिक जानकारी"}
+{"id": "8791", "half": "unseen", "lang": "bn", "kind": "calendar_query", "q": "এই ইভেন্টে আরও তথ্য"}
+{"id": "8791", "half": "unseen", "lang": "te", "kind": "calendar_query", "q": "ఈ ఈవెంట్ మీద ఇంకా సమాచారము"}
+{"id": "8791", "half": "unseen", "lang": "kn", "kind": "calendar_query", "q": "ಈ ಘಟನೆಯ ಕುರಿತು ಹೆಚ್ಚಿನ ಮಾಹಿತಿ"}
+{"id": "8791", "half": "unseen", "lang": "ml", "kind": "calendar_query", "q": "ഈ പരിപാടിയെക്കുറിച്ച് കൂടുതൽ വിവരങ്ങൾ നൽകുക"}
+{"id": "8791", "half": "unseen", "lang": "ta", "kind": "calendar_query", "q": "இந்த நிகழ்வு பற்றிய கூடுதல் தகவல்கள் உள்ளதா"}
+{"id": "8791", "half": "unseen", "lang": "ur", "kind": "calendar_query", "q": "اس تقریب کے بارے میں مزید معلومات"}
+{"id": "16916", "half": "unseen", "lang": "en", "kind": "email_sendemail", "q": "hey reply a mail which i received"}
+{"id": "16916", "half": "unseen", "lang": "hi", "kind": "email_sendemail", "q": "हे एक मेल का उत्तर दें जो मुझे प्राप्त हुआ"}
+{"id": "16916", "half": "unseen", "lang": "bn", "kind": "email_sendemail", "q": "এই যে আমার প্রাপ্ত ইমেইলের উত্তর দিন"}
+{"id": "16916", "half": "unseen", "lang": "te", "kind": "email_sendemail", "q": "హే నేను అందుకున్న మెయిల్‌కు ప్రత్యుత్తరం ఇవ్వండి"}
+{"id": "16916", "half": "unseen", "lang": "kn", "kind": "email_sendemail", "q": "ಹೇ ನಾನು ಸ್ವೀಕರಿಸಿದ ಮೇಲ್ಗೆ ಉತ್ತರಿಸಿ"}
+{"id": "16916", "half": "unseen", "lang": "ml", "kind": "email_sendemail", "q": "ഹേയ് എനിക്ക് ലഭിച്ച ഒരു മെയിലിന് മറുപടി നൽകുക"}
+{"id": "16916", "half": "unseen", "lang": "ta", "kind": "email_sendemail", "q": "ஏய் எனக்கு வந்த ஒரு அஞ்சல் பதில்"}
+{"id": "16916", "half": "unseen", "lang": "ur", "kind": "email_sendemail", "q": "ہاۓ جواب دو میل کا جو میں نے موصول کی"}
+{"id": "13798", "half": "unseen", "lang": "en", "kind": "qa_factoid", "q": "how many square miles is the average country on earth"}
+{"id": "13798", "half": "unseen", "lang": "hi", "kind": "qa_factoid", "q": "पृथ्वी पर औसत देश कितने वर्ग मील है"}
+{"id": "13798", "half": "unseen", "lang": "bn", "kind": "qa_factoid", "q": "পৃথিবীর গড় দেশ কত বর্গ মাইল"}
+{"id": "13798", "half": "unseen", "lang": "te", "kind": "qa_factoid", "q": "భూమిపై సగటు దేశం ఎన్ని చదరపు మైళ్లు"}
+{"id": "13798", "half": "unseen", "lang": "kn", "kind": "qa_factoid", "q": "ಭೂಮಿಯ ಮೇಲಿನ ಸರಾಸರಿ ದೇಶ ಎಷ್ಟು ಚದರ ಮೈಲುಗಳು"}
+{"id": "13798", "half": "unseen", "lang": "ml", "kind": "qa_factoid", "q": "ഭൂമിയിലെ ശരാശരി രാജ്യം എത്ര ചതുരശ്ര മൈൽ ആണ്"}
+{"id": "13798", "half": "unseen", "lang": "ta", "kind": "qa_factoid", "q": "பூமியின் சராசரி நாடு எத்தனை சதுர மைல்கள்"}
+{"id": "13798", "half": "unseen", "lang": "ur", "kind": "qa_factoid", "q": "زمین پر اوسط ملک کتنے مربع میل ہے"}

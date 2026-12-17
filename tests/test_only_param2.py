@@ -25,6 +25,9 @@ class OnlyParam2(unittest.TestCase):
                 if re.match(r"\s*(import|from)\s", line) or f.name.startswith("requirements"):
                     self.assertIsNone(re.search(bad, line, re.I), f"{f}: {line}")
 
+    def test_pages_use_no_speech_service(self):
+        for f in (ROOT / "src/static").glob("*.[hj]*"): self.assertNotRegex(f.read_text(encoding="utf8"), r"SpeechRecognition|speechSynthesis|getUserMedia", f.name)
+
     def test_one_place_calls_the_network(self):
         users = [f.name for f in (ROOT / "src").rglob("*.py") if re.search(r"httpx|requests|urllib|aiohttp", f.read_text(encoding="utf8"))]
         self.assertEqual(users, ["param2.py"])

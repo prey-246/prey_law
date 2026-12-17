@@ -1,0 +1,197 @@
+{
+ "doc": {
+  "title": "Order on minimum wages, File No. 6/1/2026-VDA",
+  "publisher": "Labour Bureau, Ministry of Labour and Employment",
+  "page": "https://clc.gov.in/?page_id=144",
+  "url": "https://clc.gov.in/wp-content/uploads/2026/10/VDA-Oct-26.pdf",
+  "sha256": "dd88901c039b0dcbb400370e0cbc5213aa290629cea19b8f3e45b02ad51d0b75",
+  "published": "2026-09-30",
+  "in_force": "2026-10-01",
+  "until": "2027-04-01",
+  "checked": "2026-12-17"
+ },
+ "rates": {
+  "farm": {
+   "un": [
+    537,
+    491,
+    486
+   ],
+   "semi": [
+    587,
+    539,
+    496
+   ],
+   "skill": [
+    637,
+    587,
+    538
+   ],
+   "high": [
+    705,
+    655,
+    587
+   ]
+  },
+  "build": {
+   "un": [
+    840,
+    704,
+    565
+   ],
+   "semi": [
+    933,
+    794,
+    661
+   ],
+   "skill": [
+    1024,
+    933,
+    794
+   ],
+   "high": [
+    1111,
+    1024,
+    933
+   ]
+  },
+  "clean": [
+   840,
+   704,
+   565
+  ],
+  "load": [
+   840,
+   704,
+   565
+  ],
+  "guard": [
+   1024,
+   933,
+   794
+  ],
+  "armed": [
+   1111,
+   1024,
+   933
+  ],
+  "mine_up": {
+   "un": 565,
+   "semi": 704,
+   "skill": 840,
+   "high": 979
+  },
+  "mine_down": {
+   "un": 704,
+   "semi": 840,
+   "skill": 979,
+   "high": 1095
+  }
+ },
+ "A": [
+  "Ahmedabad",
+  "Bengaluru",
+  "Chennai",
+  "Delhi",
+  "Faridabad",
+  "Ghaziabad",
+  "Greater Mumbai",
+  "Gurgaon (Gurugram)",
+  "Hyderabad",
+  "Kanpur",
+  "Kolkata",
+  "Lucknow",
+  "Nagpur",
+  "Navi Mumbai",
+  "Noida",
+  "Pune",
+  "Secunderabad"
+ ],
+ "B": [
+  "Agra",
+  "Ajmer",
+  "Aligarh",
+  "Allahabad (Prayagraj)",
+  "Amravati",
+  "Amritsar",
+  "Asansol",
+  "Aurangabad",
+  "Bareilly",
+  "Belgaum (Belagavi)",
+  "Bhavnagar",
+  "Bhiwandi",
+  "Bhopal",
+  "Bhubaneshwar",
+  "Bikaner",
+  "Bokaro Steel City",
+  "Chandigarh",
+  "Coimbatore",
+  "Cuttack",
+  "Dehradun",
+  "Dhanbad",
+  "Durg-Bhilai Nagar",
+  "Durgapur",
+  "Erode",
+  "Firozabad",
+  "Goa",
+  "Gorakhpur",
+  "Gulbarga (Kalaburagi)",
+  "Guntur",
+  "Guwahati",
+  "Gwalior",
+  "Hubli-Dharwad",
+  "Indore",
+  "Jabalpur",
+  "Jaipur",
+  "Jalandhar",
+  "Jammu",
+  "Jamnagar",
+  "Jamshedpur",
+  "Jhansi",
+  "Jodhpur",
+  "Kannur",
+  "Kochi",
+  "Kolhapur",
+  "Kollam",
+  "Kota",
+  "Kozhikode",
+  "Ludhiana",
+  "Madurai",
+  "Malappuram",
+  "Malegaon",
+  "Mangalore (Mangaluru)",
+  "Meerut",
+  "Moradabad",
+  "Mysore (Mysuru)",
+  "Nanded Waghala",
+  "Nasik (Nashik)",
+  "Nellore",
+  "Panchkula",
+  "Patna",
+  "Port Blair",
+  "Puducherry",
+  "Raipur",
+  "Rajkot",
+  "Ranchi",
+  "Raurkela (Rourkela)",
+  "Saharanpur",
+  "Salem",
+  "Sangli",
+  "Shillong",
+  "Siliguri",
+  "Solapur",
+  "Srinagar",
+  "Surat",
+  "Thiruvananthapuram",
+  "Thrissur",
+  "Tiruchirappalli",
+  "Tiruppur",
+  "Ujjain",
+  "Vadodara",
+  "Varanasi",
+  "Vasai-Virar City",
+  "Vijayawada",
+  "Visakhapatnam",
+  "Warangal"
+ ]
+}

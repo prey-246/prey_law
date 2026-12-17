@@ -8,7 +8,7 @@ Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). The only AI mod
 
 ![A question typed in English letters, and the official sentence in Hindi and English](extra/images/slip.png)
 
-**Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [How the law is checked](#how-the-law-is-checked) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
+**Contents:** [Problem](#the-problem) · [Rules we worked under](#rules-we-worked-under) · [What we built](#what-we-built) · [Run it](#run-it) · [How the law is checked](#how-the-law-is-checked) · [Every call to a model](#every-call-to-a-model) · [How it works](#how-it-works) · [Ideas we considered](#ideas-we-considered) · [Can it grow?](#can-it-grow) · [What changed and why](#what-changed-and-why) · [Results](#results) · [Languages](#languages) · [Limits](#limits) · [Files](#files) · [Credits](#credits)
 
 ## The problem
 
@@ -41,6 +41,7 @@ We set ourselves two more: **say "not sure" rather than guess**, because a wrong
 | **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
 | **Prepare my case** | Finds several problems in one message, asks for what is missing one question at a time, points out answers that do not fit together, lists the papers to collect, and prints one page for the labour office |
 | **What may be owed** | Works out unpaid pay, overtime, cuts and gratuity from the worker's own numbers, and shows every sum and the law behind it |
+| **Minimum wage check** | For workplaces under the Central Government, compares the worker's pay with the official rates from 1 October 2026 |
 | **Group claim (Saanjhi Parchi)** | Turns several workers' statements, in different languages, into one draft of the official Form II |
 | **English-letter typing** | Understands "pagar nahi mila" as well as "पगार नहीं मिला" |
 | **Why this match?** | Shows which words Param 2 relied on |
@@ -81,7 +82,7 @@ The only AI model is **BharatGen `param2-embedding`**. All calls go through `src
 | Group claim | Each sentence of the statements, plus its own-script version if typed in English letters | Same |
 | Evaluation | The test questions | Same |
 
-`python -m unittest discover tests` checks that Param 2's address is the only one contacted and that no other model library is included. The optional Speak button uses the browser's own speech input, for accessibility only. It may send audio to the browser's maker.
+`python -m unittest discover tests` checks that Param 2's address is the only one contacted and that no other model library is included. The pages contain no speech service either, and a test checks that. People who prefer to talk can use the mic on their own phone keyboard; Parchi only ever receives text.
 
 ## How it works
 
@@ -120,6 +121,7 @@ A real complaint is often several problems at once: "removed without telling me,
 4. **Ask.** Each right has its own short list of questions, written in advance. Parchi asks one at a time, the most useful first (`src/static/ask.js`): the kind of workplace before the State, because it decides which rules apply. It skips what the message already says or what can be worked out, accepts "I do not know", and says when the important ones are done. It also points out answers that do not fit, such as five unpaid months in a job started last month, and warns when a legal time limit may have passed. It never changes an answer. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
 5. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
    - A month is 26 days and a day is 8 hours: Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4).
+   - Central minimum wages come from the Labour Bureau's [order of 30 September 2026](https://clc.gov.in/wp-content/uploads/2026/10/VDA-Oct-26.pdf): 44 rates by work, skill and area, and 102 cities (`src/rates.py`). The order is a scan, so its English and Hindi tables were read and typed in, and code checks that every row adds up. States set their own rates for other workplaces, and Parchi says so instead of guessing.
    - Overtime is at least twice the normal rate: Code on Wages, section 14.
    - Gratuity is 15 days' pay for each year, usually after five years: Code on Social Security, section 53.
 
@@ -184,6 +186,18 @@ Later we looked at seven larger ideas. We combined three into "Prepare my case" 
 
 We also ran the public Param 2 weights on our own machine as a possible backup. Its vectors matched the API's on 149 test texts (similarity 0.9999 or higher). **The product does not use it.**
 
+## Can it grow?
+
+**Speed.** A question needs one call to Param 2, usually 0.8 seconds (about 1 second on slow days), measured on our own calls. Our search after that takes about 1 millisecond.
+
+**More laws.** Everything is compared in memory, with no database. The Param 2 comparison with 100 times more text took 12 milliseconds on a laptop.
+
+**Cost.** One question sends one or two short texts to Param 2, or a few more for "Prepare my case". Browsing, slips, examples, questions, sums and the printed page need no call at all. The stored data is about 3 MB.
+
+**Adding a right:** list the official lines, write everyday phrases and a "Check first" note, then run the build. Nothing is trained. **Adding a language:** questions already work in Param 2's languages; a slip needs an official translation, which the build pairs by itself.
+
+**What does not grow by itself:** a person must check each note against the law, update the wage rates twice a year, and review new languages.
+
 ## What changed and why
 
 | Step | What we found | What we changed |
@@ -203,6 +217,7 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 13. Numbers | "15 hazaar", "डेढ़" and dates were ignored | New number reader, and the sum of what may be owed |
 | 14. Extra problems | "Prepare my case" forced every piece, even "my wife is expecting", onto the nearest right | Added plain background to the comparison and weighed all pieces together. Unseen: extras 33 to 14, confident mistakes 7 to 1 |
 | 15. Questions and sources | All questions came at once, and notes named laws without a way to check them | One question at a time, checks for answers that do not fit, and a dated Gazette record for all 40 sections |
+| 16. Unrelated messages | On 800 everyday messages from a public dataset, 60 got a confident but pointless slip. "Cancel my appointment" looked like losing a job | Added about 200 everyday phrases as a topic to refuse: 60 to 2 |
 
 ## Results
 
@@ -226,6 +241,16 @@ The new version refuses slightly less well. After seeing these mistakes we fixed
 
 **Read this with care:** the same AI tool drafted the test messages and the new example phrases. No phrase copies a test message (`tests/test_phrases.py` checks this), but their style may be alike, so real workers' messages are likely to score lower.
 
+**Unrelated messages, unseen.** Does Parchi stay quiet when someone asks for music or a taxi? We took 200 messages from the public [MASSIVE](https://huggingface.co/datasets/AmazonScience/massive) test set, each in English, Hindi, Bengali, Telugu, Kannada, Malayalam, Tamil and Urdu. People translated these, not AI. We looked at one half to find the problem, and ran the other half only after the fix.
+
+| 800 messages, the half we had not looked at | Before | After |
+|---|---|---|
+| Correctly refused | 578 (72%) | **770 (96%)** |
+| Offered "not sure" choices | 162 | 28 |
+| Confident and wrong | 60 | **2** |
+
+The tests of real work problems did not get worse. One mistake left: "how safe is the city" still suggests safety gear. Messages and both runs: `evaluation/refusal.jsonl`, `evaluation/refusal_runs.jsonl`.
+
 **Earlier unseen tests**, each the first run of the version at that time:
 
 | Test | Right first | Confident and wrong |
@@ -237,7 +262,7 @@ The new version refuses slightly less well. After seeing these mistakes we fixed
 
 The current version, on those same messages (now seen, and used for tuning): 57 of 61 right first on the 84 (61 are covered since the job-loss slip was added), 24 of 25 on the 31, both problems found in 23 of 26, and 40 of 42 statements.
 
-**All test questions were written by AI, and an AI coding tool marked the right answers.** They show how Parchi behaves, not how it would do with real workers.
+**All test questions about work were written by AI, and an AI coding tool marked the right answers.** They show how Parchi behaves, not how it would do with real workers.
 
 ### Final test: 84 questions in 20 Indian languages and English
 
@@ -337,11 +362,11 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 - The text is a government announcement of 21 November 2025, not the full law. Some lines were written about one sector, and the page says which.
 - Each slip has a "Check first" note with the main condition and law section. We drafted these notes with an AI coding tool from the Codes and 2026 Central Rules. They are not official text, and no lawyer has reviewed them.
 - The release says "8 -12 hours per day", but the Code says eight, so that sentence is never shown.
-- No real worker has used or tested Parchi yet. Every test question so far was written by AI.
+- No real worker has used or tested Parchi yet. Every test question about work so far was written by AI.
 - No speaker of each language has checked the pairs, notes or test labels.
 - State rules may differ. Parchi does not give legal advice.
-- The sum of what may be owed is only as good as the numbers typed in. It does not check minimum wages, and no lawyer has reviewed it.
-- Refusals are the weaker side: some questions outside its scope still get a slip.
+- The sum of what may be owed is only as good as the numbers typed in. It does not know State minimum wages, and no lawyer has reviewed it. The central rates change every April and October; from 1 April 2027 the page says they are probably out of date.
+- Some questions outside its scope still get a slip, mainly ones about safety or odd work topics.
 
 ## Files
 
@@ -353,6 +378,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `src/phrases.py` | Everyday phrases for each right and for topics not covered |
 | `src/restore.py`, `src/roman.py`, `src/spoken.py` | Word lookup for English-letter typing |
 | `src/law.py`, `src/static/law.js`, `data/law.json` | The law records, their checks, and how they are shown |
+| `src/rates.py`, `data/rates.json` | Official central minimum wages |
 | `src/case.py`, `src/facts.py`, `src/static/case.html`, `src/static/money.js`, `src/static/ask.js` | Prepare my case, number reading and the sum |
 | `src/claim.py`, `src/grounds.py` | Group claim |
 | `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
@@ -363,6 +389,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 ## Credits
 
 - Official text: Press Information Bureau, Government of India, [release 2192463](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463), used under [PIB's policy](https://pib.gov.in/Content/102_2_Copyright-Policy.aspx). Only spacing and bullets were changed.
-- Dataset: [PIB Parallel](https://huggingface.co/datasets/micahchoo/pib-parallel).
+- Datasets: [PIB Parallel](https://huggingface.co/datasets/micahchoo/pib-parallel) for official text and word counts. [MASSIVE](https://huggingface.co/datasets/AmazonScience/massive) by Amazon ([paper](https://arxiv.org/abs/2204.08582), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), through the [MTEB copy](https://huggingface.co/datasets/mteb/amazon_massive_intent), for the refusal test only; we took a sample and changed no text.
+- Minimum wages: Labour Bureau, Government of India, from the Chief Labour Commissioner's [site](https://clc.gov.in/?page_id=144).
 - Libraries: FastAPI, Uvicorn, NumPy, httpx; pandas and PyArrow for building. Fonts: Google Noto.
 - Built with Claude Code.

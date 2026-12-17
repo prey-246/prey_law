@@ -3,7 +3,7 @@ import json, unicodedata, unittest
 from difflib import SequenceMatcher
 
 from src.param2 import ROOT
-from src.phrases import CONTEXT, MORE, NOT_OURS, OFFICE
+from src.phrases import CONTEXT, EVERYDAY, MORE, NOT_OURS, OFFICE
 
 plain = lambda s: " ".join("".join(c if unicodedata.category(c)[0] in "LMN" else " " for c in s.lower()).split())
 
@@ -13,7 +13,7 @@ class Phrases(unittest.TestCase):
         seen = {plain(r[k]) for f in (ROOT / "evaluation").glob("*.jsonl") for r in map(json.loads, f.read_text(encoding="utf8").splitlines()) for k in ("q", "typed", "own") if isinstance(r.get(k), str)}
         seen |= {plain(l) for l in (ROOT / "evaluation/final_questions.txt").read_text(encoding="utf8").splitlines() if l.strip()}
         close = []
-        for p in [p for v in MORE.values() for p in v] + NOT_OURS + OFFICE + CONTEXT:
+        for p in [p for v in MORE.values() for p in v] + NOT_OURS + OFFICE + CONTEXT + EVERYDAY:
             m = SequenceMatcher(None, "", plain(p), autojunk=False)
             for q in seen:
                 m.set_seq1(q)
