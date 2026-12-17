@@ -1,5 +1,6 @@
-"""Prepare my case: one message may hold several problems. Split it with fixed rules, let
-Param 2 match each part to a right, and leave every decision to the worker."""
+"""Prepare my case: one message may hold several problems. Fixed rules split it into pieces,
+Param 2 compares each piece and each pair of neighbours with the rights, with topics Parchi
+does not cover and with plain background, and the best-supported set is kept. The worker decides."""
 import json, re, unicodedata
 
 import numpy as np
@@ -17,8 +18,14 @@ EXAMPLES = ["The contractor did not pay me for two months and then removed me wi
             "bina bataye kaam se nikal diya aur do mahine ka paisa bhi nahi diya"]
 STOP = r"[।.!?؟;,،\n۔]+"
 JOIN = ("and but also then aur lekin magar और लेकिन मगर तथा आणि पण અને পরন্তু এবং আর কিন্তু আৰু ਅਤੇ ਪਰ ଏବଂ କିନ୍ତୁ மேலும் ஆனால் మరియు కానీ ಮತ್ತು ಆದರೆ കൂടാതെ പക്ഷേ എന്നാൽ اور لیکن तर").split()
-SAME = [{"late_pay", "old_dues"}, {"pf_esi", "esi_small"}]   # two names for one problem: keep the better match
-MAX, CLOSE = 4, 0.06
+# Two names for one problem: keep the better match
+FAMILY = {"old_dues": "late_pay", "esi_small": "pf_esi", "hours": "overtime"}
+family = lambda r: FAMILY.get(r, r)
+BACKGROUND = np.load(ROOT / "data/background.npy") if (ROOT / "data/background.npy").exists() else None
+MAX = 4
+ONLY = set("only just sirf keval bas फक्त सिर्फ केवल बस मात्र ફક્ત માત્ર মাত্র শুধু மட்டும் மட்டுமே మాత్రమే కేవలం ಮಾತ್ರ ಕೇವಲ മാത്രം ਸਿਰਫ਼ ਸਿਰਫ ମାତ୍ର କେବଳ صرف phakt fakt matra mattum matrame".split())
+# Set on messages already seen, joined in pairs (python -m src.tune_case), never on case_locked.jsonl
+C = dict(back=.02, whole=1.0, keep=-.08, long=.04, sure=.04, gap=.04, floor=.6)
 
 
 def parts(q):
@@ -35,38 +42,79 @@ def parts(q):
     return [" ".join(p) for p in out][:8] or [q.strip()]
 
 
+def spans(n):
+    """The whole message first, then every piece, then every pair of neighbouring pieces."""
+    return [(0, n)] + [(i, i + k) for k in (1, 2) for i in range(n) if i + k <= n and k < n]
+
+
+def weigh(ix, S, texts, V):
+    """For each span: its best right, how far that beats every other kind of text, and its lead over the next right."""
+    E, top = [], None
+    for sp, t, v in zip(S, texts, V):
+        ids, s, d = ix.rank(t, v); far, topic = ix.outside(v); back = float(np.sort(BACKGROUND @ v)[-2:].mean()); sc = dict(zip(ids, map(float, s)))
+        top = top or sc   # the whole message
+        E.append(dict(span=sp, id=ids[0], ids=ids, score=sc[ids[0]], lead=float(d.max()) - far, back=float(d.max()) - back, topic=topic if far > max(d.max(), back) else None,
+                      gap=sc[ids[0]] - next(sc[r] for r in ids if family(r) != family(ids[0])), off=max(top.values()) - top[ids[0]]))
+    return E
+
+
+def choose(E, n, back, whole, keep, long, sure, gap, floor):
+    """Cut the message into problems and background so that the total evidence is highest.
+    Each problem counts once, and one that the whole message does not support loses evidence."""
+    at = {}
+    for e in E:
+        m = min(e["lead"], e["back"] - back) - whole * e["off"]
+        if e["score"] >= floor and m > keep: at.setdefault(e["span"][0], []).append((e, m - keep + long * (e["span"][1] - e["span"][0] - 1), m))
+    B = {0: [(0.0, {})]}
+    for i in range(n):
+        B[i] = sorted(B.get(i, []), key=lambda x: -x[0])[:12]
+        for total, have in B[i]:
+            B.setdefault(i + 1, []).append((total, have))
+            for e, u, m in at.get(i, ()):
+                f = family(e["id"]); more = u - (have[f][1] if f in have else 0)
+                B.setdefault(e["span"][1], []).append((total + max(more, 0), {**have, f: (e, u, m)} if more > 0 else have))
+    best = max(B[n], key=lambda x: x[0])[1].values()
+    return [(e, "sure" if m >= sure and e["gap"] >= gap else "maybe") for e, u, m in best]
+
+
+def join_hours(picked, E):
+    """"12 hours every day" followed by an unsure "no more money" is one problem: unpaid overtime."""
+    h = next((e for e, _ in picked if e["id"] == "hours"), None); m = next((e for e, s in picked if family(e["id"]) == "late_pay" and s == "maybe"), None)
+    if not h or not m or m["span"][0] != h["span"][1]: return picked
+    both = dict(h, id="overtime", span=(h["span"][0], m["span"][1]), ids=["overtime", "hours", m["id"]])
+    return [(e, s) for e, s in picked if e is not h and e is not m] + [(both, "maybe")]
+
+
 def issues(ix, q):
-    r = restore(q); native = r[1] if r else None; P = parts(q); P = P if len(P) > 1 else []
-    N = [(restore(p, r[0]) or (None, p))[1] if r else None for p in P]
-    texts, own = [q, *P], [native, *N]
+    r = restore(q); native = r[1] if r else None; P = parts(q); S = spans(len(P))
+    texts = [q] + [" ".join(P[i:j]) for i, j in S[1:]]; own = [native] + [(restore(t, r[0]) or (None, t))[1] if r else None for t in texts[1:]]
+    other, missed = [], []
     try:
         V = unit(embed([*texts, *(n for n in own if n)], query=True, purpose="case message", retries=2, timeout=15)[:, :DIM])
         extra = iter(V[len(texts):]); V = [unit(v + next(extra)) if n else v for v, n in zip(V, own)]; mode = "param2"
-    except ParamUnavailable: V, mode = [None] * len(texts), "words"
-    A = [ix.answer(n or t, v) for t, n, v in zip(texts, own, V)]
-    found, other, missed = {}, [], []
-    # Confident parts first, the whole message last, so an unsure part can look past a right already found.
-    for k in sorted(range(len(texts)), key=lambda k: (k == 0, A[k]["state"] != "sure")):
-        t, a, v = texts[k], A[k], V[k]
-        if a.get("topic") in ("injury", "harass") and a["topic"] not in other: other.append(a["topic"])
-        if k and a["ids"][:1] == ["late_pay"] and len(t.split()) < 6 and "pay" in facts(t, own[k]): continue   # "salary 20000 per month" only states the pay
-        if not a["ids"]:
-            if k and not a.get("topic") and not (len(t.split()) < 4 and facts(t, own[k])): missed.append(t)   # a bare amount is not a problem
-            continue
-        ids, score = a["ids"], a.get("top", 0); rid, state = ids[0], a["state"] if mode == "param2" else "maybe"
-        if k and state == "maybe" and mode == "param2" and rid in found:
-            order, sc, _ = ix.rank(own[k] or t, v)
-            if sc[0] - sc[1] < CLOSE and order[1] not in found: rid, score = order[1], float(sc[1]); ids = [rid, order[0], *order[2:3]]
-        twin = next((x for x in found if any({x, rid} <= g for g in SAME)), rid); old = found.get(twin)
-        new = dict(id=rid, state=state, score=score, said=t if k else None, near=[x for x in ids if x != rid])
-        if not old: found[rid] = new
-        elif (state == "sure", score) > (old["state"] == "sure", old["score"]):
-            del found[twin]; found[rid] = {**new, "said": new["said"] or old["said"]}
-    if "overtime" in found and "hours" in found:   # long hours without extra pay is one problem
-        h = found.pop("hours")
-        if h["state"] != "sure" and h["said"]: missed.append(h["said"])
-    L = sorted(found.values(), key=lambda x: (x["state"] != "sure", -x["score"]))[:MAX]
-    return dict(mode=mode, issues=L, other=other, missed=missed, facts=facts(q, native), read_as=native, parts=len(P) or 1)
+    except ParamUnavailable: mode = "words"
+    if mode == "words":   # keyword matching, piece by piece, never confident
+        L, found = [], set()
+        for k, (sp, t) in enumerate(zip(S, texts)):
+            if sp[1] - sp[0] > 1 and len(P) > 1: continue
+            a = ix.answer(own[k] or t, None)
+            if a["ids"] and family(a["ids"][0]) not in found: found.add(family(a["ids"][0])); L.append(dict(id=a["ids"][0], state="maybe", score=a.get("top", 0), said=t if k else None, near=a["ids"][1:3]))
+    else:
+        E = weigh(ix, S, [n or t for t, n in zip(texts, own)], V); picked = join_hours(choose(E, len(P), **C), E); used = set()
+        for e, _ in picked: used |= set(range(*e["span"]))
+        F = facts(q, native); have = {e["id"] for e, _ in picked}; hint, shown = [], set()
+        for (i, j), t, n in zip(S, texts, own):   # what the numbers say, if no problem was found there: suggested, never ticked
+            if j - i > 1 and len(P) > 1 or (len(P) > 1 and i in used): continue
+            f = facts(t, n); w = set(f"{t} {n or ''}".lower().split())
+            for rid, yes in (("deductions", "cut" in f), ("min_wage", f.get("pay", {}).get("per") == "day" and w & ONLY)):
+                if yes and rid not in have: have.add(rid); shown.add(i); hint.append(dict(id=rid, state="maybe", score=0.0, said=t if len(P) > 1 else None, near=["deductions" if rid == "min_wage" else "late_pay"]))
+        for e, t in zip(E, texts):
+            if e["topic"] in ("injury", "harass") and e["topic"] not in other: other.append(e["topic"])
+            # a piece that is neither a problem we found nor plain background is shown, not dropped
+            if e["span"][1] - e["span"][0] == 1 < len(P) and e["span"][0] not in used and not e["topic"] and e["back"] >= -.04 and not e["span"][0] in shown: missed.append(t)
+        L = [dict(id=e["id"], state=s, score=round(e["score"], 3), said=None if e["span"] == (0, len(P)) else " ".join(P[slice(*e["span"])]), near=[x for x in e["ids"][1:3]]) for e, s in picked] + hint
+    L = sorted(L, key=lambda x: (x["state"] != "sure", -x["score"]))[:MAX]
+    return dict(mode=mode, issues=L, other=other, missed=missed, facts=facts(q, native), read_as=native, parts=len(P))
 
 
 if __name__ == "__main__":
