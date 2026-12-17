@@ -64,11 +64,11 @@ The only AI model is **BharatGen `param2-embedding`**. All calls go through `src
 
 | When | Text sent | Instruction |
 |---|---|---|
-| Once, while building | Lines of the official releases, everyday example phrases, group-claim phrases, and phrases for topics Parchi does not cover | None |
+| Once, while building | Lines of the official releases, everyday example phrases, group-claim phrases, phrases for topics Parchi does not cover, and plain background sentences | None |
 | Once, while building | The example questions, example case messages and sample statements | `Retrieve text based on user query.` |
 | Each new question | The question. If it was typed in English letters, also the version in its own script | Same |
 | "Why this match?" pressed | The question, and copies with one word removed each time | Same |
-| Prepare my case | The message and each part of it, plus own-script versions if typed in English letters | Same |
+| Prepare my case | The message, each piece and each pair of neighbouring pieces, plus own-script versions if typed in English letters | Same |
 | Group claim | Each sentence of the statements, plus its own-script version if typed in English letters | Same |
 | Evaluation | The test questions | Same |
 
@@ -106,16 +106,17 @@ flowchart LR
 A real complaint is often several problems at once: "removed without telling me, and two months' pay is due".
 
 1. **Split.** Fixed rules cut the message at full stops, commas and joining words such as "and", "और" and "ஆனால்".
-2. **Match.** Param 2 matches each part, and the whole message, to a right. Unsure matches are not ticked, and the worker can change them. A part that matches nothing is shown to the worker, not dropped.
-3. **Ask.** Each right has its own short list of questions, written in advance. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
-4. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
+2. **Match.** Param 2 compares each piece, each pair of neighbouring pieces and the whole message with three kinds of text: the rights, topics Parchi does not cover, and plain background such as "I have worked here three years". Code then keeps the set of problems with the most evidence. Each problem counts once, and one that the whole message does not support loses weight (`src/case.py`).
+3. **Stay careful.** Unsure matches are not ticked, and the worker can change them. Amounts add two unticked suggestions: money cut, and very low daily pay. A piece that is neither background nor a match is shown to the worker.
+4. **Ask.** Each right has its own short list of questions, written in advance. Durations, hours and amounts already in the message are filled in by fixed rules (`src/facts.py`) and marked for checking. They read forms such as "15 hazaar", "डेढ़ महीना", "2-3 mahine", "₹12,000/-", "subah 8 se raat 10" and "September se".
+5. **Work out the sum.** Plain arithmetic in the browser (`src/static/money.js`), shown line by line. If it is unclear what an amount means, Parchi asks: pay for a month, pay for a day, or the total unpaid. It uses these rules:
    - A month is 26 days and a day is 8 hours: Code on Wages (Central) Rules, 2026, rules 3(2), 5 and 6(4).
    - Overtime is at least twice the normal rate: Code on Wages, section 14.
    - Gratuity is 15 days' pay for each year, usually after five years: Code on Social Security, section 53.
 
    It is marked as an estimate. State rules may differ, and not every job is covered.
-5. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
-6. **Print.** One page set with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
+6. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
+7. **Print.** One page set with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
 
 Only the message goes to the server and to Param 2. All other answers stay in the browser, and no files are uploaded. The questions and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
 
@@ -191,6 +192,7 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 11. Short and everyday wording | "No leave either" and similar phrases failed | Added about 450 everyday phrases for the rights and 100 for other topics, and scored against the three closest lines. On 99 unseen covered messages, right-first answers rose from 73 to 94 |
 | 12. Spoken spellings | The official word list lacks words like "solranga" and "kodtilla" | Added everyday spoken words for 12 languages, and let long vowels decide between "kal" and "kaal" |
 | 13. Numbers | "15 hazaar", "डेढ़" and dates were ignored | New number reader, and the sum of what may be owed |
+| 14. Extra problems | "Prepare my case" forced every piece, even "my wife is expecting", onto the nearest right | Added plain background to the comparison and weighed all pieces together. Unseen: extras 33 to 14, confident mistakes 7 to 1 |
 
 ## Results
 
@@ -223,7 +225,7 @@ The new version refuses slightly less well. After seeing these mistakes we fixed
 | 26 messages with two problems | Both found in 17 (one slip: 0; three choices: 16) | 2 of 42 |
 | 42 group-claim statements | 39 of 42 (keyword search: 14) | 0 of 32 |
 
-The current version, on those same messages (now seen, and used for tuning): 58 of 61 right first on the 84 (61 are covered since the job-loss slip was added), 24 of 25 on the 31, both problems found in 21 of 26, and 40 of 42 statements. Its weak spot there: confident wrong problems in "Prepare my case" rose to 4 of 55.
+The current version, on those same messages (now seen, and used for tuning): 57 of 61 right first on the 84 (61 are covered since the job-loss slip was added), 24 of 25 on the 31, both problems found in 23 of 26, and 40 of 42 statements.
 
 **All test questions were written by AI, and an AI coding tool marked the right answers.** They show how Parchi behaves, not how it would do with real workers.
 
@@ -260,19 +262,32 @@ We tested this on 31 casual messages written by AI to imitate chat typing, each 
 
 Only the first run is an unseen result ([first run](evaluation/typed_run1.md), [latest](evaluation/typed.md)). The fixes included short forms such as "nhi", and a few everyday Nepali and Assamese words, some of which appear in these messages. An AI coding tool marked the right answers before any output was seen.
 
-A second, larger check respells 111 covered questions by rule, with random misspellings: right first is 54% without the lookup and 91% with it, against 95% in their own script ([details](evaluation/roman.md)). Real typing is harder to predict. Urdu typed in English letters is read as Hindi.
+A second, larger check respells 111 covered questions by rule, with random misspellings: right first is 52% without the lookup and 91% with it, against 95% in their own script ([details](evaluation/roman.md)). Real typing is harder to predict. Urdu typed in English letters is read as Hindi.
 
 ### Messages with more than one problem
 
-36 messages, 26 of them with two problems, written with an AI coding tool before the feature was built. These are first-run results ([details](evaluation/case_run1.md)).
+**Newest unseen test.** 51 messages, [locked in a commit](evaluation/case_locked.jsonl) before this feature was changed. 28 hold two or three problems. Many include background such as family, job or pay. The old and new versions were each run once.
+
+| 51 messages, 78 problems | Old version | New version, unseen | After fixing what that run showed (seen) |
+|---|---|---|---|
+| Exactly the right set of problems | 20 | **32** | 36 |
+| Extra problems suggested | 33 | **14** | 12 |
+| Confident and wrong | 7 of 66 | **1 of 44** | 1 of 46 |
+| Problems found | **67** | 64 | 68 |
+| Every problem found (28 messages) | **21** | 19 | 20 |
+
+The new version suggests far fewer wrong problems, but at first it also missed three more real ones. All runs are in `evaluation/case_locked_runs.jsonl`. The numbers in `src/case.py` were set on 482 practice messages, made by joining old test messages (`src/tune_case.py`).
+
+**First test, first run.** 36 messages, 26 of them with two problems ([details](evaluation/case_run1.md)).
 
 | | Both problems found | Problems found | Extra ones suggested | Confident and wrong |
 |---|---|---|---|---|
 | One question, one slip | 0 of 26 | 28 of 60 | 4 | 1 of 18 |
 | One question, all three choices | 16 of 26 | 48 of 60 | 48 | 1 of 18 |
-| Prepare my case | 17 of 26 | 49 of 60 | 9 | 2 of 42 |
+| Prepare my case, first version | 17 of 26 | 49 of 60 | 9 | 2 of 42 |
+| Prepare my case, now (seen) | 23 of 26 | 57 of 60 | 2 | 0 of 52 |
 
-It finds about as many problems as showing three choices, with far fewer wrong suggestions. The weak spot then was short parts such as "no leave either"; step 11 above targets it. The injury note also appeared on four messages with no injury, so it is worded "if someone was hurt".
+The messages were written by AI, not by workers.
 
 ### Group-claim statements
 

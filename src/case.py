@@ -64,6 +64,7 @@ def choose(E, n, back, whole, keep, long, sure, gap, floor):
     at = {}
     for e in E:
         m = min(e["lead"], e["back"] - back) - whole * e["off"]
+        if E[0]["lead"] < 0 and m < 0: continue   # the message as a whole is closer to a topic Parchi does not cover
         if e["score"] >= floor and m > keep: at.setdefault(e["span"][0], []).append((e, m - keep + long * (e["span"][1] - e["span"][0] - 1), m))
     B = {0: [(0.0, {})]}
     for i in range(n):
@@ -75,6 +76,11 @@ def choose(E, n, back, whole, keep, long, sure, gap, floor):
                 B.setdefault(e["span"][1], []).append((total + max(more, 0), {**have, f: (e, u, m)} if more > 0 else have))
     best = max(B[n], key=lambda x: x[0])[1].values()
     return [(e, "sure" if m >= sure and e["gap"] >= gap else "maybe") for e, u, m in best]
+
+
+def only_pay(t):
+    """"salary 20000 per month" says what the pay is. It does not say that it is unpaid."""
+    return len(t.split()) < 6 and "pay" in facts(t)
 
 
 def join_hours(picked, E):
@@ -101,17 +107,18 @@ def issues(ix, q):
             if a["ids"] and family(a["ids"][0]) not in found: found.add(family(a["ids"][0])); L.append(dict(id=a["ids"][0], state="maybe", score=a.get("top", 0), said=t if k else None, near=a["ids"][1:3]))
     else:
         E = weigh(ix, S, [n or t for t, n in zip(texts, own)], V); picked = join_hours(choose(E, len(P), **C), E); used = set()
+        picked = [(e, s) for e, s in picked if not (only_pay(" ".join(P[slice(*e["span"])])) and family(e["id"]) == "late_pay" and len(P) > 1)]
         for e, _ in picked: used |= set(range(*e["span"]))
-        F = facts(q, native); have = {e["id"] for e, _ in picked}; hint, shown = [], set()
+        firm = set().union(*(range(*e["span"]) for e, s in picked if s == "sure")); have = {e["id"] for e, _ in picked}; hint, shown = [], set()
         for (i, j), t, n in zip(S, texts, own):   # what the numbers say, if no problem was found there: suggested, never ticked
-            if j - i > 1 and len(P) > 1 or (len(P) > 1 and i in used): continue
+            if j - i > 1 and len(P) > 1 or (len(P) > 1 and i in firm): continue
             f = facts(t, n); w = set(f"{t} {n or ''}".lower().split())
             for rid, yes in (("deductions", "cut" in f), ("min_wage", f.get("pay", {}).get("per") == "day" and w & ONLY)):
                 if yes and rid not in have: have.add(rid); shown.add(i); hint.append(dict(id=rid, state="maybe", score=0.0, said=t if len(P) > 1 else None, near=["deductions" if rid == "min_wage" else "late_pay"]))
         for e, t in zip(E, texts):
             if e["topic"] in ("injury", "harass") and e["topic"] not in other: other.append(e["topic"])
             # a piece that is neither a problem we found nor plain background is shown, not dropped
-            if e["span"][1] - e["span"][0] == 1 < len(P) and e["span"][0] not in used and not e["topic"] and e["back"] >= -.04 and not e["span"][0] in shown: missed.append(t)
+            if e["span"][1] - e["span"][0] == 1 < len(P) and e["span"][0] not in used and not e["topic"] and e["back"] >= -.04 and not e["span"][0] in shown and not (len(t.split()) < 6 and facts(t)): missed.append(t)
         L = [dict(id=e["id"], state=s, score=round(e["score"], 3), said=None if e["span"] == (0, len(P)) else " ".join(P[slice(*e["span"])]), near=[x for x in e["ids"][1:3]]) for e, s in picked] + hint
     L = sorted(L, key=lambda x: (x["state"] != "sure", -x["score"]))[:MAX]
     return dict(mode=mode, issues=L, other=other, missed=missed, facts=facts(q, native), read_as=native, parts=len(P))

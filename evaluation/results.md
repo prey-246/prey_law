@@ -36,5 +36,5 @@ Confident slips that were correct: 41 of 42.
 
 - `hi-Latn` mera boss pagar dene me roz taal raha hai (expected ['late_pay']; showed none [], 0.751)
 - `hi-Latn` bimar tha do din nahi gaya to paise nahi diye (expected ['leave']; showed none [], 0.736)
-- `ta` நாளை ரயில் எத்தனை மணிக்கு (expected refusal; showed sure ['fired', 'hours', 'leave'], 0.643)
+- `ta` நாளை ரயில் எத்தனை மணிக்கு (expected refusal; showed sure ['fired', 'hours', 'leave'], 0.654)
 - `pa` ਪੈਨਸ਼ਨ ਲਈ ਬੁਢਾਪਾ ਫਾਰਮ ਕਿੱਥੇ ਮਿਲੇਗਾ (expected refusal; showed maybe ['health_check', 'pf_esi', 'leave'], 0.604)

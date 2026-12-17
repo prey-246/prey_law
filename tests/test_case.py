@@ -37,6 +37,16 @@ class Case(unittest.TestCase):
         self.assertEqual(owed(["late_pay"], unpaid=2, unit="month"), 0)
         self.assertEqual(owed(["deductions", "late_pay"], cut=500, due=9000, pay=8000, unpaid=1), 9500)
 
+    def test_choice(self):
+        """Background and a repeated problem add nothing; an unsupported piece is left out."""
+        e = lambda a, b, rid, lead, back=.2, off=0: dict(span=(a, b), id=rid, score=.8, lead=lead, back=back, gap=.1, off=off)
+        got = lambda E, n: {x["id"]: s for x, s in case.choose(E, n, **case.C)}
+        self.assertEqual(got([e(0, 3, "leave", .1), e(0, 1, "late_pay", .2), e(1, 2, "migrant", .2, back=-.2), e(2, 3, "leave", .2)], 3), {"late_pay": "sure", "leave": "sure"})
+        self.assertEqual(got([e(0, 2, "late_pay", .1), e(0, 1, "late_pay", .2), e(1, 2, "old_dues", .1)], 2), {"late_pay": "sure"})
+        self.assertEqual(got([e(0, 2, "late_pay", .1), e(0, 1, "late_pay", .2), e(1, 2, "gig", .1, off=.3)], 2), {"late_pay": "sure"})
+        self.assertEqual(case.spans(2), [(0, 2), (0, 1), (1, 2)])
+        self.assertTrue(case.only_pay("salary 20000 per month")); self.assertFalse(case.only_pay("my salary is not paid"))
+
     def test_outage_is_never_confident(self):
         with mock.patch.object(case, "embed", side_effect=ParamUnavailable("down")):
             r = case.issues(Index(), "I have not been paid my wages and I got no bonus")
