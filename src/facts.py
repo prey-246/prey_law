@@ -113,7 +113,7 @@ def facts(*versions):
                 v = dict(n=tidy(lo), unit=u, said=said)
                 if hi != lo: v["to"] = tidy(hi)
                 if u == "hour":
-                    if hi <= 24: out.setdefault("hours", v)
+                    if hi <= 24 and not re.search("(ಗಂಟೆಗೆ|గంటలకు|గంటకు|மணிக்கு|മണിക്ക്)$", said): out.setdefault("hours", v)
                 else: out.setdefault("duration", v)
                 i += used; continue
             i += n

@@ -1,0 +1,36 @@
+{"lang": "en", "hidden": ["overtime", "gratuity"], "asked": [], "q": "I run a lathe from 8 in the morning to 8 at night. I have been in this workshop for seven years."}
+{"lang": "en", "hidden": ["rest"], "asked": [], "q": "The canteen never closes, so I cook there Monday through Sunday."}
+{"lang": "en", "hidden": ["maternity"], "asked": [], "q": "My delivery is expected in January and I lift boxes in the warehouse."}
+{"lang": "en", "hidden": ["injury"], "asked": [], "q": "A steel rod fell on my foot at the site and I am on crutches."}
+{"lang": "en", "hidden": ["payslip"], "asked": [], "q": "The supervisor hands me notes on the 8th. I sign nothing and get no breakdown."}
+{"lang": "en", "hidden": ["migrant"], "asked": [], "q": "I left Odisha two years ago and now lay bricks in Hyderabad."}
+{"lang": "en", "hidden": ["safety_gear"], "asked": [], "q": "We mix paint thinner in a closed room and my eyes burn all day."}
+{"lang": "en", "hidden": ["min_wage"], "asked": [], "q": "I fold clothes in a shop for 300 rupees a day."}
+{"lang": "en", "hidden": ["pf_esi"], "asked": [], "q": "About 40 people work in our bakery."}
+{"lang": "en", "hidden": [], "asked": [], "q": "I teach maths at a school. My hours are 9 to 3 and I like the students."}
+{"lang": "en", "hidden": [], "asked": [], "q": "Petrol prices went up again this week."}
+{"lang": "en", "hidden": [], "asked": [], "q": "My daughter is seven years old and loves drawing."}
+{"lang": "en", "hidden": [], "asked": [], "q": "I repair phones in my own shop and business is good."}
+{"lang": "hi", "hidden": ["overtime"], "asked": [], "q": "मैं ढाबे पर सुबह 6 बजे से रात 11 बजे तक रहता हूं।"}
+{"lang": "hi", "hidden": ["rest"], "asked": [], "q": "हमारी दुकान पर सोमवार से रविवार तक आना पड़ता है।"}
+{"lang": "hi", "hidden": ["gratuity"], "asked": [], "q": "मैं 15 साल से स्कूल बस चला रहा हूं, इसी स्कूल में।"}
+{"lang": "hi", "hidden": ["facilities"], "asked": [], "q": "निर्माण स्थल पर हम झाड़ियों के पीछे जाते हैं।"}
+{"lang": "hi", "hidden": ["maternity"], "asked": [], "q": "मेरी डिलीवरी अगले महीने है और मैं अभी ईंटें ढोती हूं।"}
+{"lang": "hi", "hidden": ["gig"], "asked": [], "q": "मोबाइल पर बुकिंग आती है तो सवारी छोड़ने जाता हूं।"}
+{"lang": "hi", "hidden": [], "asked": [], "q": "मुझे सरकारी नौकरी की तैयारी करनी है, कौन सी किताब पढ़ूं?"}
+{"lang": "hi", "hidden": [], "asked": [], "q": "आठ घंटे काम करके शाम को घर आ जाता हूं और बच्चों के साथ खेलता हूं।"}
+{"lang": "hi-Latn", "hidden": ["injury"], "asked": [], "q": "cutter se haath kat gaya factory me, 6 taanke lage hain"}
+{"lang": "hi-Latn", "hidden": ["letter"], "asked": [], "q": "mama ne kaam pe lagwa diya tha, koi joining paper waper nahi hai"}
+{"lang": "hi-Latn", "hidden": ["women_night"], "asked": [], "q": "main nurse hu, meri raat 9 se subah 7 tak ki duty hoti hai"}
+{"lang": "hi-Latn", "hidden": [], "asked": [], "q": "mere bhai ki shaadi hai agle mahine, main bahut khush hu"}
+{"lang": "hi-Latn", "hidden": [], "asked": [], "q": "office me sab ache hain, salary bhi har mahine 1 tarikh ko aa jati hai"}
+{"lang": "mr", "hidden": ["overtime"], "asked": [], "q": "मी रोज तेरा तास रिक्षाच्या गॅरेजमध्ये काम करतो."}
+{"lang": "bn", "hidden": ["rest"], "asked": [], "q": "দোকান কখনও বন্ধ হয় না, আমিও রোজ যাই, রবিবারও।"}
+{"lang": "ta", "hidden": ["injury"], "asked": [], "q": "இயந்திரத்தில் விரல் மாட்டிக்கொண்டது, மருத்துவமனையில் தையல் போட்டார்கள்."}
+{"lang": "te", "hidden": ["gratuity"], "asked": [], "q": "ఈ మిల్లులో పదేళ్లుగా పని చేస్తున్నాను."}
+{"lang": "gu", "hidden": ["maternity"], "asked": [], "q": "હું ફેક્ટરીમાં કામ કરું છું અને મને સાતમો મહિનો ચાલે છે."}
+{"lang": "kn", "hidden": ["overtime"], "asked": [], "q": "ದಿನಕ್ಕೆ ಹನ್ನೆರಡು ಗಂಟೆ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ."}
+{"lang": "ml", "hidden": [], "asked": [], "q": "ജോലി നന്നായി പോകുന്നു, ഞായറാഴ്ച വീട്ടിലിരിക്കും."}
+{"lang": "en", "hidden": [], "asked": ["late_pay"], "q": "My salary for two months is pending."}
+{"lang": "hi", "hidden": [], "asked": ["overtime"], "q": "ओवरटाइम का पैसा नहीं देते।"}
+{"lang": "hi-Latn", "hidden": [], "asked": ["fired"], "q": "mujhe bina notice ke nikal diya"}
