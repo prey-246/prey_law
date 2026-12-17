@@ -2115,6 +2115,42 @@
     "en": "After one year of continuous work, the employer must give one month's written notice with reasons, or a month's wages instead. They must also pay 15 days' average pay for each year worked. This does not cover dismissal as punishment or the end of a fixed-term contract. A claim must reach the Tribunal within two years. Dismissing a woman for taking maternity leave is unlawful, and she can appeal within 60 days.",
     "hi": "लगातार एक साल काम के बाद, मालिक को कारण बताकर एक महीने का लिखित नोटिस या एक महीने का वेतन देना होगा। साथ ही हर साल के काम पर 15 दिन का औसत वेतन देना होगा। सजा के तौर पर निकाले जाने या तय अवधि की नौकरी खत्म होने पर यह लागू नहीं। दावा दो साल के अंदर ट्रिब्यूनल तक पहुंचना चाहिए। मातृत्व छुट्टी लेने पर महिला को निकालना गैरकानूनी है, और वह 60 दिन में अपील कर सकती है।"
    }
+  },
+  {
+   "id": "rest",
+   "lines": [],
+   "check": {
+    "section": "OSHWC Code, s. 26",
+    "en": "A worker may not be made to work more than six days a week. Some jobs are exempt, but then a day off must be given later. Applies mostly to workplaces with 10 or more workers.",
+    "hi": "किसी मजदूर से हफ्ते में छह दिन से ज्यादा काम नहीं कराया जा सकता। कुछ कामों में छूट है, पर तब छुट्टी बाद में देनी होती है। ज्यादातर 10 या उससे ज्यादा मजदूर वाली जगहों पर लागू।"
+   }
+  },
+  {
+   "id": "payslip",
+   "lines": [],
+   "check": {
+    "section": "Code on Wages, s. 50",
+    "en": "The employer must give a wage slip, even if you are paid in cash. This does not cover homes and farms with five workers or fewer, but there too an officer can ask for proof that wages were paid.",
+    "hi": "मालिक को वेतन पर्ची देनी होगी, चाहे पैसा नकद मिले। पांच या कम मजदूर वाले घर और खेत इसमें नहीं आते, पर वहां भी अधिकारी वेतन देने का सबूत मांग सकता है।"
+   }
+  },
+  {
+   "id": "maternity",
+   "lines": [],
+   "check": {
+    "section": "Social Security Code, s. 59, 60 and 68 and First Schedule",
+    "en": "Paid leave of up to 26 weeks, or 12 weeks if you already have two or more children. You need 80 days of work in the 12 months before the due date. In the weeks before the birth, you can ask not to do heavy work or stand for long. Covers factories, mines and plantations, and shops with 10 or more workers.",
+    "hi": "26 हफ्ते तक की सवेतन छुट्टी, या दो या ज्यादा बच्चे होने पर 12 हफ्ते। डिलीवरी की तारीख से पहले के 12 महीनों में 80 दिन काम जरूरी है। जन्म से पहले के हफ्तों में आप भारी काम या देर तक खड़े रहने से मना करने की मांग कर सकती हैं। फैक्ट्री, खदान, बागान और 10 या ज्यादा मजदूर वाली दुकानों पर लागू।"
+   }
+  },
+  {
+   "id": "injury",
+   "lines": [],
+   "check": {
+    "section": "Social Security Code, s. 74 and 82 and First Schedule",
+    "en": "The employer must pay compensation for an accident caused by your work, if it stops you working for more than three days. There are exceptions, such as being drunk. Tell the employer in writing as soon as you can, and claim within two years. If you are covered by ESI, the help comes from ESI instead.",
+    "hi": "काम की वजह से हुई दुर्घटना में, अगर आप तीन दिन से ज्यादा काम नहीं कर पाते, तो मालिक को मुआवजा देना होगा। कुछ अपवाद हैं, जैसे नशे में होना। जल्दी से जल्दी मालिक को लिखकर बताएं और दो साल के अंदर दावा करें। अगर आप ईएसआई में हैं, तो मदद ईएसआई से मिलती है।"
+   }
   }
  ]
 }

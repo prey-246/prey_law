@@ -200,6 +200,16 @@
     "compensation"
    ]
   },
+  "wages|50": {
+   "doc": "wages",
+   "section": "50",
+   "gist": "Wage slips",
+   "facts": [
+    "shall issue wage slips",
+    "not more than five persons",
+    "reasonable proof"
+   ]
+  },
   "wages|59": {
    "doc": "wages",
    "section": "59",
@@ -286,10 +296,40 @@
   "ss|74": {
    "doc": "ss",
    "section": "74",
-   "gist": "Accidents on the way to or from work",
+   "gist": "Compensation for accidents at work, and on the way there",
    "facts": [
+    "liable to pay compensation",
+    "exceeding three days",
     "commuting from his residence",
     "nexus between the circumstances, time and place"
+   ]
+  },
+  "ss|59": {
+   "doc": "ss",
+   "section": "59",
+   "gist": "Lighter work before the birth, if asked for",
+   "facts": [
+    "arduous nature",
+    "long hours of standing"
+   ]
+  },
+  "ss|60": {
+   "doc": "ss",
+   "section": "60",
+   "gist": "Paid maternity leave",
+   "facts": [
+    "eighty days",
+    "twenty-six weeks",
+    "twelve weeks"
+   ]
+  },
+  "ss|82": {
+   "doc": "ss",
+   "section": "82",
+   "gist": "Notice and time limit after an accident",
+   "facts": [
+    "notice of the accident",
+    "within two years"
    ]
   },
   "ss|113": {
@@ -311,12 +351,14 @@
   "ss|First Schedule": {
    "doc": "ss",
    "section": "First Schedule",
-   "gist": "How many workers PF and ESI need",
+   "gist": "Which workplaces each benefit covers",
    "facts": [
     "twenty or more employees",
     "ten or more persons",
     "hazardous",
-    "single employee"
+    "single employee",
+    "factory, mine or plantation",
+    "to whom Chapter IV does not"
    ]
   },
   "osh|6": {
@@ -353,6 +395,15 @@
    "gist": "Eight hours of work a day",
    "facts": [
     "eight hours in a day"
+   ]
+  },
+  "osh|26": {
+   "doc": "osh",
+   "section": "26",
+   "gist": "No more than six days of work a week",
+   "facts": [
+    "more than six days",
+    "compensatory holidays"
    ]
   },
   "osh|32": {

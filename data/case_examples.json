@@ -1,4 +1,55 @@
 {
+ "I have worked in this shop for six years, from 9 in the morning to 9 at night, all seven days. My pay is 9000 a month.": {
+  "mode": "param2",
+  "issues": [
+   {
+    "id": "hours",
+    "state": "maybe",
+    "score": 0.717,
+    "said": null,
+    "near": [
+     "late_pay",
+     "min_wage"
+    ]
+   }
+  ],
+  "tell": [
+   {
+    "id": "gratuity",
+    "said": "I have worked in this shop for six years",
+    "why": "years",
+    "n": 6
+   },
+   {
+    "id": "rest",
+    "said": "all seven days",
+    "why": "week"
+   },
+   {
+    "id": "min_wage",
+    "said": "My pay is 9000 a month",
+    "why": "pay",
+    "n": 346,
+    "low": 486
+   }
+  ],
+  "other": [],
+  "missed": [],
+  "facts": {
+   "duration": {
+    "n": 6,
+    "unit": "year",
+    "said": "six years"
+   },
+   "pay": {
+    "n": 9000,
+    "said": "9000",
+    "per": "month"
+   }
+  },
+  "read_as": null,
+  "parts": 4
+ },
  "The contractor did not pay me for two months and then removed me without notice.": {
   "mode": "param2",
   "issues": [
@@ -23,6 +74,7 @@
     ]
    }
   ],
+  "tell": [],
   "other": [],
   "missed": [],
   "facts": {
@@ -62,6 +114,7 @@
     ]
    }
   ],
+  "tell": [],
   "other": [],
   "missed": [],
   "facts": {
@@ -98,6 +151,7 @@
     ]
    }
   ],
+  "tell": [],
   "other": [],
   "missed": [],
   "facts": {

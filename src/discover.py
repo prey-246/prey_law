@@ -20,6 +20,7 @@ LOW = min(x for v in json.loads((ROOT / "data/rates.json").read_text(encoding="u
 SAME = {"hours": "overtime", "old_dues": "late_pay", "esi_small": "pf_esi"}
 NOT_GIG = {"overtime", "rest", "gratuity", "letter", "payslip", "pf_esi", "min_wage"}   # rules for employees
 AGE = re.compile(r"\b(?:old|age|aged|umar|umr|umra)\b|उम्र|उमर|की बेटी|का बेटा|वय|বয়স|ઉંમર|வயது|వయస్సు|వయసు|ವಯಸ್ಸು|വയസ്")
+SEVEN = re.compile(r"\b(?:all|every one of the) (?:7|seven) days\b|\b(?:7|seven) days (?:a|per|every|in a|of the) week\b|\b24 ?[x*/] ?7\b|\bsaa?ton? (?:ke saa?ton? )?din\b|सातों दिन|सातही दिवस|সাত দিনই|সপ্তাহে (?:সাত|৭) ?দিন|સાતે(?:ય)? દિવસ|வாரத்தில் ஏழு நாட்களும்|ఏడు రోజులూ|వారానికి ఏడు రోజులు|ವಾರದ ಏಳು ದಿನ|ആഴ്ചയിൽ ഏഴ് ദിവസവും|ساتوں دن", re.I)
 PEOPLE = "people persons workers employees labourers staff log logo mazdoor kamgar लोग लोक मजदूर मज़दूर कर्मचारी कामगार जण জন শ্রমিক માણસો લોકો કામદારો பேர் కార్మికు మంది ಜನ ಕಾರ್ಮಿಕ പേർ തൊഴിലാളി لوگ مزدور".split()
 TENS = {"twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90, "chalis": 40, "chaalis": 40, "pachas": 50, "चालीस": 40, "पचास": 50, "साठ": 60, "सत्तर": 70, "अस्सी": 80, "चाळीस": 40, "पन्नास": 50, "চল্লিশ": 40, "ষাট": 60, "ચાલીસ": 40, "સાઠ": 60, "நாற்பது": 40, "அறுபது": 60, "నలభై": 40, "అరవై": 60, "ನಲವತ್ತು": 40, "ಅರವತ್ತು": 60}
 
@@ -58,23 +59,24 @@ def score(v):
     s = V @ v; return {k: float(np.sort(s[r])[-2:].mean()) for k, r in ROW.items()}
 
 
-def discover(spans, now, busy=()):
+def discover(spans, now):
     """spans: [((start, end), text as typed, own script or None, vector, similarity to plain background,
     (closest right, its similarity))], single pieces and pairs.
-    busy: pieces where a problem was clearly found. Returns [{id, said, span, why}], best supported first."""
+    Returns [{id, said, span, why}], best supported first."""
     out, ones = {}, [x for x in spans if x[0][1] - x[0][0] == 1]
     def add(sp, t, rid, why, s, **k):
         if rid not in out or s > out[rid]["s"]: out[rid] = dict(id=rid, said=t, span=sp, why=why, s=s, **k)
     for sp, t, n, v, b, (right, near) in spans:
         e = score(v); calm = max(b, e["fine"]); best = max((k for k in e if k != "fine"), key=e.get); lead = e[best] - calm; one = sp[1] - sp[0] == 1
-        if lead > C["lead"] + (0 if one else C["pair"]) and e[best] > C["floor"] and (right == best or e[best] - near > C["near"]) and not set(range(*sp)) & set(busy): add(sp, t, best, "fact", lead)
+        if lead > C["lead"] + (0 if one else C["pair"]) and e[best] > C["floor"] and (right == best or e[best] - near > C["near"]): add(sp, t, best, "fact", lead)
         if not one: continue
         f = facts(t, n); y = years(t, f, now) or (years(n, f, now) if n else None)
         if y and 5 <= y < 60 and e["gratuity"] - calm > C["tenure"]: add(sp, t, "gratuity", "years", 1 + y / 100, n=y)
         h = f.get("hours", {}).get("n")
         if h and 8 < h <= 24: add(sp, t, "overtime", "hours", 1 + h / 100, n=h)
         p = f.get("pay"); day = p and (p["n"] if p["per"] == "day" else p["n"] / 26)
-        if day and day < LOW: add(sp, t, "min_wage", "pay", 1, n=p["n"], per=p["per"])
+        if day and day < LOW: add(sp, t, "min_wage", "pay", 1, n=round(day), low=LOW)
+        if SEVEN.search(f"{t} {n or ''}"): add(sp, t, "rest", "week", 1)
         c = headcount(t) or (headcount(n) if n else None)
         if c: add(sp, t, "pf_esi", "people", 1, n=c)
     if out.get("pf_esi", {}).get("why") == "fact": del out["pf_esi"]      # needs a number of workers

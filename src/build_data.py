@@ -4,7 +4,7 @@ import json, re, sys
 import numpy as np, pandas as pd
 from .align import align
 from .param2 import ROOT, embed
-from .checks import CHECK, NOTE_ONLY
+from .checks import CHECK, EXTRA_NOTES, NOTE_ONLY
 from .phrases import MORE
 from .rights import EXTRA, R
 
@@ -67,6 +67,7 @@ def main(path):
         for v in row.values(): texts.append(v["text"]); owner.append(rid); kind.append("official")
         for p in phrases + MORE.get(rid, []): texts.append(p); owner.append(rid); kind.append("phrase")
         print(rid, {k: (v.get("cos"), v.get("check"), v["text"]) for k, v in row.items()})
+    slips += [dict(id=k, lines=[], check=dict(zip(("section", "en", "hi"), CHECK[k]))) for k in EXTRA_NOTES]
     V = embed(texts, purpose="build: index")[:, :DIM]
     V /= np.linalg.norm(V, axis=1, keepdims=True)
     out = ROOT / "data"; out.mkdir(exist_ok=True)

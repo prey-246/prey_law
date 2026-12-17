@@ -16,12 +16,13 @@ Built for the BharatGen Embeddathon 2026 (Techfest, IIT Bombay). The only AI mod
 
 | | |
 |---|---|
-| **Covers** | 22 work rights, in up to 11 languages. Questions can be asked in more |
+| **Covers** | 22 work rights with official sentences in up to 11 languages, and 4 more with a note and its law only. Questions can be asked in more |
 | **Finds the right one** | First in 94 of 99 unseen messages, in the top 3 in all 99 |
 | **Wrong but confident** | 4 of 86 on the same messages |
 | **Stays quiet when it should** | 770 of 800 unseen everyday messages that have nothing to do with work rights |
+| **Rights nobody asked about** | Points out 39 of 49 in unseen messages. The version before found 19 |
 | **Several problems at once** | Found 64 of 78 in 51 unseen messages |
-| **Law behind it** | 40 sections, each checked against the Gazette of India |
+| **Law behind it** | 45 sections, each checked against the Gazette of India |
 | **AI used** | Param 2 Embedding only. About 0.8 seconds for a question |
 | **Not done yet** | No real worker, lawyer or speaker of each language has checked it. The work-related test messages were written by AI |
 
@@ -56,6 +57,7 @@ We set ourselves two more: **say "not sure" rather than guess**, because a wrong
 | **"Check first" note** | Gives the main condition and the section of law |
 | **Where this comes from** | Shows the exact law sections behind each note, with the Gazette link, the date they came into force and the day we last checked them |
 | **Not sure / not covered** | Offers three choices when unsure. Points to the legal-aid helpline, 15100, when the topic is not covered |
+| **You may not know this** | Someone describes an ordinary day, such as working all seven days. Parchi points out rights they never asked about, each as a yes or no question |
 | **Prepare my case** | Finds several problems in one message, asks for what is missing one question at a time, points out answers that do not fit together, lists the papers to collect, and prints one page for the labour office |
 | **What may be owed** | Works out unpaid pay, overtime, cuts and gratuity from the worker's own numbers, and shows every sum and the law behind it |
 | **Minimum wage check** | For workplaces under the Central Government, compares the worker's pay with the official rates from 1 October 2026 |
@@ -76,7 +78,7 @@ python -m uvicorn src.app:app --port 8017
 
 Without a key, browsing, slips and the example questions still work. New questions use word matching only, and the page says so.
 
-`python -m unittest discover tests` runs 21 checks: that only Param 2 is contacted, that every law section has a record, that the sums are right, and that no example phrase copies a test message.
+`python -m unittest discover tests` runs 27 checks: that only Param 2 is contacted, that every law section has a record, that the sums are right, and that no example phrase copies a test message.
 
 **Rebuilding** is needed only after changing the rights, notes or phrases. It needs `requirements-build.txt` and the November 2025 file of PIB Parallel (`FILE` below).
 
@@ -86,6 +88,7 @@ python -m src.build_data FILE
 python -m src.restore FILE
 python -m src.demo_claim
 python -m src.build_examples
+python -m src.discover       # phrases for rights nobody asked about
 python -m src.case
 python -m src.law            # checks the law sections against the Gazette again
 python -m src.rates          # checks the wage order
@@ -95,7 +98,7 @@ python -m src.rates          # checks the wage order
 
 Slips quote a press release, which is not the law. So every law section named in a note, a sum or a form has its own record in `data/law.json`: document, type, number, section, date in force, where it applies, official link, file fingerprint and the day it was checked.
 
-`python -m src.law` downloads the six documents from the Gazette of India, finds each of the 40 sections, and confirms the words behind each fact we state, such as "seventh day" or "twice the normal rate". A test then fails if any note names a section without a record, a date does not fit, or a slip has no source. Differences in numbers between translations are listed for a person to read. The result is in [evaluation/source_check.md](evaluation/source_check.md).
+`python -m src.law` downloads the six documents from the Gazette of India, finds each of the 45 sections, and confirms the words behind each fact we state, such as "seventh day" or "twice the normal rate". A test then fails if any note names a section without a record, a date does not fit, or a slip has no source. Differences in numbers between translations are listed for a person to read. The result is in [evaluation/source_check.md](evaluation/source_check.md).
 
 Building this found three things to fix: the safety-gear note named no section, the contract-work note did not give the 50-worker limit, and the Wages Rules had been renamed. The check cannot say what a law means, and it does not discover new amendments by itself. After six months the site tells people the check is old.
 
@@ -105,7 +108,7 @@ The only AI model is **BharatGen `param2-embedding`**. All calls go through `src
 
 | When | Text sent | Instruction |
 |---|---|---|
-| Once, while building | Lines of the official releases, everyday example phrases, group-claim phrases, phrases for topics Parchi does not cover, and plain background sentences | None |
+| Once, while building | Lines of the official releases, everyday example phrases, group-claim phrases, phrases for topics Parchi does not cover, everyday facts, and plain background sentences | None |
 | Once, while building | The example questions, example case messages and sample statements | `Retrieve text based on user query.` |
 | Each new question | The question. If it was typed in English letters, also the version in its own script | Same |
 | "Why this match?" pressed | The question, and copies with one word removed each time | Same |
@@ -165,7 +168,19 @@ A real complaint is often several problems at once: "removed without telling me,
 8. **Central or State?** The kind of workplace decides which government's rules are likely to apply, following section 2(d) of the Code on Wages. Parchi does not hold each State's rules.
 9. **Print.** One page with the worker's own words, the official sentences in two languages, the facts, the papers they have and the papers still to collect.
 
-The questions and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
+### You may not know this
+
+People cannot ask about a right they have never heard of. So "Prepare my case" also looks for everyday facts that point to one (`src/discover.py`).
+
+![Rights that the worker did not ask about](extra/images/discover.png)
+
+1. **Number rules.** More than eight hours a day points to overtime, five years in one job to gratuity, seven days a week to the weekly day off, ten or more workers to PF and ESI. Pay below ₹486 a day, the lowest central rate, points to the minimum wage.
+2. **Meaning.** Param 2 compares each piece of the message with about 250 short facts in ten languages, such as "I am pregnant and still working" or "I was hired by word of mouth". Opposite facts, such as "Sunday is my day off", stop false alarms. This uses the vectors already made for the message, so it needs no extra call.
+3. **Ask.** Each suggestion shows the worker's own words, the rule and its law section, and asks "Is this true for you?". Nothing is added without a yes.
+
+Four rights were added for this: weekly day off, wage slip, maternity leave, and compensation for accidents at work. The official release has no sentence we could use for them, so Parchi shows a note with the checked law section and says there is no official sentence.
+
+The questions, notes and lists are in English and Hindi. They were drafted with an AI coding tool, and no lawyer has checked them.
 
 ### Group claim (Saanjhi Parchi)
 
@@ -219,7 +234,13 @@ Later we looked at seven larger ideas:
 | 6. Show when sources disagree | Small part: it warns that State rules may differ, and the one wrong line in the release is hidden |
 | 7. Check every source | Built: see [How the law is checked](#how-the-law-is-checked) |
 
-We also left out linking complaints across sites.
+Three more ideas came later:
+
+| Idea | What we did |
+|---|---|
+| Point out rights the worker did not ask about | Built: [You may not know this](#you-may-not-know-this) |
+| Find patterns of exploitation across many workers' reports | Left out. It needs stored reports linked to an employer, could reveal who complained, and could accuse an employer on unchecked claims. Group claim covers the safe part: workers choose to join |
+| A report on where Parchi fails | Built: see the [coverage report](#where-parchi-still-fails) |
 
 **Tried and dropped**
 
@@ -265,11 +286,12 @@ We also ran the public Param 2 weights on our own machine as a possible backup. 
 | 12. Spoken spellings | The official word list lacks words like "solranga" and "kodtilla" | Added everyday spoken words for 12 languages, and let long vowels decide between "kal" and "kaal" |
 | 13. Numbers | "15 hazaar", "डेढ़" and dates were ignored | New number reader, and the sum of what may be owed |
 | 14. Extra problems | "Prepare my case" forced every piece, even "my wife is expecting", onto the nearest right | Added plain background to the comparison and weighed all pieces together. Unseen: extras 33 to 14, confident mistakes 7 to 1 |
-| 15. Questions and sources | All questions came at once, and notes named laws without a way to check them | One question at a time, checks for answers that do not fit, and a dated Gazette record for all 40 sections |
+| 15. Questions and sources | All questions came at once, and notes named laws without a way to check them | One question at a time, checks for answers that do not fit, and a dated Gazette record for all 45 sections |
 | 16. Unrelated messages | On 800 everyday messages from a public dataset, 60 got a confident but pointless slip. "Cancel my appointment" looked like losing a job | Added about 200 everyday phrases as a topic to refuse: 60 to 2 |
 | 17. Pay below the minimum | Parchi could only say "ask the labour office" | Official central rates from October 2026, compared with the worker's pay |
 | 18. Speech input | The Speak button used the browser's own speech service | Removed. A hint points to the phone keyboard's mic, and a test keeps speech services out |
-| 19. No real users yet | Every work-related test message was written by AI | A test kit, with consent text and rules that keep the test fair |
+| 19. Rights people do not know | Someone who worked all seven days for six years, without complaining, got no answer | Everyday facts now point to rights, as questions. Unseen: 39 of 49 found, before 19 |
+| 20. No real users yet | Every work-related test message was written by AI | A test kit, with consent text and rules that keep the test fair |
 
 ## Results
 
@@ -380,6 +402,31 @@ The new version suggests far fewer wrong problems, but at first it also missed t
 
 The messages were written by AI, not by workers.
 
+### Rights nobody asked about
+
+56 messages, [locked in a commit](evaluation/hidden_locked.jsonl) before the feature was built. Most describe normal work without complaining, and their facts point to 49 rights. 12 hold nothing to find.
+
+| | Before | New version, unseen | Current version (seen) |
+|---|---|---|---|
+| Rights found | 19 of 49 | **39 of 49** | 45 of 49 |
+| Wrong ones shown, in all | 38 | **24** | 24 |
+| Wrong and confident | 8 | 7 | 2 |
+| "You may not know this": wrong suggestions | | **3 of 23** | 3 of 29 |
+| Messages with nothing to find that got a suggestion | | **0 of 12** | 0 of 12 |
+
+Most of the wrong ones are unsure matches from the older search, marked "not sure" and never ticked. On 800 unseen everyday messages that have nothing to do with work rights, 5 got a suggestion. The tests above did not get worse. The messages were written by AI. All runs are in `evaluation/hidden_runs.jsonl`.
+
+### Where Parchi still fails
+
+`python -m src.coverage` sends all 451 test messages through the current version and ranks what to fix first ([report](evaluation/coverage.md)). Priority is the severity of the mistakes times the highest failure rate the tests cannot rule out, so something we hardly tested ranks high too. It is plain counting.
+
+What it says now:
+
+1. **Typing in English letters is tested well only for Hindi.** It has 55 such messages here. No other language has more than 8.
+2. **The new rights need more tests**, above all wage slip and maternity.
+3. **Women and night work, and money cut from pay,** have the most mistakes to fix among the rights tested more.
+4. **No State rules, and no official text in Tamil or Punjabi.**
+
 ### Group-claim statements
 
 42 statements drafted with an AI coding tool ([details](evaluation/claims.md)). The first run got 39 right. The English-letter lookup, added later, made it 40.
@@ -428,7 +475,7 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 ## What is next
 
 1. Test with 10 to 15 real workers, using the kit.
-2. Have a legal-aid volunteer read the 22 "Check first" notes, and speakers read the pages and pairs.
+2. Have a legal-aid volunteer read the 26 "Check first" notes, and speakers read the pages and pairs.
 3. Slips that open without internet, and sharing on WhatsApp.
 4. Official minimum wages for two or three States.
 
@@ -444,6 +491,8 @@ The questions were drafted with an AI coding tool, not collected from workers. T
 | `src/law.py`, `src/static/law.js`, `data/law.json` | The law records, their checks, and how they are shown |
 | `src/rates.py`, `data/rates.json` | Official central minimum wages |
 | `src/case.py`, `src/facts.py`, `src/static/case.html`, `src/static/money.js`, `src/static/ask.js` | Prepare my case, number reading and the sum |
+| `src/discover.py`, `src/events.py` | Rights nobody asked about |
+| `src/coverage.py`, `evaluation/coverage.md` | Where Parchi fails, and what to fix first |
 | `src/claim.py`, `src/grounds.py` | Group claim |
 | `src/rights.py`, `src/checks.py`, `src/align.py`, `src/build_data.py` | The rights, the notes, and how slips are built |
 | `src/evaluate*.py`, `src/final_test.py` | The tests behind every table here |

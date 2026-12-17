@@ -5,6 +5,7 @@ python -m src.law --audit    check the stored records and slips without the inte
 import datetime, hashlib, json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
+from .checks import EXTRA_NOTES, NOTE_ONLY
 from .param2 import ROOT
 
 FILE, REPORT, STALE_DAYS = ROOT / "data/law.json", ROOT / "evaluation/source_check.md", 180
@@ -37,6 +38,7 @@ S = [
  ("wages", "18", r"18\. \(1\) Notwithstanding", ["absence from duty", "fines", "fifty per cent"], "Which cuts from pay are allowed"),
  ("wages", "26", r"26\. \(1\) There shall be paid", ["at least thirty days", "not exceeding such"], "Who gets a yearly bonus"),
  ("wages", "45", r"45\. \(1\) The appropriate Government may", ["three years", "compensation"], "How to claim unpaid wages, and by when"),
+ ("wages", "50", r"50\. \(1\) Every employer", ["shall issue wage slips", "not more than five persons", "reasonable proof"], "Wage slips"),
  ("wages", "59", r"59\. Where a claim has been filed", ["burden to prove"], "The employer must prove that wages were paid"),
  ("wr", "3", r"3\. Manner of calculating minimum rate", ["divided by eight", "multiplied by twenty six"], "A day's pay is 8 hours, a month's is 26 days"),
  ("wr", "5", r"5\. Hours of work for normal working day", ["shall be eight hours", "forty-eight hours"], "The normal working day"),
@@ -46,14 +48,18 @@ S = [
  ("ir", "70", r"70\. No worker employed in any industry", ["one month's notice in writing", "fifteen days' average pay", "one year"], "Notice and pay when a worker is let go"),
  ("ss", "53", r"53\. \(1\) Gratuity shall be payable", ["not less than five years", "fifteen days' wages", "six months", "twenty-six"], "Gratuity"),
  ("ss", "68", r"68\. \(1\) When a woman absents herself", ["shall be unlawful", "within sixty days"], "No dismissal for taking maternity leave"),
- ("ss", "74", r"74\. \(1\) If personal injury is caused", ["commuting from his residence", "nexus between the circumstances, time and place"], "Accidents on the way to or from work"),
+ ("ss", "74", r"74\. \(1\) If personal injury is caused", ["liable to pay compensation", "exceeding three days", "commuting from his residence", "nexus between the circumstances, time and place"], "Compensation for accidents at work, and on the way there"),
+ ("ss", "59", r"59\. \(1\) No employer shall knowingly employ a woman", ["arduous nature", "long hours of standing"], "Lighter work before the birth, if asked for"),
+ ("ss", "60", r"60\. \(1\) Subject to the other provisions", ["eighty days", "twenty-six weeks", "twelve weeks"], "Paid maternity leave"),
+ ("ss", "82", r"82\. \(1\) No claim for compensation", ["notice of the accident", "within two years"], "Notice and time limit after an accident"),
  ("ss", "113", r"113\. \(1\) Every unorganised worker, gig worker", ["registration"], "Gig and platform workers must register"),
  ("ss", "114", r"114\. \(1\) The Central Government may frame", ["gig workers and platform workers"], "Schemes for gig and platform workers"),
- ("ss", "First Schedule", r"THE FIRST SCHEDULE", ["twenty or more employees", "ten or more persons", "hazardous", "single employee"], "How many workers PF and ESI need"),
+ ("ss", "First Schedule", r"THE FIRST SCHEDULE", ["twenty or more employees", "ten or more persons", "hazardous", "single employee", "factory, mine or plantation", "to whom Chapter IV does not"], "Which workplaces each benefit covers"),
  ("osh", "6", r"6\. \(1\) Every employer shall", ["free from hazards", "letter of appointment", "annual health examination"], "The employer's basic duties"),
  ("osh", "23", r"23\. \(1\) The employer shall be responsible", ["potable drinking water", "latrine"], "Water, toilets and clean conditions"),
  ("osh", "24", r"24\. \(1\) The employer shall be responsible", ["canteen", "rest-room|rest-shelter|rest room"], "Canteen and rest rooms"),
  ("osh", "25", r"25\. \(1\) No worker shall be required", ["eight hours in a day"], "Eight hours of work a day"),
+ ("osh", "26", r"26\. \(1\) No worker shall be allowed", ["more than six days", "compensatory holidays"], "No more than six days of work a week"),
  ("osh", "32", r"32\. \(1\) Every worker employed in an establishment shall be entitled", ["one hundred and eighty days or more"], "Paid yearly leave"),
  ("osh", "43", r"43\. Women shall be entitled", ["with their consent", "beyond 7 p.m"], "Night work for women needs consent"),
  ("osh", "45", r"45\. \(1\) This Part shall apply", ["fifty or more contract labour"], "When the contract-labour rules apply"),
@@ -80,6 +86,7 @@ def refs(text):
         m = re.fullmatch(r"(?:s\.|rules?) (.+)", rest)
         if not m: raise ValueError(f"no section: {part}")
         for bit in re.split(r", | and ", m[1]):
+            if bit == "First Schedule": out.append((NAMES[name], bit)); continue
             r = re.fullmatch(r"(\d+) to (\d+)", bit)
             out += [(NAMES[name], str(i)) for i in range(int(r[1]), int(r[2]) + 1)] if r else [(NAMES[name], bit)]
     return out
@@ -132,7 +139,7 @@ def audit(today=None):
         except ValueError as e: bad.append(f"{where}: {e}")
     num = lambda s: sorted({int(x) for x in re.findall(r"\d+", s)})
     for s in slips["slips"]:
-        if s["id"] != "hours" and not s["lines"]: bad.append(f"{s['id']}: no official line")
+        if s["id"] not in {*NOTE_ONLY, *EXTRA_NOTES} and not s["lines"]: bad.append(f"{s['id']}: no official line")
         for row in s["lines"]:
             a = num(row["t"]["en"]["text"])
             for l, v in row["t"].items():

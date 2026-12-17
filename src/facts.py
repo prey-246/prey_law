@@ -30,6 +30,7 @@ NOT_UNITS = set("salary salery sallary saalary manager mana masala dinner yearly
 MORNING, NIGHT = "subah morning am sakal savare सुबह सकाळी સવારે সকাল ਸਵੇਰੇ காலை ఉదయం ಬೆಳಗ್ಗೆ രാവിലെ صبح".split(), "raat night pm sham shaam evening रात रात्री शाम રાત્રે রাত ਰਾਤ ରାତି இரவு రాత్రి ರಾತ್ರಿ രാത്രി رات".split()
 DAY, MONTH = set("din day दिन દિવસ দিন ਦਿਨ ଦିନ دن".split()), set("month mahina mahine maheene महीने महीना महिन्याला મહિને মাসে ਮਹੀਨੇ ମାସକୁ مہینے".split())
 EVERY = set("per a har every each prati हर प्रति દર প্রতি ਹਰ ପ୍ରତି ہر".split())
+OF = set("ke ka के का च्या ના নের ਦੇ کے".split())   # "mahine ke 8000"
 SINCE = set("since from se from pasun thi theke nundi ton से पासून થી থেকে ਤੋਂ ରୁ முதல் నుండి నుంచి ಇಂದ മുതൽ سے".split())
 
 
@@ -104,7 +105,7 @@ def facts(*versions):
                     plain = lambda k: not (k and number(W, k - 1))   # "a day", not "3 days"
                     at = range(a, b)
                     per = ("day" if any(starts(W[k], DAILY) or (W[k] in DAY and plain(k)) for k in at) else
-                           "month" if any(W[k] == "monthly" or (W[k] in MONTH and k and W[k - 1] in EVERY) for k in at) else None)
+                           "month" if any(W[k] == "monthly" or (W[k] in MONTH and k and W[k - 1] in EVERY or (W[k] in MONTH and W[k + 1:k + 2] and W[k + 1] in OF and not (k and number(W, k - 1)) and k + 2 == i)) for k in at) else None)
                     if per == "day" and lo > 3000: per = None   # more likely a month or a total: the page asks
                     if per: kind, v["per"] = "pay", per
                 if lo < 1900 or lo > 2100 or starts(nxt, MONEY) or prev in MONEY: out.setdefault(kind, v)

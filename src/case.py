@@ -14,7 +14,8 @@ from .search import DIM
 
 FILE = ROOT / "data/case_examples.json"   # results stored once, so the examples work without the API
 SAVED = json.loads(FILE.read_text(encoding="utf8")) if FILE.exists() else {}
-EXAMPLES = ["The contractor did not pay me for two months and then removed me without notice.",
+EXAMPLES = ["I have worked in this shop for six years, from 9 in the morning to 9 at night, all seven days. My pay is 9000 a month.",
+            "The contractor did not pay me for two months and then removed me without notice.",
             "रोज 12 घंटे काम कराते हैं, एक्स्ट्रा पैसा नहीं देते और छुट्टी भी नहीं मिलती।",
             "bina bataye kaam se nikal diya aur do mahine ka paisa bhi nahi diya"]
 STOP = r"[।.!?؟;,،\n۔]+"
@@ -96,7 +97,9 @@ def join_hours(picked, E):
 def doubt(e, s, text):
     """An unsure match goes when a plain fact ("Sunday is my day off", "I am pregnant") is clearly closer than the right."""
     k = score(e["v"]); k.pop(SAME.get(e["id"], e["id"]), None); h = facts(text).get("hours", {})
-    if s == "maybe" and max(k.values()) - e["near"] > CLOSER: return None
+    if max(k.values()) - e["near"] > CLOSER:
+        if s == "maybe": return None
+        s = "maybe"
     return (e, "maybe" if family(e["id"]) == "overtime" and 5 <= h.get("n", 0) <= 8 else s)   # eight hours is the normal day
 
 
@@ -127,7 +130,9 @@ def issues(ix, q):
                 if yes and rid not in have: have.add(rid); shown.add(i); hint.append(dict(id=rid, state="maybe", score=0.0, said=t if len(P) > 1 else None, near=["deductions" if rid == "min_wage" else "late_pay"]))
         # everyday facts that point to a right nobody asked about (discover.py): shown as questions, never ticked
         D = [(sp if sp != (0, len(P)) or len(P) == 1 else None, t, n, v, float(np.sort(BACKGROUND @ v)[-2:].mean()), (SAME.get(e["id"], e["id"]), e["near"])) for sp, t, n, v, e in zip(S, texts, own, V, E)]
-        tell = discover([((0, 1), *x[1:]) if len(P) == 1 else x for x in D if x[0]], datetime.date.today().year, firm)
+        tell = discover([((0, 1), *x[1:]) if len(P) == 1 else x for x in D if x[0]], datetime.date.today().year)
+        hurt = {i for x in tell if x["id"] == "injury" for i in range(*x["span"])}   # hurt at work, not on the way there: ask
+        picked = [(e, "maybe" if e["id"] == "commute" and hurt & set(range(*e["span"])) else s) for e, s in picked]
         used |= {i for x in tell for i in range(*x["span"])} | {x[0][0] for x in D if x[0] and x[0][1] - x[0][0] == 1 and score(x[3])["fine"] > x[4] + .05}
         for e, t in zip(E, texts):
             if e["topic"] in ("injury", "harass") and e["topic"] not in other: other.append(e["topic"])
